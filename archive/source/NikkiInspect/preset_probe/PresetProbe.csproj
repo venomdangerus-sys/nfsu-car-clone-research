@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+    <PlatformTarget>x86</PlatformTarget>
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <StartupObject>InspectPresetRide</StartupObject>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\InspectPresetRide.cs" />
+    <Reference Include="Nikki"><HintPath>C:\Games\NFS Addon\Binary\Binary_v2.8.3\Nikki.dll</HintPath></Reference>
+    <Reference Include="CoreExtensions"><HintPath>C:\Games\NFS Addon\Binary\Binary_v2.8.3\CoreExtensions.dll</HintPath></Reference>
+    <Reference Include="LZCompressLib"><HintPath>C:\Games\NFS Addon\Binary\Binary_v2.8.3\LZCompressLib.dll</HintPath></Reference>
+  </ItemGroup>
+</Project>

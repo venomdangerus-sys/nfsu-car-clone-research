@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+    <PlatformTarget>x86</PlatformTarget>
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>CarArchiveInstaller</AssemblyName>
+    <StartupObject>CarArchiveInstaller.Program</StartupObject>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CarInstallerCore\CarInstallerCore.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- LZCompressLib.dll is a native (unmanaged) DLL, so a plain Reference
+         does not copy it to the output directory, and Nikki.dll loads it by
+         its own DllImport, not through the managed reference. TPKBlock /
+         Texture decompression needs it present next to the exe at runtime. -->
+    <None Include="C:\Games\NFS Addon\Binary\Binary_v2.8.3\LZCompressLib.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+</Project>

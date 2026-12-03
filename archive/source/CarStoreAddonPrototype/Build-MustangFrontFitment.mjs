@@ -1,0 +1,25 @@
+import fs from 'node:fs';import path from 'node:path';import crypto from 'node:crypto';import assert from 'node:assert/strict';import {fileURLToPath} from 'node:url';
+const root=path.dirname(fileURLToPath(import.meta.url));
+const assets=path.join(root,'artifacts/Mustang');const sha=b=>crypto.createHash('sha256').update(b).digest('hex').toUpperCase();
+const expectedGeo='B050D94435C08067BFCD2279B050B9062139652FA466FB950FBCA780B29D9C45';
+const expectedGlobal='C96F8724C6A3C1CF75E2D09757494A28406CC4369DB46A7538B5893B8F4558A4';
+const input=fs.readFileSync(path.join(assets,'GEOMETRY.unified-bank.BIN')),global=fs.readFileSync(path.join(assets,'GlobalB.mesh-isolated.lzc'));assert.equal(sha(input),expectedGeo);assert.equal(sha(global),expectedGlobal);
+const geo=Buffer.from(input),outGlobal=Buffer.from(global),hex=n=>n.toString(16).toUpperCase().padStart(8,'0'),align=(p,n)=>Math.ceil(p/n)*n;
+function chunks(b,s,e){const a=[];for(let p=s;p<e;){assert(p+8<=e);let n=b.readUInt32LE(p+4);assert(p+8+n<=e);a.push({id:b.readUInt32LE(p),p,n});p+=8+n;}return a;}
+const top=chunks(input,8,input.readUInt32LE(4)+8),meshes=top.filter(c=>c.id===0x80134010).map(m=>{let cc=chunks(input,m.p+8,m.p+8+m.n),h=cc.find(c=>c.id===0x134011);return{...m,cc,key:input.readUInt32LE(h.p+24),name:input.subarray(h.p+156,h.p+184).toString('ascii').split('\0')[0]};});assert.equal(meshes.length,93);
+const base=meshes.find(m=>m.key===0x2B5B622D);const markers=m=>{let c=m.cc.find(c=>c.id===0x13401a);if(!c)return[];let s=align(c.p+8,16);assert.equal((c.p+8+c.n-s)%80,0);return Array.from({length:(c.p+8+c.n-s)/80},(_,i)=>s+i*80);};const authorMarkers=new Map(markers(base).map(p=>[input.readUInt32LE(p),p]));
+const keys=[0x11AF154C,0x11AF154D,0x11AF154E,0x352A40A3,0x352A40A4,0x352A40A5],allowed=new Set(),changes=[];
+for(const key of keys){let m=meshes.find(m=>m.key===key);assert(m);assert(/^MST_KIT00_(FRONT_BUMPER|HEADLIGHT)_[ABC]$/.test(m.name));let r=m.cc.find(c=>c.id===0x80134100),cc=chunks(input,r.p+8,r.p+8+r.n),mc=cc.find(c=>c.id===0x134b02),ic=cc.find(c=>c.id===0x134b03),vc=cc.find(c=>c.id===0x134b01);let mat=align(mc.p+8,16),idx=align(ic.p+8,16),vert=align(vc.p+8,128);assert.equal((mc.p+8+mc.n-mat)%60,0);assert.equal((vc.p+8+vc.n-vert)%36,0);let vertices=(vc.p+8+vc.n-vert)/36,indices=0;for(let p=mat;p<mc.p+8+mc.n;p+=60){assert.equal(input.readUInt32LE(p+52),indices);indices+=input.readUInt32LE(p+12);}assert.equal(indices%3,0);assert(idx+indices*2<=ic.p+8+ic.n);for(let i=0;i<indices;i++)assert(input.readUInt16LE(idx+i*2)<vertices);
+// Retain valid Solid/material/part records, all UVs, vertices and resource keys.
+// Collapse only duplicate donor faces. Missing/null Solid paths are not introduced.
+for(let i=0;i<indices;i+=3){const first=input.readUInt16LE(idx+i*2);for(const j of [1,2]){geo.writeUInt16LE(first,idx+(i+j)*2);allowed.add(idx+(i+j)*2);allowed.add(idx+(i+j)*2+1);}}
+let movedMarkers=[];for(let p of markers(m)){const k=input.readUInt32LE(p),src=authorMarkers.get(k);assert(src!==undefined);for(let j=16;j<80;j++){geo[p+j]=input[src+j];allowed.add(p+j);}movedMarkers.push(hex(k));}changes.push({key:hex(key),name:m.name,triangles:indices/3,vertices,markersMatchedToAuthor:movedMarkers});}
+let changed=0;for(let i=0;i<input.length;i++)if(input[i]!==geo[i]){assert(allowed.has(i));changed++;}assert(changed>0);assert.equal(geo.length,input.length);
+const record=0x1F6DE0;assert.equal(global.subarray(record,record+8).toString('ascii'),'MUSTANG\0');assert.equal(global.readUInt32LE(record+0xD0),0x07560F1E);
+const wheels=[{offset:0x128,old:0.14632},{offset:0x158,old:0.14632},{offset:0x188,old:0.14106},{offset:0x1B8,old:0.14106}];const globalAllowed=new Set();
+for(const w of wheels){const p=record+w.offset;assert(Math.abs(global.readFloatLE(p)-w.old)<1e-7);w.before=global.readFloatLE(p);w.after=Math.fround(w.before-0.04);w.absoluteOffset=p;outGlobal.writeFloatLE(w.after,p);for(let j=0;j<4;j++)globalAllowed.add(p+j);}
+let changedGlobal=0;for(let i=0;i<global.length;i++)if(global[i]!==outGlobal[i]){assert(globalAllowed.has(i));changedGlobal++;}assert(changedGlobal>0);
+// Re-read every changed index independently and retain all table offsets/mesh bytes outside allowlist.
+for(const m of meshes){if(!keys.includes(m.key))assert(geo.subarray(m.p,m.p+8+m.n).equals(input.subarray(m.p,m.p+8+m.n)));}
+const manifest={schema:1,scope:'Mustang KIT00 duplicate donor faces and 4 cm wheel-center correction',before:{geometry:expectedGeo,global:expectedGlobal},after:{geometry:sha(geo),global:sha(outGlobal)},geometryBytes:geo.length,meshCount:93,changedGeometryBytes:changed,changedGlobalBytes:changedGlobal,changes,wheels,unchanged:{textures:'90A6C79FAD808965AA7882C91E06456A8180F6ABE59316BDA4963D225064000A',presentationAsi:'4D9B512813C67E3BA403EB22BE31DB3486D609E4F3869814F78FCC1E124DCC48',otherMeshRecords:87},runtimeVerified:false};
+fs.writeFileSync(path.join(assets,'GEOMETRY.front-fitment.BIN'),geo);fs.writeFileSync(path.join(assets,'GlobalB.front-fitment.lzc'),outGlobal);fs.writeFileSync(path.join(assets,'MUSTANG.front-fitment.json'),JSON.stringify(manifest,null,2)+'\n');console.log(JSON.stringify(manifest,null,2));

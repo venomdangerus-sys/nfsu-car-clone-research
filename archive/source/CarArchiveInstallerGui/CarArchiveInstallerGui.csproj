@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+    <PlatformTarget>x86</PlatformTarget>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>CarArchiveInstallerGui</AssemblyName>
+    <ApplicationIcon />
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CarInstallerCore\CarInstallerCore.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- See CarArchiveInstaller.csproj for why this native DLL needs an
+         explicit copy-to-output instead of a plain Reference. -->
+    <None Include="C:\Games\NFS Addon\Binary\Binary_v2.8.3\LZCompressLib.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,1889 @@
+{
+  "generated_utc": "2026-12-03T13:59:35.706Z",
+  "count": 269,
+  "files": [
+    {
+      "source": "COOPERS_TextureExport/COOPERS_TextureExport.csproj",
+      "published": "archive/source/COOPERS_TextureExport/COOPERS_TextureExport.csproj",
+      "source_sha256": "6DE2CC3D6C31B76E44E7AF1BA993112F7122803655116911A2A46E230C5B0485",
+      "public_sha256": "6DE2CC3D6C31B76E44E7AF1BA993112F7122803655116911A2A46E230C5B0485",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "COOPERS_TextureExport/Program.cs",
+      "published": "archive/source/COOPERS_TextureExport/Program.cs",
+      "source_sha256": "5F6A55A00D3E65A0861714F7BD96E4AF0F0E659714621A21243B5712AA91D5F1",
+      "public_sha256": "5F6A55A00D3E65A0861714F7BD96E4AF0F0E659714621A21243B5712AA91D5F1",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "COOPERS_TextureExport/README.md",
+      "published": "archive/notes/COOPERS_TextureExport/README.md",
+      "source_sha256": "FC31B9446DAD63D88A4A4AB27BD22C9A08A0CD10FF3A62D3583607283B90B778",
+      "public_sha256": "FC31B9446DAD63D88A4A4AB27BD22C9A08A0CD10FF3A62D3583607283B90B778",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarArchiveInstaller/CarArchiveInstaller.csproj",
+      "published": "archive/source/CarArchiveInstaller/CarArchiveInstaller.csproj",
+      "source_sha256": "6443BF56C24C32F7727D12C9F66721D5CFF610F5AD2E97A6E44C90EC2E450729",
+      "public_sha256": "6443BF56C24C32F7727D12C9F66721D5CFF610F5AD2E97A6E44C90EC2E450729",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarArchiveInstaller/Program.cs",
+      "published": "archive/source/CarArchiveInstaller/Program.cs",
+      "source_sha256": "D6B6365CE41ED7F8548ECBA709AFEBE31278CAABE71B7A2C4053E90D2A5B7FCD",
+      "public_sha256": "D6B6365CE41ED7F8548ECBA709AFEBE31278CAABE71B7A2C4053E90D2A5B7FCD",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarArchiveInstallerGui/CarArchiveInstallerGui.csproj",
+      "published": "archive/source/CarArchiveInstallerGui/CarArchiveInstallerGui.csproj",
+      "source_sha256": "2195B3FE8B8FA3E5CB68F4E7013E82ECBD87B437F76BB732E963B9E89C5179A0",
+      "public_sha256": "2195B3FE8B8FA3E5CB68F4E7013E82ECBD87B437F76BB732E963B9E89C5179A0",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarArchiveInstallerGui/MainForm.cs",
+      "published": "archive/source/CarArchiveInstallerGui/MainForm.cs",
+      "source_sha256": "FA526CA124A72660607294AA93B3514B20F6D31FFDBED9BB9E86E9339FC1A3CA",
+      "public_sha256": "FA526CA124A72660607294AA93B3514B20F6D31FFDBED9BB9E86E9339FC1A3CA",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarArchiveInstallerGui/Program.cs",
+      "published": "archive/source/CarArchiveInstallerGui/Program.cs",
+      "source_sha256": "613E418D6643FA7536839AD18250276EB212E6A8C7A8545EA904F6A9E416329F",
+      "public_sha256": "613E418D6643FA7536839AD18250276EB212E6A8C7A8545EA904F6A9E416329F",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarArchiveInstallerGui/Run-CarArchiveInstallerGui.cmd",
+      "published": "archive/source/CarArchiveInstallerGui/Run-CarArchiveInstallerGui.cmd",
+      "source_sha256": "20C6655B4EB7389E5CED3B6F9B13CFE1F3FEEFD05DA00D30E0789681DC962D72",
+      "public_sha256": "1A89289A51BB39F05A89657F290D39A8261AFEE2603C19657505A298F4E9D2D9",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarInstallerCore/CarCountBoundTool.cs",
+      "published": "archive/source/CarInstallerCore/CarCountBoundTool.cs",
+      "source_sha256": "E32152A04856D8F88852BA254268B982EF79BEED144B50BFEC2B5F61FA2C6911",
+      "public_sha256": "E32152A04856D8F88852BA254268B982EF79BEED144B50BFEC2B5F61FA2C6911",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarInstallerCore/CarInstallerCore.csproj",
+      "published": "archive/source/CarInstallerCore/CarInstallerCore.csproj",
+      "source_sha256": "201E9EA83A17C535D4035853CE8387233AEDF79E63DB07E064E97E14E518092A",
+      "public_sha256": "201E9EA83A17C535D4035853CE8387233AEDF79E63DB07E064E97E14E518092A",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarInstallerCore/Installer.cs",
+      "published": "archive/source/CarInstallerCore/Installer.cs",
+      "source_sha256": "A4850BBC5661E350C0CCB12BCEF1875558078061DF655AC19E8BC078E3E16BB9",
+      "public_sha256": "A4850BBC5661E350C0CCB12BCEF1875558078061DF655AC19E8BC078E3E16BB9",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarModWorkshop/AuditBackend.cs",
+      "published": "archive/source/CarModWorkshop/AuditBackend.cs",
+      "source_sha256": "F46975D08BD5D5D5868C71A9F2B3454B402F2F3A8D42B13699436E5DBFF6768C",
+      "public_sha256": "F46975D08BD5D5D5868C71A9F2B3454B402F2F3A8D42B13699436E5DBFF6768C",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarModWorkshop/Build-AuditBackend.ps1",
+      "published": "archive/source/CarModWorkshop/Build-AuditBackend.ps1",
+      "source_sha256": "AF8F23AA97ACCCBE8FA2EA4031E035C092D485D3E199B6EC3AA286A04934AA82",
+      "public_sha256": "41EE0851B39069CFAD33BB08278CCF92473461CE1F6A8A57F11E2057B9547961",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarModWorkshop/README_RU.md",
+      "published": "archive/notes/CarModWorkshop/README_RU.md",
+      "source_sha256": "0A01DA946D676FCC40EDF11F4117A92F8104FF994633AC4182A1BD9DE2A825FF",
+      "public_sha256": "547BA7B13EEFE7F5654BF3301586096E235D316E03236953F7C4C2AD71FB1328",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarModWorkshop/Start-CarModWorkshop.cmd",
+      "published": "archive/source/CarModWorkshop/Start-CarModWorkshop.cmd",
+      "source_sha256": "00B83F345F9B6B0443A70ED116ACB413DC39136FC4E457684D8FAF60EECD2C1E",
+      "public_sha256": "00B83F345F9B6B0443A70ED116ACB413DC39136FC4E457684D8FAF60EECD2C1E",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarModWorkshop/Start-CarModWorkshop.ps1",
+      "published": "archive/source/CarModWorkshop/Start-CarModWorkshop.ps1",
+      "source_sha256": "D8AF539BFADB083E681EA7232253C39747C47E819B067AC0EAB42EC85AEF37A3",
+      "public_sha256": "D8AF539BFADB083E681EA7232253C39747C47E819B067AC0EAB42EC85AEF37A3",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarModWorkshop/VALIDATION_2026-12-03.md",
+      "published": "archive/notes/CarModWorkshop/VALIDATION_2026-12-03.md",
+      "source_sha256": "8372104ECC5C89C8A2EB06AE4DCCB4CE8EC489004EDE02BAF6DD1D3BAAE8FD6E",
+      "public_sha256": "8372104ECC5C89C8A2EB06AE4DCCB4CE8EC489004EDE02BAF6DD1D3BAAE8FD6E",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarModWorkshop/VALIDATION_RGM_COPY_2026-12-03.md",
+      "published": "archive/notes/CarModWorkshop/VALIDATION_RGM_COPY_2026-12-03.md",
+      "source_sha256": "E9BCCF41FF8640F3186C773127292AFAF7E07D176F3B11B1AD9F9A7EFB36A397",
+      "public_sha256": "E9BCCF41FF8640F3186C773127292AFAF7E07D176F3B11B1AD9F9A7EFB36A397",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarModWorkshop/build-audit-backend.cmd",
+      "published": "archive/source/CarModWorkshop/build-audit-backend.cmd",
+      "source_sha256": "236D4969FDDA6E74ED314F8F44CE8F1F4582B524C34620590A438E3E3C68C723",
+      "public_sha256": "236D4969FDDA6E74ED314F8F44CE8F1F4582B524C34620590A438E3E3C68C723",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/ACURA_RENDER_NULL_GUARD_2026-12-02.md",
+      "published": "archive/notes/CarStoreAddonPrototype/ACURA_RENDER_NULL_GUARD_2026-12-02.md",
+      "source_sha256": "5B881A0E0FE0EA6B8CF52EF79092F48144B802112D48F4CBA0E866D11D78817F",
+      "public_sha256": "5B881A0E0FE0EA6B8CF52EF79092F48144B802112D48F4CBA0E866D11D78817F",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/ACURA_SENTRA_SHADOW_UAF_2026-12-03.md",
+      "published": "archive/notes/CarStoreAddonPrototype/ACURA_SENTRA_SHADOW_UAF_2026-12-03.md",
+      "source_sha256": "C805F31828E18F9B84A2BBFAA8AAAA6E0370A09E12BF2779B3FA23C557F4DB87",
+      "public_sha256": "C805F31828E18F9B84A2BBFAA8AAAA6E0370A09E12BF2779B3FA23C557F4DB87",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/AI-Opponent-Isolation.md",
+      "published": "archive/notes/CarStoreAddonPrototype/AI-Opponent-Isolation.md",
+      "source_sha256": "C83A5CD64F3119FEE1CD7C7727F170B4BA00CBD5F0A1E893B4909EED13E0CCC4",
+      "public_sha256": "88493B3482BEEBE89D8F5F129F925BE016B021E83EEFE9126F11FEE096FE01E2",
+      "removed_null_bytes": 1
+    },
+    {
+      "source": "CarStoreAddonPrototype/AI-Opponent-State-Gate.md",
+      "published": "archive/notes/CarStoreAddonPrototype/AI-Opponent-State-Gate.md",
+      "source_sha256": "42E4DF3FFA08B39DB28DCC838A45A514BFE86617B1813FF7EABDBE1B8118D1E1",
+      "public_sha256": "42E4DF3FFA08B39DB28DCC838A45A514BFE86617B1813FF7EABDBE1B8118D1E1",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/AIActionRequestProbe.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/AIActionRequestProbe.cpp",
+      "source_sha256": "337D9F8249A4E7D52F05D52C10E37AEF83AFAE61140C716FB1C6FBEC99110544",
+      "public_sha256": "337D9F8249A4E7D52F05D52C10E37AEF83AFAE61140C716FB1C6FBEC99110544",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/AIActionSelectionProbe.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/AIActionSelectionProbe.cpp",
+      "source_sha256": "79D4F94C5A6DB71DD3AE7CF9E6C57F1F7C78DD80E3A9AD06F1A0A2EDF140F34B",
+      "public_sha256": "79D4F94C5A6DB71DD3AE7CF9E6C57F1F7C78DD80E3A9AD06F1A0A2EDF140F34B",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/AIActionTypeGateFix.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/AIActionTypeGateFix.cpp",
+      "source_sha256": "110BC2A0E14CD409AE56579313C4719F5FB8841F325E183D4A3AE4AD68EFD9F2",
+      "public_sha256": "110BC2A0E14CD409AE56579313C4719F5FB8841F325E183D4A3AE4AD68EFD9F2",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/AIForceStopFlagProbe.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/AIForceStopFlagProbe.cpp",
+      "source_sha256": "DBE0F5E12628EAB1D20B9A820348F0C8F6F9883EE2BB1665CA92333FEA37DEBB",
+      "public_sha256": "DBE0F5E12628EAB1D20B9A820348F0C8F6F9883EE2BB1665CA92333FEA37DEBB",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/AIOpponentControlProbe.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/AIOpponentControlProbe.cpp",
+      "source_sha256": "230679F3712B09203E8EF06CF42BEAD69DA137724BF17602B36C4EE224F5D5CF",
+      "public_sha256": "230679F3712B09203E8EF06CF42BEAD69DA137724BF17602B36C4EE224F5D5CF",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/AIOpponentTelemetry.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/AIOpponentTelemetry.cpp",
+      "source_sha256": "8A466B1719E4F23F50D99EA028BEDB766FB7EF77A3224494391BB9BB944BE68A",
+      "public_sha256": "8A466B1719E4F23F50D99EA028BEDB766FB7EF77A3224494391BB9BB944BE68A",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/AIOpponentTelemetryCopy.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/AIOpponentTelemetryCopy.cpp",
+      "source_sha256": "600F536C5786B27EF09E635BC86FD7B11F1474072928DAE10F3B99EFE53F9600",
+      "public_sha256": "600F536C5786B27EF09E635BC86FD7B11F1474072928DAE10F3B99EFE53F9600",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/AIRaceTuningRestore.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/AIRaceTuningRestore.cpp",
+      "source_sha256": "553259CFFB0A31F9308611A958C20FFC598EB9C2D8169D18D329434934D99181",
+      "public_sha256": "553259CFFB0A31F9308611A958C20FFC598EB9C2D8169D18D329434934D99181",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/AIVehicleStateProbe.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/AIVehicleStateProbe.cpp",
+      "source_sha256": "5223B35BA51792767501BECF2FFFEADFEEA68071E4C622C8D42B5AEAFBF4B2A1",
+      "public_sha256": "5223B35BA51792767501BECF2FFFEADFEEA68071E4C622C8D42B5AEAFBF4B2A1",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/AcuraRenderNullGuard.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/AcuraRenderNullGuard.cpp",
+      "source_sha256": "B0A15B0D1B61DABD25F4849D5A897AFC7B09AEA8BB1B3CB4432171026A527F5D",
+      "public_sha256": "B0A15B0D1B61DABD25F4849D5A897AFC7B09AEA8BB1B3CB4432171026A527F5D",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/AddonPresentationFix.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/AddonPresentationFix.cpp",
+      "source_sha256": "D7E74CADF64CDA5FC1742B642CEE94B1A14E1145C06F1E649F47BC6DD3C8E489",
+      "public_sha256": "D7E74CADF64CDA5FC1742B642CEE94B1A14E1145C06F1E649F47BC6DD3C8E489",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/AddonPresentationFix.texture-prefetch.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/AddonPresentationFix.texture-prefetch.cpp",
+      "source_sha256": "53F3D055E513C9B3A0D71F2E903DA1B562D5D1470C6C0A31BEA5633E449F50C7",
+      "public_sha256": "53F3D055E513C9B3A0D71F2E903DA1B562D5D1470C6C0A31BEA5633E449F50C7",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/AddonPresentationFix.unified-bank.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/AddonPresentationFix.unified-bank.cpp",
+      "source_sha256": "F48EF81CDBA5737D515C290D165768B0071896A473C68692402E64D5B52DD59D",
+      "public_sha256": "F48EF81CDBA5737D515C290D165768B0071896A473C68692402E64D5B52DD59D",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Build-MustangDonorBankRepair.mjs",
+      "published": "archive/source/CarStoreAddonPrototype/Build-MustangDonorBankRepair.mjs",
+      "source_sha256": "A709B19914281C8C6E8E8E00FEE4C7039E92A2328EA1F44BD6532CEAD6DC1DA9",
+      "public_sha256": "93413CFE78E8FECF88408C75C00A3D9790B37B7F30886610BC07FEAE27B15C44",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Build-MustangFrontFitment.mjs",
+      "published": "archive/source/CarStoreAddonPrototype/Build-MustangFrontFitment.mjs",
+      "source_sha256": "61FECFF9B891A716B51C3B9FE59127B0619ADD6BCD26A794482418C4D637120F",
+      "public_sha256": "61FECFF9B891A716B51C3B9FE59127B0619ADD6BCD26A794482418C4D637120F",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Build-MustangHandlingEqual.mjs",
+      "published": "archive/source/CarStoreAddonPrototype/Build-MustangHandlingEqual.mjs",
+      "source_sha256": "17EFE0F4F5453CEFDD26F6A2BD8AE96D668E33B827CC40E9D51B891B6035D32C",
+      "public_sha256": "17EFE0F4F5453CEFDD26F6A2BD8AE96D668E33B827CC40E9D51B891B6035D32C",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Build-MustangResidentBank.cs",
+      "published": "archive/source/CarStoreAddonPrototype/Build-MustangResidentBank.cs",
+      "source_sha256": "EDCC4557DBA35CC856FC899058B352C25C666A4241F9B44C996CED2333E0F21F",
+      "public_sha256": "EDCC4557DBA35CC856FC899058B352C25C666A4241F9B44C996CED2333E0F21F",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Build-MustangResidentBank.ps1",
+      "published": "archive/source/CarStoreAddonPrototype/Build-MustangResidentBank.ps1",
+      "source_sha256": "AEF6E2594EA1FB5ADDA3562211A89E778958C8FB29D791A9F5876C52A838D52F",
+      "public_sha256": "AEF6E2594EA1FB5ADDA3562211A89E778958C8FB29D791A9F5876C52A838D52F",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Build-MustangRideHandling.mjs",
+      "published": "archive/source/CarStoreAddonPrototype/Build-MustangRideHandling.mjs",
+      "source_sha256": "B4897C2D8BB34917DAC25EA9879E0D1B6B514F1338B2245E8C0D1EEBBCA4180C",
+      "public_sha256": "B4897C2D8BB34917DAC25EA9879E0D1B6B514F1338B2245E8C0D1EEBBCA4180C",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Build-MustangStreamRanges.mjs",
+      "published": "archive/source/CarStoreAddonPrototype/Build-MustangStreamRanges.mjs",
+      "source_sha256": "D8DDB0209140EF2DE0E6C88655813C1FD4992440B4424201F88F15719C76538D",
+      "public_sha256": "D8DDB0209140EF2DE0E6C88655813C1FD4992440B4424201F88F15719C76538D",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Build-MustangTextureIsolation.ps1",
+      "published": "archive/source/CarStoreAddonPrototype/Build-MustangTextureIsolation.ps1",
+      "source_sha256": "4C9888307AF2808B156F035400D0D94428EEF2129DB02B80A6E1A2BFD509F5A9",
+      "public_sha256": "4C9888307AF2808B156F035400D0D94428EEF2129DB02B80A6E1A2BFD509F5A9",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Build-MustangUnifiedBank.mjs",
+      "published": "archive/source/CarStoreAddonPrototype/Build-MustangUnifiedBank.mjs",
+      "source_sha256": "C519E036370F4EBC1D837CF765E0992A2EF9019F5122139BBF5740B8EE2ABBE8",
+      "public_sha256": "0AD7DE7720163014673B38FF3CCD7EC74876A1210D671BF1BA06741A2EEC80C9",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/CActionTrace.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/CActionTrace.cpp",
+      "source_sha256": "22B85A9A0D7D11D42438D3C8B50E04F524D1B1821F1D2D97AD8A59C04209093E",
+      "public_sha256": "57694CDF8DD7ED8A800DD9171E1DE4827776B3ADC33EA0284BEB7DDFC1C5469A",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/CActionTraceDisabled.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/CActionTraceDisabled.cpp",
+      "source_sha256": "5F059817EAD25722E38A1B584A31C9583F86DE8689DCB501F93F9EE9C56956C8",
+      "public_sha256": "5F059817EAD25722E38A1B584A31C9583F86DE8689DCB501F93F9EE9C56956C8",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/CarCacheIndexClamp.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/CarCacheIndexClamp.cpp",
+      "source_sha256": "60D45DE54798439935BF81CD04E5EDB20DC02F7BB573B8928C5D25873E719A59",
+      "public_sha256": "60D45DE54798439935BF81CD04E5EDB20DC02F7BB573B8928C5D25873E719A59",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/CarSlotArrayDump.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/CarSlotArrayDump.cpp",
+      "source_sha256": "CC85EB1120A3418E0C00D52E76B1941C5E0DCED3D8E1D50D82557E14D3B4DD16",
+      "public_sha256": "CC85EB1120A3418E0C00D52E76B1941C5E0DCED3D8E1D50D82557E14D3B4DD16",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/CarStoreAddonPrototype.allcars.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/CarStoreAddonPrototype.allcars.cpp",
+      "source_sha256": "7D7AB8F33E5E92413BDFA3A1507A7B6EC3E6AE515C2B45B4D0BE07898CA0D457",
+      "public_sha256": "7D7AB8F33E5E92413BDFA3A1507A7B6EC3E6AE515C2B45B4D0BE07898CA0D457",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/CarStoreAddonPrototype.coopersalias.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/CarStoreAddonPrototype.coopersalias.cpp",
+      "source_sha256": "114F2D8D3B92CB9C6E0244B51AD23EC5BA3B7AE2FD310D77395EF83E195A8451",
+      "public_sha256": "114F2D8D3B92CB9C6E0244B51AD23EC5BA3B7AE2FD310D77395EF83E195A8451",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/CarStoreAddonPrototype.coopersdiag.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/CarStoreAddonPrototype.coopersdiag.cpp",
+      "source_sha256": "939B5AB80F4008F97572827A678AC247C95D3E0099A5F9EA026C1867BDD581FB",
+      "public_sha256": "939B5AB80F4008F97572827A678AC247C95D3E0099A5F9EA026C1867BDD581FB",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/CarStoreAddonPrototype.coopersfix.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/CarStoreAddonPrototype.coopersfix.cpp",
+      "source_sha256": "5C42644D4A23945FFAC3CA2F515421B5966931FB7ECB94A5708BF17C12BB43A0",
+      "public_sha256": "5C42644D4A23945FFAC3CA2F515421B5966931FB7ECB94A5708BF17C12BB43A0",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/CarStoreAddonPrototype.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/CarStoreAddonPrototype.cpp",
+      "source_sha256": "035AD6529CAAA7D0874CB3E7128F4824168A49C9AD4B2A83B0EEF6DA189981DD",
+      "public_sha256": "035AD6529CAAA7D0874CB3E7128F4824168A49C9AD4B2A83B0EEF6DA189981DD",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/CarStoreAddonPrototype.customize-trace.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/CarStoreAddonPrototype.customize-trace.cpp",
+      "source_sha256": "ABC598364B5AEC1CF1D63DA445FBDB215C887E2EE675CBF05D2D83343E4FD5E9",
+      "public_sha256": "ABC598364B5AEC1CF1D63DA445FBDB215C887E2EE675CBF05D2D83343E4FD5E9",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/CarStoreAddonPrototype.customize.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/CarStoreAddonPrototype.customize.cpp",
+      "source_sha256": "86A34FF2EFD443ACC88CA3B8DE2B07A93667D27F0F9CC59C24A088708174B4FE",
+      "public_sha256": "86A34FF2EFD443ACC88CA3B8DE2B07A93667D27F0F9CC59C24A088708174B4FE",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/CarStoreAddonPrototype.fallbackprobe.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/CarStoreAddonPrototype.fallbackprobe.cpp",
+      "source_sha256": "99A9773352FAB7C569FADB82DB8204BC566FAA2A6FDBF9721CAFE67B4C2A02B6",
+      "public_sha256": "99A9773352FAB7C569FADB82DB8204BC566FAA2A6FDBF9721CAFE67B4C2A02B6",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/CarStoreAddonPrototype.lookup.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/CarStoreAddonPrototype.lookup.cpp",
+      "source_sha256": "10F755B61D8484AF57BC94D3AE93F1501E954EC9D5C1D7535F0FF819501FE4BB",
+      "public_sha256": "10F755B61D8484AF57BC94D3AE93F1501E954EC9D5C1D7535F0FF819501FE4BB",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/CarStoreAddonPrototype.modelbounds.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/CarStoreAddonPrototype.modelbounds.cpp",
+      "source_sha256": "F10D8464145CF179A486DCE07B0CAE86BF8F0F0BEE96268D216E0D979E0277EC",
+      "public_sha256": "F10D8464145CF179A486DCE07B0CAE86BF8F0F0BEE96268D216E0D979E0277EC",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/CarStoreAddonPrototype.resolverprobe.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/CarStoreAddonPrototype.resolverprobe.cpp",
+      "source_sha256": "77E54D3E33C2C0DA2EFC78A771C8E336D540714A94BA56751C98C9BA0C8E1811",
+      "public_sha256": "77E54D3E33C2C0DA2EFC78A771C8E336D540714A94BA56751C98C9BA0C8E1811",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/CarStoreAddonPrototype.resolverprobe2.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/CarStoreAddonPrototype.resolverprobe2.cpp",
+      "source_sha256": "CE44BCE7F6B11523997DFC56E352BAC0E30F6476717B0F2DA75F12D76F2E16AB",
+      "public_sha256": "CE44BCE7F6B11523997DFC56E352BAC0E30F6476717B0F2DA75F12D76F2E16AB",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/CarStoreAddonPrototype.resolverprobe3.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/CarStoreAddonPrototype.resolverprobe3.cpp",
+      "source_sha256": "D9B9E0FDAC5DDA0697DB3DF241C8D7CB6E7AD0401C83A825168F11DA7F89B82A",
+      "public_sha256": "D9B9E0FDAC5DDA0697DB3DF241C8D7CB6E7AD0401C83A825168F11DA7F89B82A",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/CarStoreAddonPrototype.safeprobe.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/CarStoreAddonPrototype.safeprobe.cpp",
+      "source_sha256": "689880D0711326732B3D8FB213924DFB20A066AF72E93FE153F875822B1FFEDE",
+      "public_sha256": "689880D0711326732B3D8FB213924DFB20A066AF72E93FE153F875822B1FFEDE",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/CarStoreAddonPrototype.two-cars.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/CarStoreAddonPrototype.two-cars.cpp",
+      "source_sha256": "C6971FF4FC4C71B60788FFF64B6E151B7BB39597143AFDD15076B72CFBA70D8A",
+      "public_sha256": "C6971FF4FC4C71B60788FFF64B6E151B7BB39597143AFDD15076B72CFBA70D8A",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/CarTypeInfoDump.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/CarTypeInfoDump.cpp",
+      "source_sha256": "4AC1598A809DE298C68304718CEF0EAE992DCD151728D8210DA09A52DD19019A",
+      "public_sha256": "4AC1598A809DE298C68304718CEF0EAE992DCD151728D8210DA09A52DD19019A",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/CareerCarSlotSanitizer.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/CareerCarSlotSanitizer.cpp",
+      "source_sha256": "551C929AA78443B6C0967FE703EDDD08A1C57D49BB0069386B3D3D66DAD150B0",
+      "public_sha256": "551C929AA78443B6C0967FE703EDDD08A1C57D49BB0069386B3D3D66DAD150B0",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/CoopersFlagTableGuard.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/CoopersFlagTableGuard.cpp",
+      "source_sha256": "C3799F2DE033259FC46B760C7FDEB9C2193A277776AC67521717D476994F4516",
+      "public_sha256": "C3799F2DE033259FC46B760C7FDEB9C2193A277776AC67521717D476994F4516",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/D3D9ResolverNullGuard.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/D3D9ResolverNullGuard.cpp",
+      "source_sha256": "318E2A0851791084CFCFA6D18C2E80808E3B314D94896994720C916FBEC1747C",
+      "public_sha256": "318E2A0851791084CFCFA6D18C2E80808E3B314D94896994720C916FBEC1747C",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Deploy-MustangPresentation.ps1",
+      "published": "archive/source/CarStoreAddonPrototype/Deploy-MustangPresentation.ps1",
+      "source_sha256": "AEBA8CDDAD5AAF3101A92AC0BEE1D369D1F0064A819B8B859AA48F1FD5635A07",
+      "public_sha256": "AEBA8CDDAD5AAF3101A92AC0BEE1D369D1F0064A819B8B859AA48F1FD5635A07",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Deploy-TwoCarCandidate.ps1",
+      "published": "archive/source/CarStoreAddonPrototype/Deploy-TwoCarCandidate.ps1",
+      "source_sha256": "B843EF50A9A849D3A100D32C7DAC2381F1D68915E7CB20726EE1560363001A75",
+      "public_sha256": "B843EF50A9A849D3A100D32C7DAC2381F1D68915E7CB20726EE1560363001A75",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Dump-MustangRideHandling.cs",
+      "published": "archive/source/CarStoreAddonPrototype/Dump-MustangRideHandling.cs",
+      "source_sha256": "AB07DEF1CD4678985BC699CE3B6AE1A3609561FB7779784A7C0B057F9FFD5CFB",
+      "public_sha256": "AB07DEF1CD4678985BC699CE3B6AE1A3609561FB7779784A7C0B057F9FFD5CFB",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/DumpMustangPhysicsFields.cs",
+      "published": "archive/source/CarStoreAddonPrototype/DumpMustangPhysicsFields.cs",
+      "source_sha256": "364FB46C689D83D59E141402EB7A058552A64BBC2408BD37D14BFB3EEBF9EB3D",
+      "public_sha256": "364FB46C689D83D59E141402EB7A058552A64BBC2408BD37D14BFB3EEBF9EB3D",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Finish-AcuraRenderNullGuard.ps1",
+      "published": "archive/source/CarStoreAddonPrototype/Finish-AcuraRenderNullGuard.ps1",
+      "source_sha256": "F97CC8549625A76AB66686CF09891E93048996713F4124C79E921E7F717EB4D3",
+      "public_sha256": "F97CC8549625A76AB66686CF09891E93048996713F4124C79E921E7F717EB4D3",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Finish-MustangVisualCandidate.ps1",
+      "published": "archive/source/CarStoreAddonPrototype/Finish-MustangVisualCandidate.ps1",
+      "source_sha256": "F6AC951E1703FC41185F8CBF60903D6D67D3D0651BB2EB72D8ABA5F0DC47D734",
+      "public_sha256": "F6AC951E1703FC41185F8CBF60903D6D67D3D0651BB2EB72D8ABA5F0DC47D734",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Fix-StartupD3D.ps1",
+      "published": "archive/source/CarStoreAddonPrototype/Fix-StartupD3D.ps1",
+      "source_sha256": "45BDDDC67E647892FCFC8FF974BD04499FC6E0ABAF867BD1F90116A882259F6E",
+      "public_sha256": "45BDDDC67E647892FCFC8FF974BD04499FC6E0ABAF867BD1F90116A882259F6E",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Install-AIActionSelectionProbe.ps1",
+      "published": "archive/source/CarStoreAddonPrototype/Install-AIActionSelectionProbe.ps1",
+      "source_sha256": "24E78F462C60F90352E0F0B1252820AD193FFF8F1CF1FC2610B1B2E38009D3E1",
+      "public_sha256": "24E78F462C60F90352E0F0B1252820AD193FFF8F1CF1FC2610B1B2E38009D3E1",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Install-AIOpponentControlProbe.cmd",
+      "published": "archive/source/CarStoreAddonPrototype/Install-AIOpponentControlProbe.cmd",
+      "source_sha256": "0561FE66A9B510479D1E80238685B148114861D320065977B71B32FFEB5FE084",
+      "public_sha256": "0561FE66A9B510479D1E80238685B148114861D320065977B71B32FFEB5FE084",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Install-AIOpponentControlProbe.ps1",
+      "published": "archive/source/CarStoreAddonPrototype/Install-AIOpponentControlProbe.ps1",
+      "source_sha256": "8BC67071634F6C4AAF3CDCC688DA2558DA02CCEA110B4331503B0AC0D7DA3E19",
+      "public_sha256": "8BC67071634F6C4AAF3CDCC688DA2558DA02CCEA110B4331503B0AC0D7DA3E19",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Install-AcuraRenderNullGuard.ps1",
+      "published": "archive/source/CarStoreAddonPrototype/Install-AcuraRenderNullGuard.ps1",
+      "source_sha256": "3C63D7723BA5D3F4ABF5629EDBDF199228E9238214A51DBF1E024CF38F48C78A",
+      "public_sha256": "3C63D7723BA5D3F4ABF5629EDBDF199228E9238214A51DBF1E024CF38F48C78A",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Install-ModelAssemblyFreeProbe.ps1",
+      "published": "archive/source/CarStoreAddonPrototype/Install-ModelAssemblyFreeProbe.ps1",
+      "source_sha256": "5FEA0F3857DA3A2E6891F43446F6F19FD4312E3577088232E9AD31FE6756E2DF",
+      "public_sha256": "5FEA0F3857DA3A2E6891F43446F6F19FD4312E3577088232E9AD31FE6756E2DF",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Install-ModelAssemblyProbeTextureFix.ps1",
+      "published": "archive/source/CarStoreAddonPrototype/Install-ModelAssemblyProbeTextureFix.ps1",
+      "source_sha256": "40E5C8FD89EE1C33D4ACDCF8F7EF12ABD0DDCD610754B33B6BBC35725F36526D",
+      "public_sha256": "40E5C8FD89EE1C33D4ACDCF8F7EF12ABD0DDCD610754B33B6BBC35725F36526D",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Install-MustangBadgingAlias.ps1",
+      "published": "archive/source/CarStoreAddonPrototype/Install-MustangBadgingAlias.ps1",
+      "source_sha256": "383136F94676944CEFC797AAC75C358FCC90E7409D0D3E8654DA6AB6597A037B",
+      "public_sha256": "383136F94676944CEFC797AAC75C358FCC90E7409D0D3E8654DA6AB6597A037B",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Install-MustangBaseRating.ps1",
+      "published": "archive/source/CarStoreAddonPrototype/Install-MustangBaseRating.ps1",
+      "source_sha256": "BB2822F1C68FCC6EBD115F9709ACCF485D921C69D3E6A97D8AE4C30BC016FBBC",
+      "public_sha256": "BB2822F1C68FCC6EBD115F9709ACCF485D921C69D3E6A97D8AE4C30BC016FBBC",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Install-MustangDonorBankRepair.ps1",
+      "published": "archive/source/CarStoreAddonPrototype/Install-MustangDonorBankRepair.ps1",
+      "source_sha256": "26D8DAEBD96B63E140DFB04CDE1076E1CC7085685257487FF9880FB5D55D1D98",
+      "public_sha256": "26D8DAEBD96B63E140DFB04CDE1076E1CC7085685257487FF9880FB5D55D1D98",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Install-MustangFrontFitment.ps1",
+      "published": "archive/source/CarStoreAddonPrototype/Install-MustangFrontFitment.ps1",
+      "source_sha256": "68A9536892F3FDD0D7FAD265B7C57B4FDFA3A163055E9DA5EDF04E015AF12A28",
+      "public_sha256": "68A9536892F3FDD0D7FAD265B7C57B4FDFA3A163055E9DA5EDF04E015AF12A28",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Install-MustangHandlingEqual.ps1",
+      "published": "archive/source/CarStoreAddonPrototype/Install-MustangHandlingEqual.ps1",
+      "source_sha256": "696F4C8DA333288FEF9B20EB09CA56DFF69797B6BA72E043A2BBFD3352752E29",
+      "public_sha256": "696F4C8DA333288FEF9B20EB09CA56DFF69797B6BA72E043A2BBFD3352752E29",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Install-MustangMipCounts.ps1",
+      "published": "archive/source/CarStoreAddonPrototype/Install-MustangMipCounts.ps1",
+      "source_sha256": "4FEDDEA305EE7CDCE4B856F59A5AE13D091FABBAD5D46DC8C970E3E53CFA6F16",
+      "public_sha256": "4FEDDEA305EE7CDCE4B856F59A5AE13D091FABBAD5D46DC8C970E3E53CFA6F16",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Install-MustangResidentBank.ps1",
+      "published": "archive/source/CarStoreAddonPrototype/Install-MustangResidentBank.ps1",
+      "source_sha256": "5EC812096FECADBEE45BDB11570F892509B1D29B9D1907235E6FDB6EE4B93001",
+      "public_sha256": "5EC812096FECADBEE45BDB11570F892509B1D29B9D1907235E6FDB6EE4B93001",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Install-MustangRideHandling.ps1",
+      "published": "archive/source/CarStoreAddonPrototype/Install-MustangRideHandling.ps1",
+      "source_sha256": "90A3D4F3E9294764F992FC44B54B5676C26EE9B8D9A7DC07311DD4696C1FBE6A",
+      "public_sha256": "90A3D4F3E9294764F992FC44B54B5676C26EE9B8D9A7DC07311DD4696C1FBE6A",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Install-MustangSentraAlias.ps1",
+      "published": "archive/source/CarStoreAddonPrototype/Install-MustangSentraAlias.ps1",
+      "source_sha256": "D6EBB97BEF770A4AAAF07947A5075E32C01F3444689D0B2AB089DCAD6B0650A9",
+      "public_sha256": "D6EBB97BEF770A4AAAF07947A5075E32C01F3444689D0B2AB089DCAD6B0650A9",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Install-MustangStreamRanges.ps1",
+      "published": "archive/source/CarStoreAddonPrototype/Install-MustangStreamRanges.ps1",
+      "source_sha256": "7ACD12D6BA66E5362805CB5520419C79F384C02198BAA35148A767362F1FF7F2",
+      "public_sha256": "7ACD12D6BA66E5362805CB5520419C79F384C02198BAA35148A767362F1FF7F2",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Install-MustangTextureIsolation.ps1",
+      "published": "archive/source/CarStoreAddonPrototype/Install-MustangTextureIsolation.ps1",
+      "source_sha256": "AAB6803C4036136A1F127F556DCCD3336D9CC2731CCB230D85B8DE1FD9DDD4EB",
+      "public_sha256": "AAB6803C4036136A1F127F556DCCD3336D9CC2731CCB230D85B8DE1FD9DDD4EB",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Install-MustangTexturePrefetch.ps1",
+      "published": "archive/source/CarStoreAddonPrototype/Install-MustangTexturePrefetch.ps1",
+      "source_sha256": "84940384A66ECE7008C90E5C54DB5508C9FC501A74F5E2FF392C63BC02B8D2C9",
+      "public_sha256": "84940384A66ECE7008C90E5C54DB5508C9FC501A74F5E2FF392C63BC02B8D2C9",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Install-MustangUnifiedBank.ps1",
+      "published": "archive/source/CarStoreAddonPrototype/Install-MustangUnifiedBank.ps1",
+      "source_sha256": "61D9A21E234774FEDB6E11B3E354782942DA4F99C8683709C629AC6ECD5C9F5D",
+      "public_sha256": "61D9A21E234774FEDB6E11B3E354782942DA4F99C8683709C629AC6ECD5C9F5D",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Install-MustangWithoutDonorTpk.ps1",
+      "published": "archive/source/CarStoreAddonPrototype/Install-MustangWithoutDonorTpk.ps1",
+      "source_sha256": "51E4CE3293F1F30A13D09238293FF2780506DDC4B3BC3C0CD0920539C8E0487D",
+      "public_sha256": "51E4CE3293F1F30A13D09238293FF2780506DDC4B3BC3C0CD0920539C8E0487D",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Install-NFSUSaves.ps1",
+      "published": "archive/source/CarStoreAddonPrototype/Install-NFSUSaves.ps1",
+      "source_sha256": "CBEAB8B99C1D179D9DBAB4AD59A8E2ABA4A9C9736261FA4CC1A214ADB65EA821",
+      "public_sha256": "76E5E0788BCFAA6159AD6A56F7CDFA7728DF71FE4E47AA9B399DB336E673CB36",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Install-TwoCarCatalog.ps1",
+      "published": "archive/source/CarStoreAddonPrototype/Install-TwoCarCatalog.ps1",
+      "source_sha256": "0AB8509DD0C126A97AA0404B06AE0C7DF62EA6A6510F8FA81DD91B4AD01235D1",
+      "public_sha256": "0AB8509DD0C126A97AA0404B06AE0C7DF62EA6A6510F8FA81DD91B4AD01235D1",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/InstallMustangFullIsolation.cs",
+      "published": "archive/source/CarStoreAddonPrototype/InstallMustangFullIsolation.cs",
+      "source_sha256": "F42051C4BB31A1EB759DAF15C5F321BAF19B0644D8F4AA06168A07DBE13E5BDC",
+      "public_sha256": "F42051C4BB31A1EB759DAF15C5F321BAF19B0644D8F4AA06168A07DBE13E5BDC",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/InstallMustangMeshIsolation.cs",
+      "published": "archive/source/CarStoreAddonPrototype/InstallMustangMeshIsolation.cs",
+      "source_sha256": "AD740E77FB0555B76C2F8839598BCC60EA3EFB1CCA95B92105EDA8EAF8487B34",
+      "public_sha256": "AD740E77FB0555B76C2F8839598BCC60EA3EFB1CCA95B92105EDA8EAF8487B34",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/InstallMustangRawTextureIsolation.cs",
+      "published": "archive/source/CarStoreAddonPrototype/InstallMustangRawTextureIsolation.cs",
+      "source_sha256": "8437558963762C0792B55961AE51A221ABAB3FF56BB79F3517EB92F137DC6779",
+      "public_sha256": "8437558963762C0792B55961AE51A221ABAB3FF56BB79F3517EB92F137DC6779",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/MUSTANG_ASSET_CHECKLIST_2026-12-02.md",
+      "published": "archive/notes/CarStoreAddonPrototype/MUSTANG_ASSET_CHECKLIST_2026-12-02.md",
+      "source_sha256": "4DCEF3B46E3B591ABCCDBB6757593924801C79DE87A04DB7C1EE0ACA402C2C6E",
+      "public_sha256": "4DCEF3B46E3B591ABCCDBB6757593924801C79DE87A04DB7C1EE0ACA402C2C6E",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/MUSTANG_BADGING_ALIAS_2026-12-03.md",
+      "published": "archive/notes/CarStoreAddonPrototype/MUSTANG_BADGING_ALIAS_2026-12-03.md",
+      "source_sha256": "C09C3C9F2AC735FD2CE6B413A50BF316E64AA58B9FF52FF8F4E4042C0B77C3C8",
+      "public_sha256": "C09C3C9F2AC735FD2CE6B413A50BF316E64AA58B9FF52FF8F4E4042C0B77C3C8",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/MUSTANG_BASE_RATING_2026-12-03.md",
+      "published": "archive/notes/CarStoreAddonPrototype/MUSTANG_BASE_RATING_2026-12-03.md",
+      "source_sha256": "795E4290FFFAE0CD36B67FC4E1DFCD3A7A433D80806C80744161B5A70ABED344",
+      "public_sha256": "795E4290FFFAE0CD36B67FC4E1DFCD3A7A433D80806C80744161B5A70ABED344",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/MUSTANG_DONOR_BANK_REPAIR_2026-12-03.md",
+      "published": "archive/notes/CarStoreAddonPrototype/MUSTANG_DONOR_BANK_REPAIR_2026-12-03.md",
+      "source_sha256": "71CB4C725CC3CD6B53A3C7E716411816772B1CF7B7415360DD20708827325E27",
+      "public_sha256": "71CB4C725CC3CD6B53A3C7E716411816772B1CF7B7415360DD20708827325E27",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/MUSTANG_DONOR_TPK_ISOLATION_2026-12-03.md",
+      "published": "archive/notes/CarStoreAddonPrototype/MUSTANG_DONOR_TPK_ISOLATION_2026-12-03.md",
+      "source_sha256": "551FAF6CCF3DC6EAABD2D108D22CEEF0DA2DAD825E7C0521428EA63268FB00FD",
+      "public_sha256": "551FAF6CCF3DC6EAABD2D108D22CEEF0DA2DAD825E7C0521428EA63268FB00FD",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/MUSTANG_FRONT_FITMENT_2026-12-03.md",
+      "published": "archive/notes/CarStoreAddonPrototype/MUSTANG_FRONT_FITMENT_2026-12-03.md",
+      "source_sha256": "7F18381E1B5373702A09295941C00370FBA18487318C8FFF8B3BE167A27C8B1D",
+      "public_sha256": "7F18381E1B5373702A09295941C00370FBA18487318C8FFF8B3BE167A27C8B1D",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/MUSTANG_FULL_ISOLATION_2026-12-02.md",
+      "published": "archive/notes/CarStoreAddonPrototype/MUSTANG_FULL_ISOLATION_2026-12-02.md",
+      "source_sha256": "953929A6CFB401E186CBF27566BF5DB7BF544A3790ACC8CD427A9A124C175BD1",
+      "public_sha256": "953929A6CFB401E186CBF27566BF5DB7BF544A3790ACC8CD427A9A124C175BD1",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/MUSTANG_HANDLING_EQUAL_2026-12-03.md",
+      "published": "archive/notes/CarStoreAddonPrototype/MUSTANG_HANDLING_EQUAL_2026-12-03.md",
+      "source_sha256": "8926F9CCAF75214A9A0D88A43AB7D0EAEF4589AA8E4F5E168DA2917143A43FEE",
+      "public_sha256": "8926F9CCAF75214A9A0D88A43AB7D0EAEF4589AA8E4F5E168DA2917143A43FEE",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/MUSTANG_MESH_CANDIDATE_2026-12-02.md",
+      "published": "archive/notes/CarStoreAddonPrototype/MUSTANG_MESH_CANDIDATE_2026-12-02.md",
+      "source_sha256": "AEA541DA71C0F9043BB7E0ED8DD1C3F255B396AD6E0B802B4A881FF10428D35C",
+      "public_sha256": "AEA541DA71C0F9043BB7E0ED8DD1C3F255B396AD6E0B802B4A881FF10428D35C",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/MUSTANG_MIP_COUNT_2026-12-03.md",
+      "published": "archive/notes/CarStoreAddonPrototype/MUSTANG_MIP_COUNT_2026-12-03.md",
+      "source_sha256": "7B5EF2F1FD1CDBF79F4849755328DF54A4B47999E3C5FF47C66546409B172DD9",
+      "public_sha256": "7B5EF2F1FD1CDBF79F4849755328DF54A4B47999E3C5FF47C66546409B172DD9",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/MUSTANG_PRESENTATION_FIX_STATUS.md",
+      "published": "archive/notes/CarStoreAddonPrototype/MUSTANG_PRESENTATION_FIX_STATUS.md",
+      "source_sha256": "7B1E80E3FE1AAF7958B2567691FF43F150480326B229A170B83D07123491F7C3",
+      "public_sha256": "7B1E80E3FE1AAF7958B2567691FF43F150480326B229A170B83D07123491F7C3",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/MUSTANG_RAW_TEXTURE_RECOVERY_2026-12-02.md",
+      "published": "archive/notes/CarStoreAddonPrototype/MUSTANG_RAW_TEXTURE_RECOVERY_2026-12-02.md",
+      "source_sha256": "ECCEA00531C41BD5841B5126DFB295B4739A2270A2DF4D7152002462D310552B",
+      "public_sha256": "7EA52212CA4C62AFF273AB319ABFF09AE480F5250A84AE1D4FFB12D70EAA1D46",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/MUSTANG_RESIDENT_BANK_2026-12-03.md",
+      "published": "archive/notes/CarStoreAddonPrototype/MUSTANG_RESIDENT_BANK_2026-12-03.md",
+      "source_sha256": "A1C548FEAC2E8A5C7693178F84E5A093A73118614ABDB295A14D4D0EA2166DAD",
+      "public_sha256": "A1C548FEAC2E8A5C7693178F84E5A093A73118614ABDB295A14D4D0EA2166DAD",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/MUSTANG_RIDE_HANDLING_2026-12-03.md",
+      "published": "archive/notes/CarStoreAddonPrototype/MUSTANG_RIDE_HANDLING_2026-12-03.md",
+      "source_sha256": "C65CDAC4A1863A53B8DE3F17AEA907CEF6B809C66F7969009DA6294DF807868F",
+      "public_sha256": "C65CDAC4A1863A53B8DE3F17AEA907CEF6B809C66F7969009DA6294DF807868F",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/MUSTANG_SENTRA_ALIAS_2026-12-03.md",
+      "published": "archive/notes/CarStoreAddonPrototype/MUSTANG_SENTRA_ALIAS_2026-12-03.md",
+      "source_sha256": "288318B6A72246275AE77EB79272425C4693066BD753697766017229FD202D91",
+      "public_sha256": "288318B6A72246275AE77EB79272425C4693066BD753697766017229FD202D91",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/MUSTANG_STREAM_RANGE_CRASH_2026-12-03.md",
+      "published": "archive/notes/CarStoreAddonPrototype/MUSTANG_STREAM_RANGE_CRASH_2026-12-03.md",
+      "source_sha256": "DE6EDFDFC658464F759C98B288DC04A75367180F1E1B826701A70FAF428E888C",
+      "public_sha256": "DE6EDFDFC658464F759C98B288DC04A75367180F1E1B826701A70FAF428E888C",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/MUSTANG_TEXTURE_ISOLATION_2026-12-02.md",
+      "published": "archive/notes/CarStoreAddonPrototype/MUSTANG_TEXTURE_ISOLATION_2026-12-02.md",
+      "source_sha256": "03A47F0EF70FC3B0960AA494EFC5547CFFCA8C23C5551F6932404B6F1076CE04",
+      "public_sha256": "FE9CAA3542C75AC0EC1BBF193014F7F51F7E769022CE64BAA92302201AAAE8DA",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/MUSTANG_TEXTURE_PREFETCH_2026-12-03.md",
+      "published": "archive/notes/CarStoreAddonPrototype/MUSTANG_TEXTURE_PREFETCH_2026-12-03.md",
+      "source_sha256": "205F47851884AC18D6E2FBB040E1E46CA8DC05043A36F51327E2D941D4024B7C",
+      "public_sha256": "205F47851884AC18D6E2FBB040E1E46CA8DC05043A36F51327E2D941D4024B7C",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/MUSTANG_UNIFIED_BANK_2026-12-03.md",
+      "published": "archive/notes/CarStoreAddonPrototype/MUSTANG_UNIFIED_BANK_2026-12-03.md",
+      "source_sha256": "F24C6758245186235CC783268DA5420356687FDC26BFF64D27F748A0D0A7CB7D",
+      "public_sha256": "F24C6758245186235CC783268DA5420356687FDC26BFF64D27F748A0D0A7CB7D",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/MUSTANG_VISUAL_CANDIDATE_STATUS.md",
+      "published": "archive/notes/CarStoreAddonPrototype/MUSTANG_VISUAL_CANDIDATE_STATUS.md",
+      "source_sha256": "57EF90E69F01C96D6BFB6EAB73B22CFE1EEB6AABDEDC40B1B03F8A17D13B7084",
+      "public_sha256": "57EF90E69F01C96D6BFB6EAB73B22CFE1EEB6AABDEDC40B1B03F8A17D13B7084",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/MinidumpAnalyze.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/MinidumpAnalyze.cpp",
+      "source_sha256": "5C4714F499172437F34FD10B0D314EAF98F61FBB2BB5F00832993710ADA1F9BD",
+      "public_sha256": "5C4714F499172437F34FD10B0D314EAF98F61FBB2BB5F00832993710ADA1F9BD",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/ModelAssemblyProbe.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/ModelAssemblyProbe.cpp",
+      "source_sha256": "BF7072F8DBB6BA6E589C96A7554F99E0A2FD02D3FFC30F1D98C99309AF3816DE",
+      "public_sha256": "BF7072F8DBB6BA6E589C96A7554F99E0A2FD02D3FFC30F1D98C99309AF3816DE",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/ModelPeekReadOnly.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/ModelPeekReadOnly.cpp",
+      "source_sha256": "450747098737BC3392776A3DAB7762E93F3EF8F4BE08194A9D077D38DF3B55F4",
+      "public_sha256": "450747098737BC3392776A3DAB7762E93F3EF8F4BE08194A9D077D38DF3B55F4",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/MustangPhysicsFormulaCheck.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/MustangPhysicsFormulaCheck.cpp",
+      "source_sha256": "AF7E65CC439AFB539ECB9E9E426A8BD2FB51B6CAC1A87789135E00384B25D762",
+      "public_sha256": "AF7E65CC439AFB539ECB9E9E426A8BD2FB51B6CAC1A87789135E00384B25D762",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/MustangPrefetchSelfCheck.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/MustangPrefetchSelfCheck.cpp",
+      "source_sha256": "34112B3BDC741AC556D7E2FFD0C0E986A512290EA2FB5007190AE71F6B726AFB",
+      "public_sha256": "34112B3BDC741AC556D7E2FFD0C0E986A512290EA2FB5007190AE71F6B726AFB",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/NFSU-New-PC-Registry.md",
+      "published": "archive/notes/CarStoreAddonPrototype/NFSU-New-PC-Registry.md",
+      "source_sha256": "B319F976F9AA81617807410C91ECF8034A0A189B6C93B75F9D5E7D8D6B81680A",
+      "public_sha256": "7B49FB4754B7CCE4164199BD285323AA49AC8255E7BE3D4481CE937250416F0B",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/NFSU-Save-Migration.md",
+      "published": "archive/notes/CarStoreAddonPrototype/NFSU-Save-Migration.md",
+      "source_sha256": "C612FECEDC6BA21B02AFF74DDE77595BC0EB2C01260AF8D46B9CD7DAC1202EAB",
+      "public_sha256": "0F8B7C857E13EB706E0BFA1A71F9B0E2182363F2853FA38013F88D486E9765F4",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/QuickRaceListNullGuard.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/QuickRaceListNullGuard.cpp",
+      "source_sha256": "2E26DE133BFD0D14B5749B797B9FE21A8F0B321686EFDD5527D7ADA5558E62E4",
+      "public_sha256": "2E26DE133BFD0D14B5749B797B9FE21A8F0B321686EFDD5527D7ADA5558E62E4",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/QuickRaceNullGuard.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/QuickRaceNullGuard.cpp",
+      "source_sha256": "985570E115F6DC81E5A56719C4E6BCF86622345F20E0304FCB8FB50412A5F378",
+      "public_sha256": "FC7A23D72E859E83D29A8BEFDF67496AC11A50CAD4F76267C22D2874FBE919C7",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/QuickRaceProfileNullGuard.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/QuickRaceProfileNullGuard.cpp",
+      "source_sha256": "4239407D70FDF800349706172FC755F7259376DB07487DD31EFC098BC3C79ECB",
+      "public_sha256": "4239407D70FDF800349706172FC755F7259376DB07487DD31EFC098BC3C79ECB",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/QuickRaceProfileNullGuardMulti.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/QuickRaceProfileNullGuardMulti.cpp",
+      "source_sha256": "FFD07C3CFFD9E4846797383BD37A33405CCACC81A383DBE5E431FF1ACE575427",
+      "public_sha256": "FFD07C3CFFD9E4846797383BD37A33405CCACC81A383DBE5E431FF1ACE575427",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/README.md",
+      "published": "archive/notes/CarStoreAddonPrototype/README.md",
+      "source_sha256": "D295B2A534C4B81F54DA7B065AF3C0DA2360DC751659EAAD6D0345E06FDC0657",
+      "public_sha256": "D295B2A534C4B81F54DA7B065AF3C0DA2360DC751659EAAD6D0345E06FDC0657",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/RaceCarBridge-v3.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/RaceCarBridge-v3.cpp",
+      "source_sha256": "3F542A984B6D8151B4FB37F5CEC50D4478187F455DF228109B0584342D84461C",
+      "public_sha256": "3F542A984B6D8151B4FB37F5CEC50D4478187F455DF228109B0584342D84461C",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/RaceCarBridge.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/RaceCarBridge.cpp",
+      "source_sha256": "DB1CCDC2B9C6D1B9FC74EA9C8FE9B4796A187D37525D49C85B987510868D73AC",
+      "public_sha256": "DB1CCDC2B9C6D1B9FC74EA9C8FE9B4796A187D37525D49C85B987510868D73AC",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/RaceCarBridgeMulti.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/RaceCarBridgeMulti.cpp",
+      "source_sha256": "48FABE4F10373A13B027525A6BDFCB62EB347C2D262F97E9EF83F3D3CBB93B0F",
+      "public_sha256": "48FABE4F10373A13B027525A6BDFCB62EB347C2D262F97E9EF83F3D3CBB93B0F",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/RaceCarBridgeReadinessProbe.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/RaceCarBridgeReadinessProbe.cpp",
+      "source_sha256": "7C1C6EE33C0A5FFECC8EF2606E44AB0671BC73597372B922F740B781272F52F1",
+      "public_sha256": "7C1C6EE33C0A5FFECC8EF2606E44AB0671BC73597372B922F740B781272F52F1",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/RaceCarProbe.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/RaceCarProbe.cpp",
+      "source_sha256": "6E1A927A24E86B61C1A8C4E51275273317BD1CF509FEADF2E444C7876DC3D38A",
+      "public_sha256": "6E1A927A24E86B61C1A8C4E51275273317BD1CF509FEADF2E444C7876DC3D38A",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/RaceHangObserver-v3.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/RaceHangObserver-v3.cpp",
+      "source_sha256": "A125C5DFA18D4D4883EA77290F3D68A65942E4794DB14DAA68A740EDB318952E",
+      "public_sha256": "A125C5DFA18D4D4883EA77290F3D68A65942E4794DB14DAA68A740EDB318952E",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/RaceHangObserver.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/RaceHangObserver.cpp",
+      "source_sha256": "BDAD2464DEC1CABA4AF32F88A3A4EF932E39DE8F0C680D0F46C100702B959798",
+      "public_sha256": "BDAD2464DEC1CABA4AF32F88A3A4EF932E39DE8F0C680D0F46C100702B959798",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Repair-CarVisualAssets.ps1",
+      "published": "archive/source/CarStoreAddonPrototype/Repair-CarVisualAssets.ps1",
+      "source_sha256": "56BB5A338B7A5BB14E6FB6DC6F639BD36B5587D1B0E8D315661C5A7A23B8B342",
+      "public_sha256": "56BB5A338B7A5BB14E6FB6DC6F639BD36B5587D1B0E8D315661C5A7A23B8B342",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Repair-NFSURegistry.ps1",
+      "published": "archive/source/CarStoreAddonPrototype/Repair-NFSURegistry.ps1",
+      "source_sha256": "045F200BDEC18C28676C56417FCE4947A82184F678CE5126C5E2E10F87637415",
+      "public_sha256": "045F200BDEC18C28676C56417FCE4947A82184F678CE5126C5E2E10F87637415",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Restore-AddonCore.ps1",
+      "published": "archive/source/CarStoreAddonPrototype/Restore-AddonCore.ps1",
+      "source_sha256": "493F61296F2DE4D9008B21F1063C00F4F7F9602364D55FECB37FB126F283149E",
+      "public_sha256": "493F61296F2DE4D9008B21F1063C00F4F7F9602364D55FECB37FB126F283149E",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Restore-ModelAssemblyProbeV1.ps1",
+      "published": "archive/source/CarStoreAddonPrototype/Restore-ModelAssemblyProbeV1.ps1",
+      "source_sha256": "BCC04893DE9230E2F25FA030D84A65A960A03AEEC07EE807CF21FE2CFB02FBF3",
+      "public_sha256": "BCC04893DE9230E2F25FA030D84A65A960A03AEEC07EE807CF21FE2CFB02FBF3",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Restore-MustangPresentationBaseline.ps1",
+      "published": "archive/source/CarStoreAddonPrototype/Restore-MustangPresentationBaseline.ps1",
+      "source_sha256": "B23F5C229145B36FB2D8E25D3A8F716ED6A2222A201963EA9172E65F4B8CCCFB",
+      "public_sha256": "B23F5C229145B36FB2D8E25D3A8F716ED6A2222A201963EA9172E65F4B8CCCFB",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Restore-SpecialCarPresets.ps1",
+      "published": "archive/source/CarStoreAddonPrototype/Restore-SpecialCarPresets.ps1",
+      "source_sha256": "501D02BAE7659BF638670B62F730FD75B955BA57097B86B057C8D3CA77C34FAF",
+      "public_sha256": "501D02BAE7659BF638670B62F730FD75B955BA57097B86B057C8D3CA77C34FAF",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/TWO_CAR_CATALOG_RECOVERY_2026-12-02.md",
+      "published": "archive/notes/CarStoreAddonPrototype/TWO_CAR_CATALOG_RECOVERY_2026-12-02.md",
+      "source_sha256": "FBD292F1A67769F428FCCD58071106D5CCDFFFFA9B90B195E613736681ED0D33",
+      "public_sha256": "FBD292F1A67769F428FCCD58071106D5CCDFFFFA9B90B195E613736681ED0D33",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Toggle-AI-Isolation.ps1",
+      "published": "archive/source/CarStoreAddonPrototype/Toggle-AI-Isolation.ps1",
+      "source_sha256": "807ACFB2BAADA5D32D4C80FA703FAF75E31B3EC73DEEE8E8F1257ED2E438E5E7",
+      "public_sha256": "807ACFB2BAADA5D32D4C80FA703FAF75E31B3EC73DEEE8E8F1257ED2E438E5E7",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Toggle-AIOpponentControlProbe.ps1",
+      "published": "archive/source/CarStoreAddonPrototype/Toggle-AIOpponentControlProbe.ps1",
+      "source_sha256": "B0E0C19E41978804AE7D98D5C68FAED15857E8AFD59F530CD3CF861364637984",
+      "public_sha256": "B0E0C19E41978804AE7D98D5C68FAED15857E8AFD59F530CD3CF861364637984",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/TrackLoadWorldNullGuard.cpp",
+      "published": "archive/source/CarStoreAddonPrototype/TrackLoadWorldNullGuard.cpp",
+      "source_sha256": "57EA4B67CA08942F19E5433852B4069662F7774E4896EE7F27B20599577B7AC7",
+      "public_sha256": "57EA4B67CA08942F19E5433852B4069662F7774E4896EE7F27B20599577B7AC7",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/UnifiedBankValidation/InspectBank.cs",
+      "published": "archive/source/CarStoreAddonPrototype/UnifiedBankValidation/InspectBank.cs",
+      "source_sha256": "F7C479E8FCE83FFEEF4212CAF9FCB2B71208AA2676BF6E0E1CFA944C9F3EF0D9",
+      "public_sha256": "F7C479E8FCE83FFEEF4212CAF9FCB2B71208AA2676BF6E0E1CFA944C9F3EF0D9",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/UnifiedBankValidation/NuGet.Config",
+      "published": "archive/source/CarStoreAddonPrototype/UnifiedBankValidation/NuGet.Config",
+      "source_sha256": "E497501960554D323EEF45860C14474958ACCD1AE7F3AE6F95B10E4C1D340401",
+      "public_sha256": "E497501960554D323EEF45860C14474958ACCD1AE7F3AE6F95B10E4C1D340401",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/UnifiedBankValidation/Program.cs",
+      "published": "archive/source/CarStoreAddonPrototype/UnifiedBankValidation/Program.cs",
+      "source_sha256": "E8C11B459C739E858A6946A99D20CDF283DB5F654A7F87053AE0557DE5FC2042",
+      "public_sha256": "E8C11B459C739E858A6946A99D20CDF283DB5F654A7F87053AE0557DE5FC2042",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/UnifiedBankValidation/UnifiedBankValidation.csproj",
+      "published": "archive/source/CarStoreAddonPrototype/UnifiedBankValidation/UnifiedBankValidation.csproj",
+      "source_sha256": "CD5A5177B83129CDC7495289DFAB5A0F4414A7DED8FFB96112172BDEFE9DECD6",
+      "public_sha256": "CD5A5177B83129CDC7495289DFAB5A0F4414A7DED8FFB96112172BDEFE9DECD6",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Validate-MustangFrontFitment.mjs",
+      "published": "archive/source/CarStoreAddonPrototype/Validate-MustangFrontFitment.mjs",
+      "source_sha256": "17FA19AB718624087DB3902E274971C4B14F6DED878539582AE678812BDC2F21",
+      "public_sha256": "17FA19AB718624087DB3902E274971C4B14F6DED878539582AE678812BDC2F21",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Validate-MustangResidentBank.mjs",
+      "published": "archive/source/CarStoreAddonPrototype/Validate-MustangResidentBank.mjs",
+      "source_sha256": "AC2E42F30B34857DE232D0C3D044C5C7DB0DD17973C741CC5EB500042FB3D903",
+      "public_sha256": "E3FEFA76F28837F88132A60A20221D5BE33C126EEDB9BC227EE14A6E99853BDE",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Validate-MustangRideHandling.mjs",
+      "published": "archive/source/CarStoreAddonPrototype/Validate-MustangRideHandling.mjs",
+      "source_sha256": "DC06D15D7EF313360AFF759EDDD393D8B0DBCF4B496AA4560BFB82278D6F668B",
+      "public_sha256": "DC06D15D7EF313360AFF759EDDD393D8B0DBCF4B496AA4560BFB82278D6F668B",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Validate-MustangStreamRanges.mjs",
+      "published": "archive/source/CarStoreAddonPrototype/Validate-MustangStreamRanges.mjs",
+      "source_sha256": "4B4283ABAD0090D836F51F47C9AF0BCC816F3C43806B3B2F659EFF34B16E1F56",
+      "public_sha256": "4B4283ABAD0090D836F51F47C9AF0BCC816F3C43806B3B2F659EFF34B16E1F56",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Validate-MustangTexturePrefetch.mjs",
+      "published": "archive/source/CarStoreAddonPrototype/Validate-MustangTexturePrefetch.mjs",
+      "source_sha256": "7ECA18E52BE9A771205074B0BCC015630C0991AD0C35CB77ACD6E5A3B28A0C0B",
+      "public_sha256": "E41615F6B26ADBF202D1F349D0AB7EF347D5D40633FDC535029B626EC72270FE",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/Validate-MustangUnifiedBank.ps1",
+      "published": "archive/source/CarStoreAddonPrototype/Validate-MustangUnifiedBank.ps1",
+      "source_sha256": "B5BF5AA0B372A6C73F4495C0731604F690C1990B5F4801639D06B7757EE35623",
+      "public_sha256": "B5BF5AA0B372A6C73F4495C0731604F690C1990B5F4801639D06B7757EE35623",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/analyze_race_hang_v3.py",
+      "published": "archive/source/CarStoreAddonPrototype/analyze_race_hang_v3.py",
+      "source_sha256": "EF81C22E52F8C549409160D644164FEA6AE3E2DDC08FC66C448F22B7218B7913",
+      "public_sha256": "EF81C22E52F8C549409160D644164FEA6AE3E2DDC08FC66C448F22B7218B7913",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/build-acura-render-null-guard.cmd",
+      "published": "archive/source/CarStoreAddonPrototype/build-acura-render-null-guard.cmd",
+      "source_sha256": "1FBCB4DCB8222F85157B2EE8D94F2308F79E99EECBA88CED8CBCC6CD02A15587",
+      "public_sha256": "1FBCB4DCB8222F85157B2EE8D94F2308F79E99EECBA88CED8CBCC6CD02A15587",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/build-addon-presentation-fix.cmd",
+      "published": "archive/source/CarStoreAddonPrototype/build-addon-presentation-fix.cmd",
+      "source_sha256": "148F4E112DBED14760F20137877BE3CC7785C74A7D06A32A0A2C2D0FA184E1AE",
+      "public_sha256": "148F4E112DBED14760F20137877BE3CC7785C74A7D06A32A0A2C2D0FA184E1AE",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/build-addon-presentation-texture-prefetch.cmd",
+      "published": "archive/source/CarStoreAddonPrototype/build-addon-presentation-texture-prefetch.cmd",
+      "source_sha256": "E84AB1112C438E29F677880010D84FE3B35338F9CADCFED6D33A07970EAF03B5",
+      "public_sha256": "E84AB1112C438E29F677880010D84FE3B35338F9CADCFED6D33A07970EAF03B5",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/build-addon-presentation-unified-bank.cmd",
+      "published": "archive/source/CarStoreAddonPrototype/build-addon-presentation-unified-bank.cmd",
+      "source_sha256": "E93206211E3C785DB53D36095B2FDD45AC2C30D688998F6072383EF1AB799C4F",
+      "public_sha256": "E93206211E3C785DB53D36095B2FDD45AC2C30D688998F6072383EF1AB799C4F",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/build-ai-action-selection-probe.cmd",
+      "published": "archive/source/CarStoreAddonPrototype/build-ai-action-selection-probe.cmd",
+      "source_sha256": "36823DC285FC26B2198D6AFFC4E7EBD13484F61A42506777649907191680CFF3",
+      "public_sha256": "36823DC285FC26B2198D6AFFC4E7EBD13484F61A42506777649907191680CFF3",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/build-ai-opponent-control-probe.cmd",
+      "published": "archive/source/CarStoreAddonPrototype/build-ai-opponent-control-probe.cmd",
+      "source_sha256": "5419B3161EFBBEEA7BA61AE8BDAC2449C1DEFB97526CD14F66069384B2432CE4",
+      "public_sha256": "5419B3161EFBBEEA7BA61AE8BDAC2449C1DEFB97526CD14F66069384B2432CE4",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/build-ai-opponent-telemetry.cmd",
+      "published": "archive/source/CarStoreAddonPrototype/build-ai-opponent-telemetry.cmd",
+      "source_sha256": "0ACE6A9310EF9608AD2B4B798848BB4420A749606D4E79C5D9D75D7C6E1B6D50",
+      "public_sha256": "0ACE6A9310EF9608AD2B4B798848BB4420A749606D4E79C5D9D75D7C6E1B6D50",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/build-ai-race-tuning-restore.cmd",
+      "published": "archive/source/CarStoreAddonPrototype/build-ai-race-tuning-restore.cmd",
+      "source_sha256": "B41BD1B69E5500F06C400326C3EF0455604F0C8EBE9A376BF59D568DD67C0D4E",
+      "public_sha256": "B41BD1B69E5500F06C400326C3EF0455604F0C8EBE9A376BF59D568DD67C0D4E",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/build-caction-trace-disabled.cmd",
+      "published": "archive/source/CarStoreAddonPrototype/build-caction-trace-disabled.cmd",
+      "source_sha256": "9571FD282C00886180BCEFF0C7A3122E5E0966DAD221147B9C7F6BB7C8D283C2",
+      "public_sha256": "ECC6D567B77A92D80EC9CC145169183CDA34BA85529C17832228D1DF0C02ED29",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/build-caction-trace.cmd",
+      "published": "archive/source/CarStoreAddonPrototype/build-caction-trace.cmd",
+      "source_sha256": "D022225156FC860CC7A8BDEB91225B334A45087F4A5821C7C93807CAF4BA777D",
+      "public_sha256": "0430FA231595CDC4EB3531F4C54F82BF5A08E755408C77FD6B100C743C9CDEA1",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/build-coopers-flag-table-guard.cmd",
+      "published": "archive/source/CarStoreAddonPrototype/build-coopers-flag-table-guard.cmd",
+      "source_sha256": "51D70A46DA0BEC8B14934B4A75DCE70DE459D500AD27F58BB69B87E16049EBCF",
+      "public_sha256": "51D70A46DA0BEC8B14934B4A75DCE70DE459D500AD27F58BB69B87E16049EBCF",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/build-coopersalias.cmd",
+      "published": "archive/source/CarStoreAddonPrototype/build-coopersalias.cmd",
+      "source_sha256": "D791BBD30F7ACA315418D1AFD09EB544ADA5E0D6622308164F889C8C8BCC3568",
+      "public_sha256": "A878623C78BDCE148FE423661125B99E286ACCD3C7899CF8B7F24C9B5F041C11",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/build-coopersdiag.cmd",
+      "published": "archive/source/CarStoreAddonPrototype/build-coopersdiag.cmd",
+      "source_sha256": "C5CD4314E4D80E3DD59EF9A7ECE790806B9DC9873B095B4226DC07A0F19D9DF7",
+      "public_sha256": "9A3F44D75874BFC16C46DA462F70BC7BC4A93069FB924A15036AB81A27984193",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/build-coopersfix.cmd",
+      "published": "archive/source/CarStoreAddonPrototype/build-coopersfix.cmd",
+      "source_sha256": "640168E3BB3D01609F7A8D0162CADEFDE7DF37F0B4FE6F7C052B0CDA78776B7F",
+      "public_sha256": "118E397784B331C4403613FB65524D7EE57A755597D9794C0A2415FAD55721EC",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/build-customize.cmd",
+      "published": "archive/source/CarStoreAddonPrototype/build-customize.cmd",
+      "source_sha256": "3795E4BD319BE22BC40DED67A19BF19A84631C65999B234524B408F1B4EA1FC6",
+      "public_sha256": "FCD2D91231E4DFBBBEEDFB06661F132DCB0E35D7D7298D793BE6DC7D96E3D6D2",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/build-lookup.cmd",
+      "published": "archive/source/CarStoreAddonPrototype/build-lookup.cmd",
+      "source_sha256": "5371073824E6BAAEFCA59FE9ABD7E5CA1E8A34188E74F433DCD9B7382D249F86",
+      "public_sha256": "B276D5A0613FA0970DDA1E130056A338CC54F017A7036EEB14309CAC5976DD71",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/build-mingw.cmd",
+      "published": "archive/source/CarStoreAddonPrototype/build-mingw.cmd",
+      "source_sha256": "AF070D3CBFC81B8DBA68EF2EDB3B27C16AEBA38D2F3F544F059A8061B874BC74",
+      "public_sha256": "27052340A5ED99B170DEE955A2B105B1AC1422079A0C9059E0AE0B5DBA782481",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/build-model-assembly-probe.cmd",
+      "published": "archive/source/CarStoreAddonPrototype/build-model-assembly-probe.cmd",
+      "source_sha256": "66DAD7211BB2B6C271DEE0C9368F1A2B68CD6FF1320C70A9BFA8F61772E28DF0",
+      "public_sha256": "66DAD7211BB2B6C271DEE0C9368F1A2B68CD6FF1320C70A9BFA8F61772E28DF0",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/build-mustang-physics-formula-check.cmd",
+      "published": "archive/source/CarStoreAddonPrototype/build-mustang-physics-formula-check.cmd",
+      "source_sha256": "7CCB6623855160A8CF05CE96E3562C98CEA148092B1512CA56DF447D085C3128",
+      "public_sha256": "7CCB6623855160A8CF05CE96E3562C98CEA148092B1512CA56DF447D085C3128",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/build-quickrace-list-null-guard.cmd",
+      "published": "archive/source/CarStoreAddonPrototype/build-quickrace-list-null-guard.cmd",
+      "source_sha256": "D62E0B76F531FE44F876EE192A3DA2D7A27D81ADE4E889E7055DDF46E809C85C",
+      "public_sha256": "D62E0B76F531FE44F876EE192A3DA2D7A27D81ADE4E889E7055DDF46E809C85C",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/build-quickrace-profile-null-guard-multi.cmd",
+      "published": "archive/source/CarStoreAddonPrototype/build-quickrace-profile-null-guard-multi.cmd",
+      "source_sha256": "005F8452AA9E059DF5F757248DA2E2CFC795D1D77CD880EE6C6A7480B6201C69",
+      "public_sha256": "005F8452AA9E059DF5F757248DA2E2CFC795D1D77CD880EE6C6A7480B6201C69",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/build-quickrace-profile-null-guard.cmd",
+      "published": "archive/source/CarStoreAddonPrototype/build-quickrace-profile-null-guard.cmd",
+      "source_sha256": "12755FB63EE52579B08409AB89D7A432E91E0F542AABD1EB7FCF83B29C13FDF9",
+      "public_sha256": "12755FB63EE52579B08409AB89D7A432E91E0F542AABD1EB7FCF83B29C13FDF9",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/build-race-bridge-multi.cmd",
+      "published": "archive/source/CarStoreAddonPrototype/build-race-bridge-multi.cmd",
+      "source_sha256": "12D354DE212B7B0C44285D5105C25B7AD4E634EFD05AE82CFBC01DA6AD39D358",
+      "public_sha256": "12D354DE212B7B0C44285D5105C25B7AD4E634EFD05AE82CFBC01DA6AD39D358",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/build-race-bridge-v3.cmd",
+      "published": "archive/source/CarStoreAddonPrototype/build-race-bridge-v3.cmd",
+      "source_sha256": "718425EC3E36AB17A0B37C3CCA3C25BE9A933EC3AF373D84404BB4CEEE2516A7",
+      "public_sha256": "591A3A94D2C361BBAEA1AA9B24B1930D63A3280689C72041907A40FE1037790F",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/build-readiness-probe.cmd",
+      "published": "archive/source/CarStoreAddonPrototype/build-readiness-probe.cmd",
+      "source_sha256": "2D08B8E46557ECA9A61A56BD2FB615E09579B8E9BA3E20BB383DE0A8B8400392",
+      "public_sha256": "2E7C96D12B8B6F80C9FB9E18C1B442669DBFA64844FC35B8A6D3838B36B75068",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/build-resolverprobe.cmd",
+      "published": "archive/source/CarStoreAddonPrototype/build-resolverprobe.cmd",
+      "source_sha256": "6C42BD633A72041E7850ECB0E41E34E8DAC88C1E6249B440F633C68654ED653B",
+      "public_sha256": "18C60598F1375FE4EC42EF687E2BB4F975360C701258E667B640462AA7F06D88",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/build-resolverprobe2.cmd",
+      "published": "archive/source/CarStoreAddonPrototype/build-resolverprobe2.cmd",
+      "source_sha256": "FAB705CAC830BE5EEEC9534FB41B6FD42B9E46EB8FB083AA4D86A9FCBAFA91E0",
+      "public_sha256": "D8B2DD8EFCC29100A3C3E186F4214F5C79DF1786394CB9860CE9181A725732B5",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/build-resolverprobe3.cmd",
+      "published": "archive/source/CarStoreAddonPrototype/build-resolverprobe3.cmd",
+      "source_sha256": "EFCECDB7CEA6A0CACD3668A93FA4B6A9B76ED6D202A945B8D9CD5199628B83A1",
+      "public_sha256": "3B6C8040F9AC16BF8B8410704C6091A6EAD126A1D328C870B32060C208F08B24",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/build-two-cars.cmd",
+      "published": "archive/source/CarStoreAddonPrototype/build-two-cars.cmd",
+      "source_sha256": "DBD66AA6A4DB56D5DD9FB05074A8A4A6AEBCBF07A9CBB4659C33D80F6C8D7294",
+      "public_sha256": "DBD66AA6A4DB56D5DD9FB05074A8A4A6AEBCBF07A9CBB4659C33D80F6C8D7294",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/check-mustang-prefetch.cmd",
+      "published": "archive/source/CarStoreAddonPrototype/check-mustang-prefetch.cmd",
+      "source_sha256": "AAC275FE712E1FE10C232BAEF198B80F9A118F1E7E7D55D84C8DDC02B5717790",
+      "public_sha256": "AAC275FE712E1FE10C232BAEF198B80F9A118F1E7E7D55D84C8DDC02B5717790",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/find_callers.js",
+      "published": "archive/source/CarStoreAddonPrototype/find_callers.js",
+      "source_sha256": "1DCAB4DBB0360F3EBFCC2B9F388E1FE948ECF93769D8591F5064BEF8213F7C22",
+      "public_sha256": "1DCAB4DBB0360F3EBFCC2B9F388E1FE948ECF93769D8591F5064BEF8213F7C22",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/verify-model-bounds.ps1",
+      "published": "archive/source/CarStoreAddonPrototype/verify-model-bounds.ps1",
+      "source_sha256": "F60FDE3665BF30D900D1B6B81627635AE9EE982B1A731AF615EBEA09ED993E1B",
+      "public_sha256": "F60FDE3665BF30D900D1B6B81627635AE9EE982B1A731AF615EBEA09ED993E1B",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/verify_allcars_signatures.js",
+      "published": "archive/source/CarStoreAddonPrototype/verify_allcars_signatures.js",
+      "source_sha256": "CB05898D11104D2E3F7CD6F6C7778711F5B3B40620A9329471E78919CC4EC20B",
+      "public_sha256": "CB05898D11104D2E3F7CD6F6C7778711F5B3B40620A9329471E78919CC4EC20B",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/verify_caction_trace.js",
+      "published": "archive/source/CarStoreAddonPrototype/verify_caction_trace.js",
+      "source_sha256": "CEB1AB32C88B6C00B9D1CBB5836D5C60A507622B69BF863A34630B36166B7CFA",
+      "public_sha256": "CEB1AB32C88B6C00B9D1CBB5836D5C60A507622B69BF863A34630B36166B7CFA",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/verify_coopersalias_signatures.js",
+      "published": "archive/source/CarStoreAddonPrototype/verify_coopersalias_signatures.js",
+      "source_sha256": "98BC33458D5062819CF7BBDE36DE44AF5DFAE793BF8F120C29E06E9B3CFE0A29",
+      "public_sha256": "98BC33458D5062819CF7BBDE36DE44AF5DFAE793BF8F120C29E06E9B3CFE0A29",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/verify_coopersdiag_signatures.js",
+      "published": "archive/source/CarStoreAddonPrototype/verify_coopersdiag_signatures.js",
+      "source_sha256": "AF1B59B6B4BFB44B7448ED50536B33AE691792CDF22A589944ABEE2F92BABC65",
+      "public_sha256": "AF1B59B6B4BFB44B7448ED50536B33AE691792CDF22A589944ABEE2F92BABC65",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/verify_coopersfix_signatures.js",
+      "published": "archive/source/CarStoreAddonPrototype/verify_coopersfix_signatures.js",
+      "source_sha256": "C8528F9071498A3DB36D07CC5F183D45407AA551A131A74B88F42185EBAD30A2",
+      "public_sha256": "C8528F9071498A3DB36D07CC5F183D45407AA551A131A74B88F42185EBAD30A2",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/verify_customize_trace_signatures.js",
+      "published": "archive/source/CarStoreAddonPrototype/verify_customize_trace_signatures.js",
+      "source_sha256": "0B537968B33C4CCBAE69EC00B52AD0333027A2A200FBB72099AAE47F59CD88F0",
+      "public_sha256": "0B537968B33C4CCBAE69EC00B52AD0333027A2A200FBB72099AAE47F59CD88F0",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/verify_fallbackprobe_signatures.js",
+      "published": "archive/source/CarStoreAddonPrototype/verify_fallbackprobe_signatures.js",
+      "source_sha256": "966D1E8F9A275C26605E0E7D701EB805ED7D96722897C1E50F35CD5A1043EDE2",
+      "public_sha256": "966D1E8F9A275C26605E0E7D701EB805ED7D96722897C1E50F35CD5A1043EDE2",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/verify_lookup_signatures.js",
+      "published": "archive/source/CarStoreAddonPrototype/verify_lookup_signatures.js",
+      "source_sha256": "B23038AF6CE7B2F3B7A8342182F2A644F0B89E2FA91C70C073750C66B92845C5",
+      "public_sha256": "B23038AF6CE7B2F3B7A8342182F2A644F0B89E2FA91C70C073750C66B92845C5",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/verify_resolverprobe2_signatures.js",
+      "published": "archive/source/CarStoreAddonPrototype/verify_resolverprobe2_signatures.js",
+      "source_sha256": "1EC0473A5B1DAD3BC08D6EB5DEB0BC832A227FAE05D604F7C993B5D8EE3028DA",
+      "public_sha256": "1EC0473A5B1DAD3BC08D6EB5DEB0BC832A227FAE05D604F7C993B5D8EE3028DA",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/verify_resolverprobe3_signatures.js",
+      "published": "archive/source/CarStoreAddonPrototype/verify_resolverprobe3_signatures.js",
+      "source_sha256": "B9BAC362235476C37E85A43EF14942C802AFF583815D9469BCE1FE37ABBFA7BD",
+      "public_sha256": "B9BAC362235476C37E85A43EF14942C802AFF583815D9469BCE1FE37ABBFA7BD",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/verify_resolverprobe_signatures.js",
+      "published": "archive/source/CarStoreAddonPrototype/verify_resolverprobe_signatures.js",
+      "source_sha256": "72DFBC687A65866A40F091D16493A7ED85141678A65B370D7F1C16397F39C53E",
+      "public_sha256": "72DFBC687A65866A40F091D16493A7ED85141678A65B370D7F1C16397F39C53E",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/verify_safeprobe_signatures.js",
+      "published": "archive/source/CarStoreAddonPrototype/verify_safeprobe_signatures.js",
+      "source_sha256": "3909867D5DFCEDEAE3F5DC7086EE1DA3D31BDE17CDEDE4970EBE7B679BAB62FE",
+      "public_sha256": "3909867D5DFCEDEAE3F5DC7086EE1DA3D31BDE17CDEDE4970EBE7B679BAB62FE",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/verify_signatures.js",
+      "published": "archive/source/CarStoreAddonPrototype/verify_signatures.js",
+      "source_sha256": "9A38D0E8AFE299C31FE44528261BA1796C46C5903D5E7BC32990D4BC372560D9",
+      "public_sha256": "9A38D0E8AFE299C31FE44528261BA1796C46C5903D5E7BC32990D4BC372560D9",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreAddonPrototype/ПРОВЕРКА.md",
+      "published": "archive/notes/CarStoreAddonPrototype/ПРОВЕРКА.md",
+      "source_sha256": "98D15C8F58D4B51531A6C30DB5D849D3C41F1D7E34108AB0423DDEBAF0FE12F1",
+      "public_sha256": "2DB8686FA5EB3CBE884872E7D757592EBE3149A4313C85F1448BCB7F3068FA4D",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreReadOnlyProbe/CarStoreReadOnlyProbe.cpp",
+      "published": "archive/source/CarStoreReadOnlyProbe/CarStoreReadOnlyProbe.cpp",
+      "source_sha256": "97226A4E8A7D198C8B84B3EF3E11DD634D2BCCFB9129B0406C92EC4C795272AC",
+      "public_sha256": "97226A4E8A7D198C8B84B3EF3E11DD634D2BCCFB9129B0406C92EC4C795272AC",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreReadOnlyProbe/README.md",
+      "published": "archive/notes/CarStoreReadOnlyProbe/README.md",
+      "source_sha256": "3717176589F16E41B287B716627CEF19D38E400E76F190E9D8C8C0A40CFBF560",
+      "public_sha256": "059F12E0DCC84DE0E1F49B11C2E860621EA2FC6F48600AA45D0F22F7B29A40B7",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarStoreReadOnlyProbe/build-mingw.cmd",
+      "published": "archive/source/CarStoreReadOnlyProbe/build-mingw.cmd",
+      "source_sha256": "1BD9DE9EB099AC8D0D84958511F67DA0DAAA0F3EE68377BAA8363695296BC193",
+      "public_sha256": "1BD9DE9EB099AC8D0D84958511F67DA0DAAA0F3EE68377BAA8363695296BC193",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "Commit-ProjectChanges.ps1",
+      "published": "archive/source/Commit-ProjectChanges.ps1",
+      "source_sha256": "90142E86910A3F5FFE5F47203A16D71203D0F0056A36C2B9590AF2B14AA40322",
+      "public_sha256": "90142E86910A3F5FFE5F47203A16D71203D0F0056A36C2B9590AF2B14AA40322",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "GeometryCheck/GeometryCheck.csproj",
+      "published": "archive/source/GeometryCheck/GeometryCheck.csproj",
+      "source_sha256": "533E6384651BED7D00A3BC5823ED6CB0B97E82EE4107D529634DD65021C20A9A",
+      "public_sha256": "533E6384651BED7D00A3BC5823ED6CB0B97E82EE4107D529634DD65021C20A9A",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "GeometryCheck/GeometryNameScan.cs",
+      "published": "archive/source/GeometryCheck/GeometryNameScan.cs",
+      "source_sha256": "CA36247B7C03511D5FBF3DC51D2B0783011DCAA5BFA0E65DE65F3FCC5DBC9F8B",
+      "public_sha256": "CA36247B7C03511D5FBF3DC51D2B0783011DCAA5BFA0E65DE65F3FCC5DBC9F8B",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "GeometryCheck/GeometryNameScan.csproj",
+      "published": "archive/source/GeometryCheck/GeometryNameScan.csproj",
+      "source_sha256": "A2C9A07665C04A267231D01CADD30EE7F51DECAF40B27C69625642AC49A60722",
+      "public_sha256": "A2C9A07665C04A267231D01CADD30EE7F51DECAF40B27C69625642AC49A60722",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "GeometryCheck/Program.cs",
+      "published": "archive/source/GeometryCheck/Program.cs",
+      "source_sha256": "048345DE426FFC72FDE9C0DC7BE12347AD41267F9D9C6CA906990657670C0AA9",
+      "public_sha256": "048345DE426FFC72FDE9C0DC7BE12347AD41267F9D9C6CA906990657670C0AA9",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NFSU1_Addon_Cars_HowTo.md",
+      "published": "archive/notes/NFSU1_Addon_Cars_HowTo.md",
+      "source_sha256": "5BB9DB17D98809C7CE4CF1D5691B1457664677D4D8DC211AE833718BF1414BE0",
+      "public_sha256": "47A9E2C89FC11D941A4030E41F5417B1E6675EE90624DD7CA06F80E5427E0D77",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NFSU1_Addon_Garage_Investigation.md",
+      "published": "archive/notes/NFSU1_Addon_Garage_Investigation.md",
+      "source_sha256": "3A2EEFA73EC81CA447DE025FB2358573B5C0A7D4DAB7B3BC9704D8E91785A261",
+      "public_sha256": "19A4972D0D2A5CAE23FBE1D90128AFB6211530CB3B92B74967E58E5DA37D4875",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/Build-MustangGeometry.ps1",
+      "published": "archive/source/NikkiInspect/Build-MustangGeometry.ps1",
+      "source_sha256": "6D796A93AE583665FCD6F5B390DBA14F85BDDBEDF535CD7ED8FFDCFA5086F3CA",
+      "public_sha256": "6D796A93AE583665FCD6F5B390DBA14F85BDDBEDF535CD7ED8FFDCFA5086F3CA",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/BuildMustangBadgingAlias.mjs",
+      "published": "archive/source/NikkiInspect/BuildMustangBadgingAlias.mjs",
+      "source_sha256": "20B594243A9735C01C7B33C19062F198DF5F9880A186BDAB8BBC017FCF5184FB",
+      "public_sha256": "BABBDB84D60A24FC7781E007A3EBA19BA4E63656F7CA5FFB7E7EAA7CFB5D510F",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/BuildMustangFullyIsolated.mjs",
+      "published": "archive/source/NikkiInspect/BuildMustangFullyIsolated.mjs",
+      "source_sha256": "8814EA466DA114DCB90A4472784D5C7476CC965E3BE168E7B151183CA839A637",
+      "public_sha256": "A74592DA88546B492555F0FE3C72C15D093A309CE1D71A505A8F906BB00ED69A",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/BuildMustangGeometry.cs",
+      "published": "archive/source/NikkiInspect/BuildMustangGeometry.cs",
+      "source_sha256": "A65D4C534F5554A6A7749F07E954003EEA63FDD9986A7F75241FAB9C652BB38A",
+      "public_sha256": "A65D4C534F5554A6A7749F07E954003EEA63FDD9986A7F75241FAB9C652BB38A",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/BuildMustangLogo.cs",
+      "published": "archive/source/NikkiInspect/BuildMustangLogo.cs",
+      "source_sha256": "FC5064C6ED919EF4692883E9C9BD5BAA3B93442E0379741D51E2685BEB33FD63",
+      "public_sha256": "FC5064C6ED919EF4692883E9C9BD5BAA3B93442E0379741D51E2685BEB33FD63",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/BuildMustangMeshIsolation.mjs",
+      "published": "archive/source/NikkiInspect/BuildMustangMeshIsolation.mjs",
+      "source_sha256": "D268169BE540CB66D87709C3F4CDCE9F333912BCE7A5D33288F0B48C35ACDCFC",
+      "public_sha256": "CE95A451FF3DF06D6A91B3FCD4317E6ABA751FE5D360B37F9D168BA802A6F5C1",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/BuildMustangMipCounts.mjs",
+      "published": "archive/source/NikkiInspect/BuildMustangMipCounts.mjs",
+      "source_sha256": "DD984B99BACFACB6DF4CE161C726255248C903387F396B1A788A058B3E4174AF",
+      "public_sha256": "E36E05BF9DC595FB4C94C6722BBD7C06B3215287F97BCFF53CC5A3FBF149342E",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/BuildMustangRawIsolatedBank.cs",
+      "published": "archive/source/NikkiInspect/BuildMustangRawIsolatedBank.cs",
+      "source_sha256": "0361EA64BF7835769B9852EF5EF088D9EE18B8A50C39AB811BAE366377890A2B",
+      "public_sha256": "0361EA64BF7835769B9852EF5EF088D9EE18B8A50C39AB811BAE366377890A2B",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/BuildMustangSentraAlias.mjs",
+      "published": "archive/source/NikkiInspect/BuildMustangSentraAlias.mjs",
+      "source_sha256": "5A8BCAD5A836D8D8976CA70CB1B6E5B6105BE1E7D6A38810868B97EE5EB0A8C3",
+      "public_sha256": "31B9974D3B029374210E23D053B4EA42DD1AABD286D3CDE69876A5584121518D",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/BuildMustangTire.cs",
+      "published": "archive/source/NikkiInspect/BuildMustangTire.cs",
+      "source_sha256": "6700B1B60E7313A2E3B64533327FC6BB549CFDCCDBB8633B0A5C5845E937979A",
+      "public_sha256": "6700B1B60E7313A2E3B64533327FC6BB549CFDCCDBB8633B0A5C5845E937979A",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/BuildMustangWithoutDonorTpk.mjs",
+      "published": "archive/source/NikkiInspect/BuildMustangWithoutDonorTpk.mjs",
+      "source_sha256": "A81F0EA5D68435A41576A26B21F38B2EA0ACAE417261992DF518035A35E3992D",
+      "public_sha256": "04B5B1B5DDC4E6128196EA03656C469BFB21F028237F24EEC63A54BC99E0D1DC",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/CalibrateMustangWheels.cs",
+      "published": "archive/source/NikkiInspect/CalibrateMustangWheels.cs",
+      "source_sha256": "3090CA63F387A57A810C2F4118578913D955F0639ACD385B5B569F1E7AACAD3A",
+      "public_sha256": "3090CA63F387A57A810C2F4118578913D955F0639ACD385B5B569F1E7AACAD3A",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/CarAudit.cs",
+      "published": "archive/source/NikkiInspect/CarAudit.cs",
+      "source_sha256": "3F37E450DFBD93F749DD77148EAE01D5F1954B28627830DC3F04C793F635E031",
+      "public_sha256": "3F37E450DFBD93F749DD77148EAE01D5F1954B28627830DC3F04C793F635E031",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/CarAudit.csproj",
+      "published": "archive/source/NikkiInspect/CarAudit.csproj",
+      "source_sha256": "2C19198E5E782CC6C4E886E1D20DB4D3AD21BED432DE4EF477A007A8C14DA2F9",
+      "public_sha256": "2C19198E5E782CC6C4E886E1D20DB4D3AD21BED432DE4EF477A007A8C14DA2F9",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/CheckGT500GeometryKeys.cs",
+      "published": "archive/source/NikkiInspect/CheckGT500GeometryKeys.cs",
+      "source_sha256": "423E9086D8D62B33006B9571C75B67C034F12D0BF98AB7D9EF482E46CFF78479",
+      "public_sha256": "423E9086D8D62B33006B9571C75B67C034F12D0BF98AB7D9EF482E46CFF78479",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/CheckMustangTextureRefs.cs",
+      "published": "archive/source/NikkiInspect/CheckMustangTextureRefs.cs",
+      "source_sha256": "B01FF19CD8CBC9F4C4136DACB063858CDAF1340EB865281E216FC66395928064",
+      "public_sha256": "B01FF19CD8CBC9F4C4136DACB063858CDAF1340EB865281E216FC66395928064",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/CloneMustangDonorParts.cs",
+      "published": "archive/source/NikkiInspect/CloneMustangDonorParts.cs",
+      "source_sha256": "D812F1FE90027DA70CB450E3261F758C6FA34FAC35A5DEA0E909E5FE98DC8399",
+      "public_sha256": "D812F1FE90027DA70CB450E3261F758C6FA34FAC35A5DEA0E909E5FE98DC8399",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/CloneMustangHeadlightTextures.cs",
+      "published": "archive/source/NikkiInspect/CloneMustangHeadlightTextures.cs",
+      "source_sha256": "6A03B6D80F6E9113C4BADABA93BFAEB0F5D1E4C39278175D349ECFC08DF00254",
+      "public_sha256": "6A03B6D80F6E9113C4BADABA93BFAEB0F5D1E4C39278175D349ECFC08DF00254",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/CloneSentraToGT500.cs",
+      "published": "archive/source/NikkiInspect/CloneSentraToGT500.cs",
+      "source_sha256": "06493C8A895F09F985C5274CB9FE3AF0E400490485536AF2BD8FDEE4493C32A9",
+      "public_sha256": "06493C8A895F09F985C5274CB9FE3AF0E400490485536AF2BD8FDEE4493C32A9",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/CompareWheelSource.cs",
+      "published": "archive/source/NikkiInspect/CompareWheelSource.cs",
+      "source_sha256": "EF2D2BD9F25B34FF7C7BEA8E74699FD5AADA762294E9C4FD1198B2846C81A394",
+      "public_sha256": "EF2D2BD9F25B34FF7C7BEA8E74699FD5AADA762294E9C4FD1198B2846C81A394",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/Convert-MustangLogo.mjs",
+      "published": "archive/source/NikkiInspect/Convert-MustangLogo.mjs",
+      "source_sha256": "4F4DB9239ED08F5BD618A212B3A188114F725F0EF438533106CE9F2E138E6E3D",
+      "public_sha256": "4F4DB9239ED08F5BD618A212B3A188114F725F0EF438533106CE9F2E138E6E3D",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/DbCollections.cs",
+      "published": "archive/source/NikkiInspect/DbCollections.cs",
+      "source_sha256": "A5954AD70D075006864C2BF158C4BCDD2FE895FB9F813DA583EDBDB2BA287392",
+      "public_sha256": "A5954AD70D075006864C2BF158C4BCDD2FE895FB9F813DA583EDBDB2BA287392",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/DbCollections.csproj",
+      "published": "archive/source/NikkiInspect/DbCollections.csproj",
+      "source_sha256": "E757486ED8CF151F168A3242C191C6E021152A7EE0413BDEBA959811366C647F",
+      "public_sha256": "E757486ED8CF151F168A3242C191C6E021152A7EE0413BDEBA959811366C647F",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/DumpWheelHardpoints.cs",
+      "published": "archive/source/NikkiInspect/DumpWheelHardpoints.cs",
+      "source_sha256": "4257304619223879A0B425FA7F59308A72911B8AD7FC1412BA4109D61731BB09",
+      "public_sha256": "4257304619223879A0B425FA7F59308A72911B8AD7FC1412BA4109D61731BB09",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/FindHeadlightBanks.cs",
+      "published": "archive/source/NikkiInspect/FindHeadlightBanks.cs",
+      "source_sha256": "292EFB6CFF1500EF42E80BF442A9BBDEA92CFB8357CE97CFB92F52BE42AFF54C",
+      "public_sha256": "292EFB6CFF1500EF42E80BF442A9BBDEA92CFB8357CE97CFB92F52BE42AFF54C",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/InspectCarInfoWheel.cs",
+      "published": "archive/source/NikkiInspect/InspectCarInfoWheel.cs",
+      "source_sha256": "FF2191F17F5169050F31BB69A7FDE8D6921E6227FC86BC083EFB7A0870F6F41A",
+      "public_sha256": "FF2191F17F5169050F31BB69A7FDE8D6921E6227FC86BC083EFB7A0870F6F41A",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/InspectCloneApi.cs",
+      "published": "archive/source/NikkiInspect/InspectCloneApi.cs",
+      "source_sha256": "64152FD77146852B9B58CE34E9C6404EFB5ECF0118DFE8933FB08F148E4192F2",
+      "public_sha256": "64152FD77146852B9B58CE34E9C6404EFB5ECF0118DFE8933FB08F148E4192F2",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/InspectPresetRide.cs",
+      "published": "archive/source/NikkiInspect/InspectPresetRide.cs",
+      "source_sha256": "35BA9C070A5116584A693ECEE6DCCC798674B87EDF348C080511AB3136524B8A",
+      "public_sha256": "35BA9C070A5116584A693ECEE6DCCC798674B87EDF348C080511AB3136524B8A",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/InspectStrBlocks.cs",
+      "published": "archive/source/NikkiInspect/InspectStrBlocks.cs",
+      "source_sha256": "F274D5E82123B4F55029438F0DB2FC549C5934499DA91DBDCB180D4642CAF454",
+      "public_sha256": "F274D5E82123B4F55029438F0DB2FC549C5934499DA91DBDCB180D4642CAF454",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/InspectTpkApi.cs",
+      "published": "archive/source/NikkiInspect/InspectTpkApi.cs",
+      "source_sha256": "D033BFC151398F858F8FE9169592A9FE3ED1E7CFACE97A42CAA1298BC43785C1",
+      "public_sha256": "D033BFC151398F858F8FE9169592A9FE3ED1E7CFACE97A42CAA1298BC43785C1",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/IsolateMustangTextureBanks.cs",
+      "published": "archive/source/NikkiInspect/IsolateMustangTextureBanks.cs",
+      "source_sha256": "A4CA80B73A876015BB5DAF5220FF93226CF42B34E21D9F8520BDE0CDB4AAE142",
+      "public_sha256": "A4CA80B73A876015BB5DAF5220FF93226CF42B34E21D9F8520BDE0CDB4AAE142",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/MustangMeshIsolation/MustangMeshIsolation.csproj",
+      "published": "archive/source/NikkiInspect/MustangMeshIsolation/MustangMeshIsolation.csproj",
+      "source_sha256": "C50726C3A824AE90DFEC9A8238C3B3A95606964DCA08E6BA46219801B714689A",
+      "public_sha256": "C50726C3A824AE90DFEC9A8238C3B3A95606964DCA08E6BA46219801B714689A",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/MustangMeshIsolation/Program.cs",
+      "published": "archive/source/NikkiInspect/MustangMeshIsolation/Program.cs",
+      "source_sha256": "6BA1F80ACDDD55818DD9BAA2C7CFA26604D4480803928B94A3413AFE89E10C04",
+      "public_sha256": "6BA1F80ACDDD55818DD9BAA2C7CFA26604D4480803928B94A3413AFE89E10C04",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/NikkiInspect.csproj",
+      "published": "archive/source/NikkiInspect/NikkiInspect.csproj",
+      "source_sha256": "C6A7252DBA576DA795E7A9E6411F1026F3AE7E099751798C2241C97BC6AEF1E2",
+      "public_sha256": "C6A7252DBA576DA795E7A9E6411F1026F3AE7E099751798C2241C97BC6AEF1E2",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/Program.cs",
+      "published": "archive/source/NikkiInspect/Program.cs",
+      "source_sha256": "50C12CBD4F96CC54B954CDC5A2ACE15198E7DDA3EDEC58E5DE0DE6210793A515",
+      "public_sha256": "50C12CBD4F96CC54B954CDC5A2ACE15198E7DDA3EDEC58E5DE0DE6210793A515",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/TryImportU1Car.cs",
+      "published": "archive/source/NikkiInspect/TryImportU1Car.cs",
+      "source_sha256": "39E0016016A46D30C751AA8671D757A9A6F5112F59B907E6913C8017306C16E4",
+      "public_sha256": "39E0016016A46D30C751AA8671D757A9A6F5112F59B907E6913C8017306C16E4",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/ValidateMustangFullIsolation.cs",
+      "published": "archive/source/NikkiInspect/ValidateMustangFullIsolation.cs",
+      "source_sha256": "80849887545ACC39D372A8F5BA4A55A99280DB56D324B15F06317BC077181180",
+      "public_sha256": "80849887545ACC39D372A8F5BA4A55A99280DB56D324B15F06317BC077181180",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/logo_build_out/Api.cs",
+      "published": "archive/source/NikkiInspect/logo_build_out/Api.cs",
+      "source_sha256": "8929943C59C5A7565C28BFF925E6796D354861A4DBAB3B9734F171E0FA08C76A",
+      "public_sha256": "8929943C59C5A7565C28BFF925E6796D354861A4DBAB3B9734F171E0FA08C76A",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/logo_build_out/Details.cs",
+      "published": "archive/source/NikkiInspect/logo_build_out/Details.cs",
+      "source_sha256": "923066CC73AF9C336F11C708230AEC68C03E1D439CD8D718A6A158C49FBA828C",
+      "public_sha256": "923066CC73AF9C336F11C708230AEC68C03E1D439CD8D718A6A158C49FBA828C",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/logo_build_out/InspectAcuraWheel.cs",
+      "published": "archive/source/NikkiInspect/logo_build_out/InspectAcuraWheel.cs",
+      "source_sha256": "320A6DB84D53017AA249A0D1AE350DA0FF8F68B0ECB8ACA68B2F9BCA5C415A73",
+      "public_sha256": "320A6DB84D53017AA249A0D1AE350DA0FF8F68B0ECB8ACA68B2F9BCA5C415A73",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/logo_build_out/InspectWheels.cs",
+      "published": "archive/source/NikkiInspect/logo_build_out/InspectWheels.cs",
+      "source_sha256": "316E24CEB0010E98C72FF2E83C2C6B8F56070C350CEAD5B02F9D35C6F8E06BE5",
+      "public_sha256": "316E24CEB0010E98C72FF2E83C2C6B8F56070C350CEAD5B02F9D35C6F8E06BE5",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/logo_build_out/TextureApi.cs",
+      "published": "archive/source/NikkiInspect/logo_build_out/TextureApi.cs",
+      "source_sha256": "541FFF3ADBDC1E683F2F586C317B3963E8CA471106D517AAA700D721FEAA7E17",
+      "public_sha256": "541FFF3ADBDC1E683F2F586C317B3963E8CA471106D517AAA700D721FEAA7E17",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/preset_probe/NuGet.Config",
+      "published": "archive/source/NikkiInspect/preset_probe/NuGet.Config",
+      "source_sha256": "964302159308872B9729E1828A1BA897F30634F7BD751CDE11EA8E6FED8CFB97",
+      "public_sha256": "964302159308872B9729E1828A1BA897F30634F7BD751CDE11EA8E6FED8CFB97",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/preset_probe/PresetProbe.csproj",
+      "published": "archive/source/NikkiInspect/preset_probe/PresetProbe.csproj",
+      "source_sha256": "11CF0B69917CB62E12109A8513649C6E1ED0BD5287AAF5FC5E5E60B7DDDC8C03",
+      "public_sha256": "11CF0B69917CB62E12109A8513649C6E1ED0BD5287AAF5FC5E5E60B7DDDC8C03",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/texture_meta_probe/Program.cs",
+      "published": "archive/source/NikkiInspect/texture_meta_probe/Program.cs",
+      "source_sha256": "F63D8C1208AB01D0671177DF7508BD51CC61267EB0E8B38B5226FB3C219E97D0",
+      "public_sha256": "F63D8C1208AB01D0671177DF7508BD51CC61267EB0E8B38B5226FB3C219E97D0",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "NikkiInspect/texture_meta_probe/TextureMetaProbe.csproj",
+      "published": "archive/source/NikkiInspect/texture_meta_probe/TextureMetaProbe.csproj",
+      "source_sha256": "780E8273F1B8302D34AA180FA87A8D3D0ADD718DC9B15144160FD37075605E09",
+      "public_sha256": "780E8273F1B8302D34AA180FA87A8D3D0ADD718DC9B15144160FD37075605E09",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "Program.cs",
+      "published": "archive/source/Program.cs",
+      "source_sha256": "632D006951B6D91AC60C5F48A7CACEEE6C3CCCDDA5A4798184FDAA8B2238D1F1",
+      "public_sha256": "632D006951B6D91AC60C5F48A7CACEEE6C3CCCDDA5A4798184FDAA8B2238D1F1",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "RGMechanicsNullGuard/RGMechanicsBinaryLookupGuard.cpp",
+      "published": "archive/source/RGMechanicsNullGuard/RGMechanicsBinaryLookupGuard.cpp",
+      "source_sha256": "4B5CF739967A6A608A189F7FC8025864B436087B809D2589F5A7939904F4B27D",
+      "public_sha256": "4B5CF739967A6A608A189F7FC8025864B436087B809D2589F5A7939904F4B27D",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "RGMechanicsNullGuard/RGMechanicsCarCountExtend.cpp",
+      "published": "archive/source/RGMechanicsNullGuard/RGMechanicsCarCountExtend.cpp",
+      "source_sha256": "C4BCBF5DC09991CFA745D0273F1B84F4117F58806258A6F263B414E0B32439D6",
+      "public_sha256": "C4BCBF5DC09991CFA745D0273F1B84F4117F58806258A6F263B414E0B32439D6",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "RGMechanicsNullGuard/build-carcount.cmd",
+      "published": "archive/source/RGMechanicsNullGuard/build-carcount.cmd",
+      "source_sha256": "8E00DD67440D8A88BA28CA72986BD73A3942B4D32CA6F605AFB2F6E0ACD7133F",
+      "public_sha256": "46E5B044A596FFFE421B0DFF145E80CFA24E96F98F1AAA03C0DC2BF3C769EDC0",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "RGMechanicsNullGuard/build.cmd",
+      "published": "archive/source/RGMechanicsNullGuard/build.cmd",
+      "source_sha256": "B98A8A6B37EACC900BA4318626D22C60B7F7C89F5E69FA91274CADA6D6EB8A90",
+      "public_sha256": "529C0F84E212026AE43A6946540EB4E5BE77CE040CFA6AFB62AD222D4AAC7965",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "Research.csproj",
+      "published": "archive/source/Research.csproj",
+      "source_sha256": "50B746478410A64AF87D57658614C204FC050D8C3321B5F3911F7B30859DE03D",
+      "public_sha256": "50B746478410A64AF87D57658614C204FC050D8C3321B5F3911F7B30859DE03D",
+      "removed_null_bytes": 0
+    }
+  ]
+}

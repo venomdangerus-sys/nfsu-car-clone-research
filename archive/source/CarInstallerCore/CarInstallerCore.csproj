@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+    <PlatformTarget>x86</PlatformTarget>
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>CarInstallerCore</AssemblyName>
+    <RootNamespace>CarInstallerCore</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Nikki"><HintPath>C:\Games\NFS Addon\Binary\Binary_v2.8.3\Nikki.dll</HintPath></Reference>
+    <Reference Include="CoreExtensions"><HintPath>C:\Games\NFS Addon\Binary\Binary_v2.8.3\CoreExtensions.dll</HintPath></Reference>
+    <Reference Include="LZCompressLib"><HintPath>C:\Games\NFS Addon\Binary\Binary_v2.8.3\LZCompressLib.dll</HintPath></Reference>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,727 @@
+#define WIN32_LEAN_AND_MEAN
+#include <windows.h>
+#include <wincrypt.h>
+#include <cstdint>
+#include <cstdarg>
+#include <cstdio>
+#include <cstring>
+#include <initializer_list>
+#include <string>
+#include <vector>
+
+namespace {
+constexpr uintptr_t kImageBase = 0x00400000;
+constexpr uintptr_t kCarInfoGlobal = 0x00734588;
+constexpr uintptr_t kOriginalCarStore = 0x0075AC60;
+constexpr uintptr_t kOriginalCarStoreCount = 0x0075EE00;
+constexpr uintptr_t kFEObject = 0x00758C28;
+constexpr uintptr_t kInitCall = 0x0041CFA9;
+constexpr uintptr_t kVehicleProbeSite = 0x0056A367;
+constexpr uintptr_t kVehicleProbeContinue = 0x0056A36D;
+constexpr uintptr_t kVehicleProbeEmptyList = 0x0056A394;
+constexpr uintptr_t kStyleFormatCall = 0x0057DD50;
+constexpr uintptr_t kStyleLookupCall = 0x0057DDAB;
+constexpr uintptr_t kStyleResolverEntry = 0x0057D860;
+constexpr uintptr_t kStyleGateSite = 0x0057DC9D;
+constexpr uintptr_t kStyleResolverContinue = 0x0057D866;
+constexpr uintptr_t kStyleGateContinue = 0x0057DCA2;
+constexpr uintptr_t kStyleSelectSite = 0x0057DE4E;
+constexpr uintptr_t kStyleSelectContinue = 0x0057DE56;
+constexpr uintptr_t kStyleSelectEmpty = 0x0057DE7D;
+constexpr uintptr_t kOriginalStyleFormat = 0x00565DA0;
+constexpr uintptr_t kOriginalStyleLookup = 0x0053E400;
+constexpr uintptr_t kOriginalInit = 0x004AC460;
+constexpr uintptr_t kGameHash = 0x004F42F0;
+constexpr uintptr_t kBuildCarRow = 0x004ACB90;
+constexpr uint32_t kCarInfoStride = 0xC90;
+constexpr uint32_t kCarStoreStride = 0x348;
+constexpr uint32_t kOriginalRows = 20;
+constexpr uint32_t kExtendedRows = 21;
+constexpr uint32_t kCoopersIndex = 35;
+constexpr uint32_t kExpectedExeSize = 3178496;
+constexpr uint32_t kExpectedEntryRva = 0x270CB5;
+constexpr char kExpectedSha256[] = "35654F401383BE9AF0DBFF0D11A92220A17579A01030005DE6943E63E03F460F";
+constexpr char kExpectedExePath[] = "C:\\Games\\NFSU Graphics Menu Test\\Speed.exe";
+constexpr uint32_t kExpectedCoopersHash = 0xF74639DA;
+
+using InitFn = void (__cdecl *)(void*, void*);
+using HashFn = uint32_t (__cdecl *)(const char*, const char*);
+
+struct Patch {
+    uintptr_t address;
+    std::vector<uint8_t> expected;
+    std::vector<uint8_t> replacement;
+};
+
+HMODULE g_module = nullptr;
+uint8_t* g_rows = nullptr;
+uint32_t g_count = 0;
+uint32_t g_coopersKey = 0;
+volatile LONG g_initSeen = 0;
+volatile LONG g_installState = 0;
+volatile LONG g_hookStatus = 0;
+volatile LONG g_styleProbeStatus = 0;
+volatile LONG g_initCalls = 0;
+volatile LONG g_lastSelf = 0;
+volatile LONG g_lastCarType = 0;
+volatile LONG g_logLock = 0;
+volatile LONG g_styleCandidateCount[2]{};
+volatile LONG g_styleLookupCount[2]{};
+volatile LONG g_resolverEntryCount = 0;
+volatile LONG g_styleGateCount = 0;
+volatile LONG g_styleRawCount = 0;
+volatile LONG g_styleSelectCount[2]{};
+volatile LONG g_lastStyleIndex = -1;
+volatile LONG g_lastStyleHash = 0;
+extern "C" { volatile LONG g_bogusCarPart = 0; }
+char g_lastStyle[64]{};
+std::string g_logPath;
+
+extern "C" void __cdecl capture_vehicle_context(uint32_t input, uint32_t self, uint32_t carInfo, uint32_t ebp);
+extern "C" void __cdecl capture_style_candidate(const char* text, uint32_t carInfo);
+extern "C" void __cdecl capture_style_lookup(uint32_t result);
+extern "C" void __cdecl capture_style_resolver_entry(uint32_t carObject);
+extern "C" void __cdecl capture_style_gate(uint32_t flag, uint32_t carObject);
+extern "C" void __cdecl capture_style_select(uint32_t originalEsp, uint32_t ecx, uint32_t edx);
+extern "C" __attribute__((naked)) void vehicle_probe_hook();
+extern "C" __attribute__((naked)) void style_format_probe_hook();
+extern "C" __attribute__((naked)) void style_lookup_probe_hook();
+extern "C" __attribute__((naked)) void style_resolver_entry_probe_hook();
+extern "C" __attribute__((naked)) void style_gate_probe_hook();
+extern "C" __attribute__((naked)) void style_select_probe_hook();
+
+void log_line(const char* fmt, ...) {
+    while (InterlockedCompareExchange(&g_logLock, 1, 0) != 0) Sleep(0);
+    if (g_logPath.empty()) {
+        char profile[MAX_PATH]{};
+        DWORD n = GetEnvironmentVariableA("USERPROFILE", profile, MAX_PATH);
+        if (!n || n >= MAX_PATH) { InterlockedExchange(&g_logLock, 0); return; }
+        const std::string root = std::string(profile) + "\\Documents\\Codex\\_nfs_research\\CarStoreAddonPrototype";
+        CreateDirectoryA((std::string(profile) + "\\Documents\\Codex").c_str(), nullptr);
+        CreateDirectoryA((std::string(profile) + "\\Documents\\Codex\\_nfs_research").c_str(), nullptr);
+        CreateDirectoryA(root.c_str(), nullptr);
+        const std::string logs = root + "\\logs";
+        CreateDirectoryA(logs.c_str(), nullptr);
+        g_logPath = logs + "\\AddonPrototype.log";
+    }
+    SYSTEMTIME st{};
+    GetLocalTime(&st);
+    char body[1200]{};
+    va_list args;
+    va_start(args, fmt);
+    vsnprintf(body, sizeof(body), fmt, args);
+    va_end(args);
+    char line[1500]{};
+    snprintf(line, sizeof(line), "%04u-%02u-%02u %02u:%02u:%02u.%03u  %s\r\n",
+        st.wYear, st.wMonth, st.wDay, st.wHour, st.wMinute, st.wSecond, st.wMilliseconds, body);
+    HANDLE h = CreateFileA(g_logPath.c_str(), FILE_APPEND_DATA, FILE_SHARE_READ, nullptr,
+        OPEN_ALWAYS, FILE_ATTRIBUTE_NORMAL, nullptr);
+    if (h != INVALID_HANDLE_VALUE) {
+        DWORD written = 0;
+        WriteFile(h, line, static_cast<DWORD>(strlen(line)), &written, nullptr);
+        CloseHandle(h);
+    }
+    InterlockedExchange(&g_logLock, 0);
+}
+
+bool hash_file(const char* path, char out[65]) {
+    HCRYPTPROV provider = 0;
+    HCRYPTHASH hash = 0;
+    HANDLE file = INVALID_HANDLE_VALUE;
+    bool ok = false;
+    if (!CryptAcquireContextA(&provider, nullptr, nullptr, PROV_RSA_AES, CRYPT_VERIFYCONTEXT)) goto done;
+    if (!CryptCreateHash(provider, CALG_SHA_256, 0, 0, &hash)) goto done;
+    file = CreateFileA(path, GENERIC_READ, FILE_SHARE_READ | FILE_SHARE_WRITE | FILE_SHARE_DELETE,
+        nullptr, OPEN_EXISTING, FILE_ATTRIBUTE_NORMAL, nullptr);
+    if (file == INVALID_HANDLE_VALUE) goto done;
+    {
+        BYTE buffer[65536];
+        DWORD got = 0;
+        while (ReadFile(file, buffer, sizeof(buffer), &got, nullptr) && got) {
+            if (!CryptHashData(hash, buffer, got, 0)) goto done;
+        }
+        BYTE digest[32];
+        DWORD size = sizeof(digest);
+        if (!CryptGetHashParam(hash, HP_HASHVAL, digest, &size, 0) || size != sizeof(digest)) goto done;
+        for (DWORD i = 0; i < size; ++i) snprintf(out + i * 2, 3, "%02X", digest[i]);
+        out[64] = 0;
+    }
+    ok = true;
+done:
+    if (file != INVALID_HANDLE_VALUE) CloseHandle(file);
+    if (hash) CryptDestroyHash(hash);
+    if (provider) CryptReleaseContext(provider, 0);
+    return ok;
+}
+
+bool verify_exe() {
+    char path[MAX_PATH]{};
+    if (!GetModuleFileNameA(nullptr, path, MAX_PATH) || lstrcmpiA(path, kExpectedExePath) != 0) {
+        log_line("REFUSED: unexpected executable path.");
+        return false;
+    }
+    WIN32_FILE_ATTRIBUTE_DATA attr{};
+    if (!GetFileAttributesExA(path, GetFileExInfoStandard, &attr)) return false;
+    const uint64_t size = (static_cast<uint64_t>(attr.nFileSizeHigh) << 32) | attr.nFileSizeLow;
+    char sha[65]{};
+    if (size != kExpectedExeSize || !hash_file(path, sha) || lstrcmpiA(sha, kExpectedSha256) != 0) {
+        log_line("REFUSED: Speed.exe size/hash mismatch.");
+        return false;
+    }
+    IMAGE_DOS_HEADER dos{};
+    IMAGE_NT_HEADERS32 nt{};
+    if (reinterpret_cast<uintptr_t>(GetModuleHandleA(nullptr)) != kImageBase ||
+        !ReadProcessMemory(GetCurrentProcess(), reinterpret_cast<void*>(kImageBase), &dos, sizeof(dos), nullptr) ||
+        dos.e_magic != IMAGE_DOS_SIGNATURE ||
+        !ReadProcessMemory(GetCurrentProcess(), reinterpret_cast<void*>(kImageBase + dos.e_lfanew), &nt, sizeof(nt), nullptr) ||
+        nt.Signature != IMAGE_NT_SIGNATURE || nt.OptionalHeader.AddressOfEntryPoint != kExpectedEntryRva) {
+        log_line("REFUSED: PE base or entry point mismatch.");
+        return false;
+    }
+    return true;
+}
+
+bool read_mem(uintptr_t address, void* data, size_t size) {
+    SIZE_T got = 0;
+    return ReadProcessMemory(GetCurrentProcess(), reinterpret_cast<void*>(address), data, size, &got) && got == size;
+}
+
+Patch bytes_patch(uintptr_t address, std::initializer_list<uint8_t> expected,
+                  std::initializer_list<uint8_t> replacement) {
+    return Patch{address, std::vector<uint8_t>(expected), std::vector<uint8_t>(replacement)};
+}
+
+Patch imm32_patch(uintptr_t address, std::initializer_list<uint8_t> expected,
+                  size_t offset, uint32_t value) {
+    Patch p{address, std::vector<uint8_t>(expected), std::vector<uint8_t>(expected)};
+    if (offset + 4 <= p.replacement.size()) memcpy(p.replacement.data() + offset, &value, 4);
+    return p;
+}
+
+Patch rel_jmp_patch(uintptr_t address, std::initializer_list<uint8_t> expected,
+                    uintptr_t destination) {
+    Patch p{address, std::vector<uint8_t>(expected), std::vector<uint8_t>(expected.size(), 0x90)};
+    if (p.expected.size() < 5) return p;
+    p.replacement[0] = 0xE9;
+    const int32_t rel = static_cast<int32_t>(destination - (address + 5));
+    memcpy(p.replacement.data() + 1, &rel, sizeof(rel));
+    return p;
+}
+
+Patch rel_call_patch(uintptr_t address, std::initializer_list<uint8_t> expected,
+                     uintptr_t destination) {
+    Patch p{address, std::vector<uint8_t>(expected), std::vector<uint8_t>(expected)};
+    if (p.expected.size() != 5) return p;
+    p.replacement[0] = 0xE8;
+    const int32_t rel = static_cast<int32_t>(destination - (address + 5));
+    memcpy(p.replacement.data() + 1, &rel, sizeof(rel));
+    return p;
+}
+
+bool apply_batch(const std::vector<Patch>& patches) {
+    for (const Patch& p : patches) {
+        std::vector<uint8_t> current(p.expected.size());
+        if (p.expected.size() != p.replacement.size() || !read_mem(p.address, current.data(), current.size()) || current != p.expected) {
+            log_line("REFUSED: code signature mismatch at 0x%08lX.", static_cast<unsigned long>(p.address));
+            return false;
+        }
+    }
+    size_t applied = 0;
+    for (const Patch& p : patches) {
+        DWORD oldProtect = 0;
+        if (!VirtualProtect(reinterpret_cast<void*>(p.address), p.replacement.size(), PAGE_EXECUTE_READWRITE, &oldProtect)) break;
+        memcpy(reinterpret_cast<void*>(p.address), p.replacement.data(), p.replacement.size());
+        FlushInstructionCache(GetCurrentProcess(), reinterpret_cast<void*>(p.address), p.replacement.size());
+        DWORD ignored = 0;
+        VirtualProtect(reinterpret_cast<void*>(p.address), p.replacement.size(), oldProtect, &ignored);
+        ++applied;
+    }
+    if (applied == patches.size()) return true;
+    while (applied) {
+        --applied;
+        const Patch& p = patches[applied];
+        DWORD oldProtect = 0;
+        if (VirtualProtect(reinterpret_cast<void*>(p.address), p.expected.size(), PAGE_EXECUTE_READWRITE, &oldProtect)) {
+            memcpy(reinterpret_cast<void*>(p.address), p.expected.data(), p.expected.size());
+            FlushInstructionCache(GetCurrentProcess(), reinterpret_cast<void*>(p.address), p.expected.size());
+            DWORD ignored = 0;
+            VirtualProtect(reinterpret_cast<void*>(p.address), p.expected.size(), oldProtect, &ignored);
+        }
+    }
+    log_line("REFUSED: patch write failed; rolled back applied code changes.");
+    return false;
+}
+
+bool install_style_probes_early() {
+    if (!verify_exe()) return false;
+    std::vector<Patch> p;
+    p.push_back(rel_jmp_patch(kStyleResolverEntry,
+        {0x81,0xEC,0xA8,0x00,0x00,0x00},
+        reinterpret_cast<uintptr_t>(&style_resolver_entry_probe_hook)));
+    p.push_back(rel_jmp_patch(kStyleGateSite,
+        {0x8B,0x44,0x24,0x14,0x85,0xC0},
+        reinterpret_cast<uintptr_t>(&style_gate_probe_hook)));
+    p.push_back(rel_jmp_patch(kStyleSelectSite,
+        {0x8B,0x54,0x94,0x54,0x85},
+        reinterpret_cast<uintptr_t>(&style_select_probe_hook)));
+    if (!apply_batch(p)) return false;
+    log_line("STYLE_PROBES: resolver/gate/select probes active; unsafe CALL-site wrappers are disabled.",
+        static_cast<unsigned long>(kStyleFormatCall), static_cast<unsigned long>(kStyleLookupCall),
+        static_cast<unsigned long>(kStyleResolverEntry), static_cast<unsigned long>(kStyleGateSite));
+    log_line("STYLE_SELECT_PROBE: records the ten resolved style pointers at 0x%08lX without changing the selected pointer.",
+        static_cast<unsigned long>(kStyleSelectSite));
+    return true;
+}
+
+uint32_t call_game_hash(const char* format, const char* name) {
+    return reinterpret_cast<HashFn>(kGameHash)(format, name);
+}
+
+void build_game_row(uint8_t* output, uint32_t key, uint32_t carIndex) {
+    uintptr_t builder = kBuildCarRow;
+    __asm__ __volatile__(
+        "push %%ebx\n\t"
+        "movl %0, %%ebx\n\t"
+        "movl %1, %%eax\n\t"
+        "movl %2, %%ecx\n\t"
+        "call *%3\n\t"
+        "pop %%ebx\n\t"
+        :
+        : "m" (output), "m" (key), "m" (carIndex), "m" (builder)
+        : "eax", "ecx", "edx", "memory", "cc");
+}
+
+void install_coopers_sidecar() {
+    if (InterlockedCompareExchange(&g_installState, 1, 0) != 0) return;
+    log_line("FE CarStore constructor returned; preparing one COOPERS sidecar row.");
+    if (!verify_exe()) { InterlockedExchange(&g_installState, -1); return; }
+
+    uint32_t carBase = 0;
+    if (!read_mem(kCarInfoGlobal, &carBase, sizeof(carBase)) || !carBase) {
+        log_line("REFUSED: CarTypeInfo base unavailable."); InterlockedExchange(&g_installState, -1); return;
+    }
+    uint8_t car[0xD0 + 4]{};
+    const uintptr_t coopers = static_cast<uintptr_t>(carBase) + kCoopersIndex * kCarInfoStride;
+    if (!read_mem(coopers, car, sizeof(car)) || memcmp(car, "COOPERS", 7) != 0 ||
+        *reinterpret_cast<uint32_t*>(car + 0xD0) != kExpectedCoopersHash) {
+        log_line("REFUSED: CarTypeInfo[35] is not the expected COOPERS record."); InterlockedExchange(&g_installState, -1); return;
+    }
+
+    g_rows = static_cast<uint8_t*>(VirtualAlloc(nullptr, kExtendedRows * kCarStoreStride,
+        MEM_RESERVE | MEM_COMMIT, PAGE_READWRITE));
+    if (!g_rows) { log_line("REFUSED: sidecar allocation failed."); InterlockedExchange(&g_installState, -1); return; }
+    if (!read_mem(kOriginalCarStore, g_rows, kOriginalRows * kCarStoreStride)) {
+        log_line("REFUSED: could not copy the original 20 CarStore rows."); InterlockedExchange(&g_installState, -1); return;
+    }
+    memset(g_rows + kOriginalRows * kCarStoreStride, 0, kCarStoreStride);
+    const char* name = reinterpret_cast<const char*>(coopers);
+    g_coopersKey = call_game_hash("CUSTOMIZABLE_%s", name);
+    if (!g_coopersKey) { log_line("REFUSED: game returned an empty COOPERS FE key."); InterlockedExchange(&g_installState, -1); return; }
+    build_game_row(g_rows + kOriginalRows * kCarStoreStride, g_coopersKey, kCoopersIndex);
+    uint32_t builtModelHash = 0, builtKey = 0;
+    memcpy(&builtModelHash, g_rows + kOriginalRows * kCarStoreStride + 8, 4);
+    memcpy(&builtKey, g_rows + kOriginalRows * kCarStoreStride + 0x344, 4);
+    if (builtModelHash != kExpectedCoopersHash || builtKey != g_coopersKey) {
+        log_line("REFUSED: native row builder produced unexpected fields (model=0x%08X key=0x%08X expectedKey=0x%08X).",
+            builtModelHash, builtKey, g_coopersKey);
+        InterlockedExchange(&g_installState, -1); return;
+    }
+    g_count = kExtendedRows;
+    const uint32_t rows = static_cast<uint32_t>(reinterpret_cast<uintptr_t>(g_rows));
+    const uint32_t end = rows + kExtendedRows * kCarStoreStride;
+    const uint32_t countPtr = static_cast<uint32_t>(reinterpret_cast<uintptr_t>(&g_count));
+    const uint32_t keyPtr = rows + 0x344;
+
+    std::vector<Patch> p;
+    // Quick Race and Customize Ride list builders: redirect the array/count/bounds.
+    p.push_back(imm32_patch(0x004BC176, {0xA1,0x00,0xEE,0x75,0x00}, 1, countPtr));
+    p.push_back(imm32_patch(0x004BC18D, {0xC7,0x45,0xF8,0x60,0xAC,0x75,0x00}, 3, rows));
+    p.push_back(imm32_patch(0x004BC197, {0x3D,0x60,0xAC,0x75,0x00}, 1, rows));
+    p.push_back(imm32_patch(0x004BC19E, {0x3D,0x00,0xEE,0x75,0x00}, 1, end));
+    p.push_back(imm32_patch(0x004BC2C5, {0x8B,0x0D,0x00,0xEE,0x75,0x00}, 2, countPtr));
+    p.push_back(imm32_patch(0x004C66D3, {0xA1,0x00,0xEE,0x75,0x00}, 1, countPtr));
+    p.push_back(imm32_patch(0x004C66F2, {0xBB,0x60,0xAC,0x75,0x00}, 1, rows));
+    p.push_back(imm32_patch(0x004C6700, {0x81,0xFB,0x60,0xAC,0x75,0x00}, 2, rows));
+    p.push_back(imm32_patch(0x004C6708, {0x81,0xFB,0x00,0xEE,0x75,0x00}, 2, end));
+    p.push_back(imm32_patch(0x004C6841, {0x8B,0x0D,0x00,0xEE,0x75,0x00}, 2, countPtr));
+    // All verified car-hash lookups on these paths scan 45 records, allowing index 35.
+    p.push_back(bytes_patch(0x004BC1CB,{0x83,0xF8,0x23},{0x83,0xF8,0x2D}));
+    p.push_back(bytes_patch(0x004BC3FB,{0x83,0xF8,0x23},{0x83,0xF8,0x2D}));
+    p.push_back(bytes_patch(0x004BC51B,{0x83,0xF8,0x23},{0x83,0xF8,0x2D}));
+    p.push_back(bytes_patch(0x004C673B,{0x83,0xF8,0x23},{0x83,0xF8,0x2D}));
+    p.push_back(bytes_patch(0x004AC5DF,{0x83,0xF8,0x23},{0x83,0xF8,0x2D}));
+    // Shared FE key -> CarTypeInfo resolver used by other picker callbacks.
+    p.push_back(bytes_patch(0x004ACCFD,{0x83,0xF8,0x23},{0x83,0xF8,0x2D}));
+    // Generic key resolver reads the sidecar so selecting COOPERS resolves to its FE row.
+    p.push_back(imm32_patch(0x004AC0B0,{0x8B,0x8E,0xD8,0x61,0x00,0x00},2,countPtr));
+    p.back().replacement[1]=0x0D; // mov ecx,[absolute count]
+    p.push_back(imm32_patch(0x004AC0BC,{0x8D,0x96,0x7C,0x23,0x00,0x00},1,keyPtr));
+    p.back().replacement[0]=0xBA; p.back().replacement[5]=0x90; // mov edx,keys; nop
+    p.push_back(imm32_patch(0x004AC0DA,{0x8D,0x84,0x30,0x38,0x20,0x00,0x00},2,rows));
+    p.back().replacement[1]=0x80; p.back().replacement[6]=0x90; // lea eax,[eax+rows]; nop
+    p.push_back(imm32_patch(0x004AC0FE,{0x8D,0x8E,0x7C,0x23,0x00,0x00},1,keyPtr));
+    p.back().replacement[0]=0xB9; p.back().replacement[5]=0x90; // mov ecx,keys; nop
+    p.push_back(bytes_patch(0x004AC10F,{0x83,0xF8,0x14},{0x83,0xF8,0x15}));
+    // NFSU's add-on-wheel fix: this build has the expected 00 8A 44 24 13 84 C0.
+    p.push_back(bytes_patch(0x005696E4,{0x00,0x8A,0x44,0x24,0x13,0x84,0xC0},
+                                      {0x01,0x8A,0x44,0x24,0x13,0x84,0xC0}));
+
+    // Diagnostic plus the known add-on null-part fallback: cache the last valid
+    // +0x490 part pointer, reuse it for a null add-on record, and only take the
+    // native empty-list path before any valid part pointer has been seen.
+    p.push_back(rel_jmp_patch(kVehicleProbeSite,
+        {0x8B,0x89,0x90,0x04,0x00,0x00},
+        reinterpret_cast<uintptr_t>(&vehicle_probe_hook)));
+
+    if (!apply_batch(p)) { InterlockedExchange(&g_installState, -1); return; }
+    log_line("ACTIVE: sidecar=%p rows=%u countPtr=%p COOPERS CarTypeInfo[%u] modelHash=0x%08X key=0x%08X. Quick Race/Customize Ride list and FE-key lookup redirected.",
+        g_rows, g_count, &g_count, kCoopersIndex, builtModelHash, g_coopersKey);
+    InterlockedExchange(&g_installState, 2);
+}
+
+extern "C" void __cdecl capture_vehicle_context(uint32_t input, uint32_t self, uint32_t carInfo, uint32_t ebp) {
+    static volatile LONG loggedCars[128]{};
+    uint32_t carBase = 0;
+    if (!read_mem(kCarInfoGlobal, &carBase, sizeof(carBase)) || carInfo < carBase || ((carInfo - carBase) % kCarInfoStride) != 0) return;
+    const uint32_t index = (carInfo - carBase) / kCarInfoStride;
+    if (index >= 128) return;
+    const LONG recordNumber = InterlockedIncrement(&loggedCars[index]);
+    if (recordNumber > 2) return;
+    char modelName[16]{};
+    read_mem(carInfo, modelName, sizeof(modelName) - 1);
+    modelName[sizeof(modelName) - 1] = 0;
+    uint32_t inputIndex=0,nested=0,nested14=0,nested18=0,nested1c=0,selfCarInfo=0,returnAddress=0;
+    uint32_t in00=0,in04=0,in08=0,in0c=0,in10=0,in20=0,in488=0,in48c=0,in494=0,in498=0,in49c=0;
+    if (input >= 0x10000) {
+        const uintptr_t q=static_cast<uintptr_t>(input);
+        read_mem(q+0x00,&in00,4); inputIndex=in00; read_mem(q+0x04,&in04,4); read_mem(q+0x08,&in08,4);
+        read_mem(q+0x0C,&in0c,4); read_mem(q+0x10,&in10,4); read_mem(q+0x20,&in20,4);
+        read_mem(q+0x488,&in488,4); read_mem(q+0x48C,&in48c,4); read_mem(q+0x490,&nested,4);
+        read_mem(q+0x494,&in494,4); read_mem(q+0x498,&in498,4); read_mem(q+0x49C,&in49c,4);
+        if(nested>=0x10000){read_mem(static_cast<uintptr_t>(nested)+0x14,&nested14,4);read_mem(static_cast<uintptr_t>(nested)+0x18,&nested18,4);read_mem(static_cast<uintptr_t>(nested)+0x1C,&nested1c,4);}
+    }
+    if(self>=0x10000) read_mem(static_cast<uintptr_t>(self)+8,&selfCarInfo,4);
+    if(ebp>=0x10000) read_mem(static_cast<uintptr_t>(ebp)+4,&returnAddress,4);
+    log_line("VEHICLE_PROBE[%s:%u:%ld]: input=%08X index=%u fields=%08X/%08X/%08X/%08X/%08X/%08X input+488..49C=%08X/%08X/%08X/%08X/%08X/%08X nested=%08X nested+14/+18/+1C=%08X/%08X/%08X self=%08X selfCarInfo=%08X carInfo=%08X return=%08X",
+        modelName,index,recordNumber,input,inputIndex,in00,in04,in08,in0c,in10,in20,in488,in48c,nested,in494,in498,in49c,nested,nested14,nested18,nested1c,self,selfCarInfo,carInfo,returnAddress);
+    const LONG cached = InterlockedCompareExchange(&g_bogusCarPart, 0, 0);
+    if (nested) {
+        InterlockedExchange(&g_bogusCarPart, static_cast<LONG>(nested));
+        log_line("VEHICLE_PART_FALLBACK[%s:%u]: action=seed part=%08X", modelName, index, nested);
+    } else {
+        log_line("VEHICLE_PART_FALLBACK[%s:%u]: action=%s observed=00000000 cached=%08lX",
+            modelName, index, cached ? "reuse" : "empty", static_cast<unsigned long>(cached));
+    }
+}
+extern "C" __attribute__((naked)) void vehicle_probe_hook() {
+    __asm__ __volatile__(
+        "pushfl\n\t"
+        "pushal\n\t"
+        "pushl %%ebp\n\t"
+        "pushl %%eax\n\t"
+        "pushl %%esi\n\t"
+        "pushl %%ecx\n\t"
+        "call _capture_vehicle_context\n\t"
+        "addl $16, %%esp\n\t"
+        "popal\n\t"
+        "popfl\n\t"
+        "movl 0x490(%%ecx), %%ecx\n\t"
+        "testl %%ecx, %%ecx\n\t"
+        "jnz 2f\n\t"
+        "movl _g_bogusCarPart, %%ecx\n\t"
+        "testl %%ecx, %%ecx\n\t"
+        "jz 1f\n\t"
+        "jmp *%0\n\t"
+        "2:\n\t"
+        "movl %%ecx, _g_bogusCarPart\n\t"
+        "jmp *%0\n\t"
+        "1:\n\t"
+        "leal 0x20(%%eax), %%edx\n\t"
+        "movl %%edx, -0x28(%%ebp)\n\t"
+        "jmp *%1\n\t"
+        : : "m" (kVehicleProbeContinue), "m" (kVehicleProbeEmptyList) : "memory");
+}
+
+extern "C" void __cdecl capture_style_resolver_entry(uint32_t carObject) {
+    uint32_t index = 0xFFFFFFFFu;
+    const bool readable = read_mem(carObject, &index, sizeof(index));
+    const LONG n = InterlockedIncrement(&g_resolverEntryCount);
+    if (n <= 120) log_line("STYLE_RESOLVER_ENTRY[%ld]: object=%08X index=%u readable=%u",
+        n, carObject, index, readable ? 1u : 0u);
+}
+
+extern "C" void __cdecl capture_style_gate(uint32_t flag, uint32_t carObject) {
+    uint32_t index = 0xFFFFFFFFu;
+    const bool readable = read_mem(carObject, &index, sizeof(index));
+    const LONG n = InterlockedIncrement(&g_styleGateCount);
+    if (n <= 120) log_line("STYLE_GATE[%ld]: object=%08X index=%u readable=%u flag=%08X",
+        n, carObject, index, readable ? 1u : 0u, flag);
+}
+extern "C" void __cdecl capture_style_select(uint32_t originalEsp, uint32_t ecx, uint32_t edx) {
+    static volatile LONG loggedCars[128]{};
+    uint32_t owner=0,index=0xFFFFFFFFu,existing=0;
+    if(originalEsp<0x10000 || !read_mem(static_cast<uintptr_t>(originalEsp)+0xBC,&owner,4) || owner<0x10000 || !read_mem(owner,&index,4) || index>=128) return;
+    const LONG n=InterlockedIncrement(&loggedCars[index]); if(n>2) return;
+    read_mem(static_cast<uintptr_t>(owner)+0x490,&existing,4);
+    uint32_t values[10]{}; unsigned found=0;
+    for(unsigned i=0;i<10;++i) if(read_mem(static_cast<uintptr_t>(originalEsp)+0x54+i*4,&values[i],4)&&values[i]) ++found;
+    char modelName[16]{}; uint32_t carBase=0;
+    if(read_mem(kCarInfoGlobal,&carBase,4)&&carBase>=0x10000) read_mem(static_cast<uintptr_t>(carBase)+index*kCarInfoStride,modelName,sizeof(modelName)-1);
+    modelName[sizeof(modelName)-1]=0;
+    log_line("STYLE_SELECT[%s:%u:%ld]: owner=%08X selectedLoop=%08X seed=%08X existing+490=%08X found=%u slots=%08X,%08X,%08X,%08X,%08X,%08X,%08X,%08X,%08X,%08X",
+        modelName,index,n,owner,ecx,edx,existing,found,values[0],values[1],values[2],values[3],values[4],values[5],values[6],values[7],values[8],values[9]);
+}
+extern "C" void __cdecl capture_style_candidate(const char* text, uint32_t carInfo) {
+    uint32_t carBase = 0;
+    const bool haveBase = read_mem(kCarInfoGlobal, &carBase, sizeof(carBase)) && carBase >= 0x10000;
+    const bool aligned = haveBase && carInfo >= carBase && ((carInfo - carBase) % kCarInfoStride) == 0;
+    const uint32_t index = aligned ? (carInfo - carBase) / kCarInfoStride : 0xFFFFFFFFu;
+    if (aligned && index != kCoopersIndex && index != 3) {
+        InterlockedExchange(&g_lastStyleIndex, -1);
+        return;
+    }
+
+    char token[64]{};
+    bool textReadable = text != nullptr;
+    for (size_t i = 0; textReadable && i + 1 < sizeof(token); ++i) {
+        if (!read_mem(reinterpret_cast<uintptr_t>(text) + i, &token[i], 1)) { textReadable = false; break; }
+        if (token[i] == 0) break;
+    }
+    if (!textReadable || strncmp(token, "_STYLE", 6) != 0) {
+        const LONG raw = InterlockedIncrement(&g_styleRawCount);
+        if (raw <= 24) log_line("STYLE_CANDIDATE_RAW[%ld]: textPtr=%08X carInfo=%08X base=%08X index=%08X readable=%u token='%s'",
+            raw, static_cast<uint32_t>(reinterpret_cast<uintptr_t>(text)), carInfo, carBase, index, textReadable ? 1u : 0u, token);
+        InterlockedExchange(&g_lastStyleIndex, -2);
+        g_lastStyle[0] = 0;
+        return;
+    }
+
+    uint32_t hash = 0;
+    for (const unsigned char* p = reinterpret_cast<const unsigned char*>(token); *p; ++p)
+        hash = hash * 33u + *p;
+    memcpy(g_lastStyle, token, sizeof(g_lastStyle));
+    g_lastStyleHash = static_cast<LONG>(hash);
+    if (!aligned) {
+        const LONG raw = InterlockedIncrement(&g_styleRawCount);
+        if (raw <= 24) log_line("STYLE_CANDIDATE_RAW[%ld]: key='%s' hash=0x%08X carInfo=%08X base=%08X index=invalid",
+            raw, token, hash, carInfo, carBase);
+        InterlockedExchange(&g_lastStyleIndex, -2);
+        return;
+    }
+    g_lastStyleIndex = static_cast<LONG>(index);
+    const unsigned slot = index == kCoopersIndex ? 1u : 0u;
+    const LONG n = InterlockedIncrement(&g_styleCandidateCount[slot]);
+    if (n <= 80) log_line("STYLE_CANDIDATE[%s:%ld]: key='%s' hash=0x%08X carInfo=%08X",
+        index == kCoopersIndex ? "COOPERS" : "NEON", n, token, hash, carInfo);
+}
+
+extern "C" void __cdecl capture_style_lookup(uint32_t result) {
+    const LONG index = InterlockedCompareExchange(&g_lastStyleIndex, -1, -1);
+    if (index != static_cast<LONG>(kCoopersIndex) && index != 3 && index != -2) return;
+    if (index == -2) {
+        const LONG n = InterlockedIncrement(&g_styleRawCount);
+        if (n <= 48) log_line("STYLE_LOOKUP_RAW[%ld]: key='%s' hash=0x%08lX result=%08X",
+            n, g_lastStyle, static_cast<unsigned long>(InterlockedCompareExchange(&g_lastStyleHash, 0, 0)), result);
+        return;
+    }
+    const unsigned slot = index == static_cast<LONG>(kCoopersIndex) ? 1u : 0u;
+    const LONG n = InterlockedIncrement(&g_styleLookupCount[slot]);
+    if (n > 80) return;
+    uint32_t type = 0, key = 0, subtype = 0;
+    if (result >= 0x10000) {
+        read_mem(static_cast<uintptr_t>(result) + 4, &type, sizeof(type));
+        read_mem(static_cast<uintptr_t>(result) + 8, &key, sizeof(key));
+        read_mem(static_cast<uintptr_t>(result) + 0x10, &subtype, sizeof(subtype));
+    }
+    log_line("STYLE_LOOKUP[%s:%ld]: key='%s' hash=0x%08lX result=%08X type=%08X recordKey=%08X subtype=%08X",
+        index == static_cast<LONG>(kCoopersIndex) ? "COOPERS" : "NEON", n, g_lastStyle,
+        static_cast<unsigned long>(InterlockedCompareExchange(&g_lastStyleHash, 0, 0)),
+        result, type, key, subtype);
+}
+
+extern "C" __attribute__((naked)) void style_format_probe_hook() {
+    __asm__ __volatile__(
+        "movl $0x00565DA0, %%eax\n\t"
+        "call *%%eax\n\t"
+        "pushal\n\t"
+        "movl 0x4C(%%esp), %%edx\n\t"
+        "leal 0xAC(%%esp), %%eax\n\t"
+        "pushl %%edx\n\t"
+        "pushl %%eax\n\t"
+        "call _capture_style_candidate\n\t"
+        "addl $8, %%esp\n\t"
+        "popal\n\t"
+        "ret\n\t"
+        : : : "memory");
+}
+
+extern "C" __attribute__((naked)) void style_resolver_entry_probe_hook() {
+    __asm__ __volatile__(
+        "pushfl\n\t"
+        "pushal\n\t"
+        "movl 0x28(%%esp), %%eax\n\t"
+        "pushl %%eax\n\t"
+        "call _capture_style_resolver_entry\n\t"
+        "addl $4, %%esp\n\t"
+        "popal\n\t"
+        "popfl\n\t"
+        "subl $0xA8, %%esp\n\t"
+        "jmp *%0\n\t"
+        : : "m" (kStyleResolverContinue) : "memory");
+}
+
+extern "C" __attribute__((naked)) void style_gate_probe_hook() {
+    __asm__ __volatile__(
+        "pushfl\n\t"
+        "pushal\n\t"
+        "movl 0xE0(%%esp), %%eax\n\t"
+        "movl 0x38(%%esp), %%edx\n\t"
+        "pushl %%eax\n\t"
+        "pushl %%edx\n\t"
+        "call _capture_style_gate\n\t"
+        "addl $8, %%esp\n\t"
+        "popal\n\t"
+        "popfl\n\t"
+        "movl 0x14(%%esp), %%eax\n\t"
+        "testl %%eax, %%eax\n\t"
+        "jmp *%0\n\t"
+        : : "m" (kStyleGateContinue) : "memory");
+}
+extern "C" __attribute__((naked)) void style_select_probe_hook() {
+    __asm__ __volatile__(
+        "pushfl\n\t"
+        "pushal\n\t"
+        "leal 0x24(%%esp), %%eax\n\t"
+        "movl 0x18(%%esp), %%ecx\n\t"
+        "movl 0x14(%%esp), %%edx\n\t"
+        "pushl %%edx\n\t"
+        "pushl %%ecx\n\t"
+        "pushl %%eax\n\t"
+        "call _capture_style_select\n\t"
+        "addl $12, %%esp\n\t"
+        "popal\n\t"
+        "popfl\n\t"
+        "movl 0x54(%%esp,%%edx,4), %%edx\n\t"
+        "testl %%edx, %%edx\n\t"
+        "jz 1f\n\t"
+        "jmp *%0\n\t"
+        "1:\n\t"
+        "jmp *%1\n\t"
+        : : "m" (kStyleSelectContinue), "m" (kStyleSelectEmpty) : "memory");
+}
+extern "C" __attribute__((naked)) void style_lookup_probe_hook() {
+    __asm__ __volatile__(
+        "movl $0x0053E400, %%eax\n\t"
+        "call *%%eax\n\t"
+        "pushal\n\t"
+        "movl 0x1C(%%esp), %%eax\n\t"
+        "pushl %%eax\n\t"
+        "call _capture_style_lookup\n\t"
+        "addl $4, %%esp\n\t"
+        "popal\n\t"
+        "ret\n\t"
+        : : : "memory");
+}
+
+extern "C" void __cdecl car_store_init_hook(void* self, void* carTypeInfo) {
+    reinterpret_cast<InitFn>(kOriginalInit)(self, carTypeInfo);
+    InterlockedExchange(&g_lastSelf, static_cast<LONG>(reinterpret_cast<uintptr_t>(self)));
+    InterlockedExchange(&g_lastCarType, static_cast<LONG>(reinterpret_cast<uintptr_t>(carTypeInfo)));
+    InterlockedIncrement(&g_initCalls);
+    if (self != reinterpret_cast<void*>(kFEObject) || InterlockedCompareExchange(&g_initSeen, 1, 0) != 0) return;
+    install_coopers_sidecar();
+}
+
+bool target_catalog_ready() {
+    uint32_t carBase = 0, reportedSize = 0, storeCount = 0, firstHash = 0;
+    if (!read_mem(kCarInfoGlobal, &carBase, sizeof(carBase)) || carBase < 0x10000 ||
+        !read_mem(static_cast<uintptr_t>(carBase) - 0x0C, &reportedSize, sizeof(reportedSize)) ||
+        !read_mem(kOriginalCarStoreCount, &storeCount, sizeof(storeCount)) ||
+        !read_mem(kOriginalCarStore + 0x08, &firstHash, sizeof(firstHash))) return false;
+    if (reportedSize < 8 + 36 * kCarInfoStride || storeCount != kOriginalRows || firstHash == 0) return false;
+    uint8_t car[0xD4]{};
+    if (!read_mem(static_cast<uintptr_t>(carBase) + kCoopersIndex * kCarInfoStride, car, sizeof(car))) return false;
+    return memcmp(car, "COOPERS", 7) == 0 &&
+        *reinterpret_cast<uint32_t*>(car + 0xD0) == kExpectedCoopersHash;
+}
+
+bool install_init_call() {
+    uint8_t original[5]{};
+    if (!read_mem(kInitCall, original, sizeof(original)) ||
+        original[0] != 0xE8 || original[1] != 0xB2 || original[2] != 0xF4 || original[3] != 0x08 || original[4] != 0x00) {
+        return false;
+    }
+    const uintptr_t hook = reinterpret_cast<uintptr_t>(&car_store_init_hook);
+    const int32_t rel = static_cast<int32_t>(hook - (kInitCall + 5));
+    uint8_t replacement[5]{0xE8};
+    memcpy(replacement + 1, &rel, 4);
+    DWORD oldProtect = 0;
+    if (!VirtualProtect(reinterpret_cast<void*>(kInitCall), sizeof(replacement), PAGE_EXECUTE_READWRITE, &oldProtect)) return false;
+    memcpy(reinterpret_cast<void*>(kInitCall), replacement, sizeof(replacement));
+    FlushInstructionCache(GetCurrentProcess(), reinterpret_cast<void*>(kInitCall), sizeof(replacement));
+    DWORD ignored = 0;
+    VirtualProtect(reinterpret_cast<void*>(kInitCall), sizeof(replacement), oldProtect, &ignored);
+    return true;
+}
+
+DWORD WINAPI diagnostics_thread(void*) {
+    char exePath[MAX_PATH]{};
+    char modulePath[MAX_PATH]{};
+    GetModuleFileNameA(nullptr, exePath, MAX_PATH);
+    GetModuleFileNameA(g_module, modulePath, MAX_PATH);
+    const bool styleInstalled = install_style_probes_early();
+    InterlockedExchange(&g_styleProbeStatus, styleInstalled ? 1 : -1);
+    log_line("MODEL_PROBE: +0x490 caches/reuses the last valid part pointer; native empty-list branch is used only if cache is empty. Add-on wheel fix at 0x005696E4 enabled.");
+    uint8_t site[5]{};
+    read_mem(kInitCall, site, sizeof(site));
+    log_line("DIAG: ASI loaded; module=%s exe=%s imageBase=0x%08lX hookStatus=%ld styleProbeStatus=%ld initCallBytes=%02X %02X %02X %02X %02X",
+        modulePath, exePath, static_cast<unsigned long>(reinterpret_cast<uintptr_t>(GetModuleHandleA(nullptr))),
+        g_hookStatus, g_styleProbeStatus, site[0], site[1], site[2], site[3], site[4]);
+
+    LONG lastCalls = -1;
+    LONG lastState = -99;
+    unsigned readySamples = 0;
+    for (unsigned i = 0; i < 1200; ++i) { // Retry safely until the game has initialized its FE catalog.
+        const LONG calls = InterlockedCompareExchange(&g_initCalls, 0, 0);
+        const LONG state = InterlockedCompareExchange(&g_installState, 0, 0);
+        if (calls != lastCalls || state != lastState) {
+            log_line("DIAG: initCalls=%ld lastSelf=0x%08lX lastCarTypeInfo=0x%08lX expectedSelf=0x%08lX installState=%ld",
+                calls, static_cast<unsigned long>(InterlockedCompareExchange(&g_lastSelf, 0, 0)),
+                static_cast<unsigned long>(InterlockedCompareExchange(&g_lastCarType, 0, 0)),
+                static_cast<unsigned long>(kFEObject), state);
+            lastCalls = calls;
+            lastState = state;
+        }
+        if (state == 0 && target_catalog_ready()) {
+            if (++readySamples >= 3) {
+                log_line("DIAG: FE catalog is initialized; attempting sidecar install even if the constructor call site already ran.");
+                install_coopers_sidecar();
+                readySamples = 0;
+            }
+        } else {
+            readySamples = 0;
+        }
+        if (state == 2 || state == -1) break;
+        Sleep(250);
+    }
+    return 0;
+}
+}
+
+BOOL WINAPI DllMain(HINSTANCE instance, DWORD reason, LPVOID) {
+    if (reason == DLL_PROCESS_ATTACH) {
+        g_module = instance;
+        DisableThreadLibraryCalls(instance);
+        LONG status = -2;
+        if (reinterpret_cast<uintptr_t>(GetModuleHandleA(nullptr)) == kImageBase) {
+            status = install_init_call() ? 1 : -1;
+        }
+        InterlockedExchange(&g_hookStatus, status);
+        if (status != 1) {
+            OutputDebugStringA("CarStoreAddonPrototype: startup call-site signature mismatch; left game code unchanged.\n");
+        }
+        HANDLE thread = CreateThread(nullptr, 0, diagnostics_thread, nullptr, 0, nullptr);
+        if (thread) CloseHandle(thread);
+    }
+    return TRUE;
+}

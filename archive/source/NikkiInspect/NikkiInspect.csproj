@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+    <PlatformTarget>x86</PlatformTarget>
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <StartupObject>Program</StartupObject>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Nikki"><HintPath>C:\Games\NFS Addon\Binary\Binary_v2.8.3\Nikki.dll</HintPath></Reference>
+    <Reference Include="CoreExtensions"><HintPath>C:\Games\NFS Addon\Binary\Binary_v2.8.3\CoreExtensions.dll</HintPath></Reference>
+    <Reference Include="LZCompressLib"><HintPath>C:\Games\NFS Addon\Binary\Binary_v2.8.3\LZCompressLib.dll</HintPath></Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Stray one-off source files left inside previous ad-hoc build output
+         folders; each has its own Main/top-level type and breaks a normal
+         `dotnet build` of this project if compiled alongside Program.cs. -->
+    <Compile Remove="logo_build_out\**" />
+    <Compile Remove="car_audit_out\**" />
+    <Compile Remove="out_dbcollections\**" />
+    <Compile Remove="inspect_texture_api\**" />
+    <Compile Remove="out_mustang_check\**" />
+    <Compile Remove="out\**" />
+    <Compile Remove="out_acura_check\**" />
+    <Compile Remove="preset_probe\**" />
+    <Compile Remove="MustangMeshIsolation\**" />
+    <Compile Remove="texture_meta_probe\**" />
+  </ItemGroup>
+</Project>

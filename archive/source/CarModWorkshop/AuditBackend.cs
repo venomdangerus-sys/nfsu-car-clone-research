@@ -1,0 +1,10 @@
+using System;using System.IO;using System.Linq;using System.Collections.Generic;using System.Globalization;using System.Security.Cryptography;using System.Text.Json;using Nikki.Core;using Nikki.Support.Underground1;
+class AuditBackend{
+ static object Get(object x,string n){try{return x.GetType().GetProperty(n)?.GetValue(x);}catch{return null;}}
+ static string S(object x,string n)=>Get(x,n)?.ToString();
+ static string H(byte[] b){using var h=SHA256.Create();return BitConverter.ToString(h.ComputeHash(b)).Replace("-","");}
+ static int Main(string[] a){try{CultureInfo.CurrentCulture=CultureInfo.InvariantCulture;if(a.Length!=5)throw new Exception("global textures model donor output.json");var db=new Datamap();db.Load(new Options(a[0]));var tex=new Datamap();tex.Load(new Options(a[1]));string owner=db.DBModelParts.Contains(a[2])?a[2]:a[3];var parts=new List<object>();if(db.DBModelParts.Contains(owner)){foreach(var p in db.DBModelParts.Find(owner).ModelCarParts){parts.Add(new{owner,partName=S(p,"PartName"),debugName=S(p,"DebugName"),group=S(p,"CarPartGroupID"),upgradeGroup=S(p,"UpgradeGroupID"),style=S(p,"UpgradeStyle"),lodA=S(p,"GeometryLodA"),lodB=S(p,"GeometryLodB"),lodC=S(p,"GeometryLodC"),lodD=S(p,"GeometryLodD")});}}
+ var textures=new List<object>();foreach(var bank in tex.TPKBlocks)foreach(var t in bank.Textures)textures.Add(new{bank=bank.CollectionName,name=t.CollectionName,key=t.BinKey.ToString("X8"),width=t.Width,height=t.Height,compression=t.Compression.ToString(),mipmaps=t.Mipmaps,dataBytes=t.Data.Length,dataSha256=H(t.Data)});
+ var shared=new List<object>();foreach(var bank in db.TPKBlocks)foreach(var t in bank.Textures)shared.Add(new{bank=bank.CollectionName,name=t.CollectionName,key=t.BinKey.ToString("X8")});
+ var cars=db.CarTypeInfos.Select((c,i)=>new{name=c.CollectionName,index=i,key=c.BinKey.ToString("X8"),manufacturer=c.ManufacturerName,usage=c.UsageType.ToString()}).ToArray();File.WriteAllText(a[4],JsonSerializer.Serialize(new{cars,partsOwner=owner,parts,textures,sharedTextures=shared},new JsonSerializerOptions{WriteIndented=true}));return 0;}catch(Exception ex){Console.Error.WriteLine(ex.ToString());return 1;}}
+}
