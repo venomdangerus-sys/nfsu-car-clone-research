@@ -1,0 +1,14 @@
+*.BIN
+*.LZC
+*.TPK
+*.ASI
+*.EXE
+*.DLL
+*.DMP
+*.7z
+*.rar
+*.zip
+*.sav
+*.profile
+crashdumps/
+logs/
