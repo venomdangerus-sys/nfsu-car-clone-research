@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-03T13:59:35.706Z",
-  "count": 269,
+  "generated_utc": "2026-12-03T14:19:42.417Z",
+  "count": 272,
   "files": [
     {
       "source": "COOPERS_TextureExport/COOPERS_TextureExport.csproj",
@@ -87,10 +87,24 @@
       "removed_null_bytes": 0
     },
     {
+      "source": "CarModWorkshop/AUTO_DONOR_RGM_2026-12-03.md",
+      "published": "archive/notes/CarModWorkshop/AUTO_DONOR_RGM_2026-12-03.md",
+      "source_sha256": "C053E691DF22F7229C3312A27A2593E344E418985154BCE80C6CCF87AE367361",
+      "public_sha256": "73E44D2D9B91E0D345FA728E68AA282E2255C7C5458107CC9953D0380F20FAEA",
+      "removed_null_bytes": 0
+    },
+    {
       "source": "CarModWorkshop/AuditBackend.cs",
       "published": "archive/source/CarModWorkshop/AuditBackend.cs",
-      "source_sha256": "F46975D08BD5D5D5868C71A9F2B3454B402F2F3A8D42B13699436E5DBFF6768C",
-      "public_sha256": "F46975D08BD5D5D5868C71A9F2B3454B402F2F3A8D42B13699436E5DBFF6768C",
+      "source_sha256": "F7E5B85EAE14D045EA48FF70251190FDEBAF26E8C611EA6931A3331C8CD20C82",
+      "public_sha256": "F7E5B85EAE14D045EA48FF70251190FDEBAF26E8C611EA6931A3331C8CD20C82",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarModWorkshop/AutoDonorPlanner.mjs",
+      "published": "archive/source/CarModWorkshop/AutoDonorPlanner.mjs",
+      "source_sha256": "0FF62A771510FB78E122A5BCD47AA0F275373A635E95C1EDD2A26DBEC5BDF979",
+      "public_sha256": "0FF62A771510FB78E122A5BCD47AA0F275373A635E95C1EDD2A26DBEC5BDF979",
       "removed_null_bytes": 0
     },
     {
@@ -103,8 +117,15 @@
     {
       "source": "CarModWorkshop/README_RU.md",
       "published": "archive/notes/CarModWorkshop/README_RU.md",
-      "source_sha256": "0A01DA946D676FCC40EDF11F4117A92F8104FF994633AC4182A1BD9DE2A825FF",
-      "public_sha256": "547BA7B13EEFE7F5654BF3301586096E235D316E03236953F7C4C2AD71FB1328",
+      "source_sha256": "7CA6370EDA87405FA8297A1940DF88183EAF0AE9ACFE6328577019DA422C59E3",
+      "public_sha256": "ED0569EE8E0F374D4DD331316AD85CED5F2DF75A1E9BB79892FB86C51CB5E0ED",
+      "removed_null_bytes": 0
+    },
+    {
+      "source": "CarModWorkshop/Start-AutoDonorPlanner.cmd",
+      "published": "archive/source/CarModWorkshop/Start-AutoDonorPlanner.cmd",
+      "source_sha256": "EDA37AAAE2111BCF98538A988A998C676913A5981D19A5BF17E62B3B89410B16",
+      "public_sha256": "EDA37AAAE2111BCF98538A988A998C676913A5981D19A5BF17E62B3B89410B16",
       "removed_null_bytes": 0
     },
     {
