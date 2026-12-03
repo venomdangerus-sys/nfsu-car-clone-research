@@ -1,0 +1,381 @@
+2026-12-01 21:22:08.576 [AddonPresentationFix] ACTIVE Mustang stock-engine attachment; only XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-01 21:22:19.563 [AddonPresentationFix] ACTIVE Mustang stock-engine attachment; only XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-01 21:23:05.664 [AddonPresentationFix] ACTIVE Mustang stock-engine attachment; only XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-01 21:23:16.038 [AddonPresentationFix] ACTIVE Mustang stock-engine attachment; only XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-01 21:26:00.835 [AddonPresentationFix] ACTIVE Mustang stock-engine attachment; only XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-01 21:28:10.630 [AddonPresentationFix] ACTIVE Mustang stock-engine attachment; only XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-01 21:28:23.110 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=0
+2026-12-01 21:28:27.116 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04654E70 part=0B3663A8 key=5043B088 lod=6FF1FF08/6FF1FF09
+2026-12-01 21:28:27.124 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04655828 part=0B3663A8 key=5043B088 lod=6FF1FF08/6FF1FF09
+2026-12-01 21:28:32.213 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04654E70 part=0B3663A8 key=5043B088 lod=6FF1FF08/6FF1FF09
+2026-12-01 21:28:32.225 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04655828 part=0B3663A8 key=5043B088 lod=6FF1FF08/6FF1FF09
+2026-12-01 21:39:42.140 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra missing-wheel repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-01 21:42:34.710 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra missing-wheel repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-01 21:42:49.435 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=0
+2026-12-01 21:42:53.756 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04701978 part=0B15C3A8 key=5043B088
+2026-12-01 21:42:53.768 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04702330 part=0B15C3A8 key=5043B088
+2026-12-01 21:50:35.292 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra missing-wheel repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-01 21:50:50.590 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=0
+2026-12-01 21:50:58.580 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04698A20 part=03D0E3A8 key=5043B088
+2026-12-01 21:50:58.590 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=046993D8 part=03D0E3A8 key=5043B088
+2026-12-01 21:51:02.527 [AddonPresentationFix] INTRO_ACURA_RIDE ride=04698A20 index=0 model=00163087 wheel=00000000 stockWheel=03D2ED78
+2026-12-01 21:51:48.221 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra missing-wheel repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-01 21:52:02.098 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=0
+2026-12-01 21:52:06.108 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04898A20 part=0CA703A8 key=5043B088
+2026-12-01 21:52:06.118 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=048993D8 part=0CA703A8 key=5043B088
+2026-12-01 22:12:40.583 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra missing-wheel repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-01 22:12:53.196 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=0
+2026-12-01 22:12:57.197 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04668A20 part=0C8AA3A8 key=5043B088
+2026-12-01 22:12:57.206 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=046693D8 part=0C8AA3A8 key=5043B088
+2026-12-01 22:13:01.905 [AddonPresentationFix] INTRO_ACURA_RIDE ride=04668A20 index=0 model=00163087 wheel=00000000 stockWheel=0C8CAD78
+2026-12-01 22:13:01.908 [AddonPresentationFix] INTRO_ACURA_RIDE_REPAIRED ride=04668A20 index=14 wheel=0C8CAD78 model=C322F889
+2026-12-01 22:13:01.912 [AddonPresentationFix] INTRO_ACURA_RIDE ride=046693D8 index=0 model=00163087 wheel=00000000 stockWheel=0C8CAD78
+2026-12-01 22:13:01.915 [AddonPresentationFix] INTRO_ACURA_RIDE_REPAIRED ride=046693D8 index=14 wheel=0C8CAD78 model=C322F889
+2026-12-01 22:13:07.688 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04668A20 part=0C8AA3A8 key=5043B088
+2026-12-01 22:13:07.698 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=046693D8 part=0C8AA3A8 key=5043B088
+2026-12-01 22:41:25.643 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra missing-wheel repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-01 22:41:39.187 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=0
+2026-12-01 22:41:46.938 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04699380 part=0BEB53A8 key=5043B088
+2026-12-01 22:41:46.951 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04699D38 part=0BEB53A8 key=5043B088
+2026-12-01 22:42:33.766 [AddonPresentationFix] INTRO_ACURA_RIDE ride=04699380 index=0 model=00163087 wheel=00000000 stockWheel=0BED5D78
+2026-12-01 22:42:33.769 [AddonPresentationFix] INTRO_ACURA_RIDE_REPAIRED ride=04699380 index=0(unchanged) wheel=0BED5D78 model=C322F889(wheel-only, no index rebind)
+2026-12-01 22:42:33.772 [AddonPresentationFix] INTRO_ACURA_RIDE ride=04699D38 index=0 model=00163087 wheel=00000000 stockWheel=0BED5D78
+2026-12-01 22:42:33.777 [AddonPresentationFix] INTRO_ACURA_RIDE_REPAIRED ride=04699D38 index=0(unchanged) wheel=0BED5D78 model=C322F889(wheel-only, no index rebind)
+2026-12-01 22:44:18.649 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra missing-wheel repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-01 22:44:46.682 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=0
+2026-12-01 22:44:50.692 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04679380 part=0D7F73A8 key=5043B088
+2026-12-01 22:44:50.701 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04679D38 part=0D7F73A8 key=5043B088
+2026-12-01 22:45:05.120 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=0
+2026-12-01 22:45:08.370 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04679380 part=0D7F73A8 key=5043B088
+2026-12-01 22:45:08.380 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04679D38 part=0D7F73A8 key=5043B088
+2026-12-01 22:45:10.838 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04679380 part=0D7F73A8 key=5043B088
+2026-12-01 22:45:10.847 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04679D38 part=0D7F73A8 key=5043B088
+2026-12-01 22:45:12.074 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04679380 part=0D7F73A8 key=5043B088
+2026-12-01 22:45:12.080 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04679D38 part=0D7F73A8 key=5043B088
+2026-12-01 22:45:13.126 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04679380 part=0D7F73A8 key=5043B088
+2026-12-01 22:45:13.134 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04679D38 part=0D7F73A8 key=5043B088
+2026-12-01 22:45:13.745 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04679380 part=0D7F73A8 key=5043B088
+2026-12-01 22:45:13.751 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04679D38 part=0D7F73A8 key=5043B088
+2026-12-01 22:45:14.013 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04679380 part=0D7F73A8 key=5043B088
+2026-12-01 22:45:14.023 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04679D38 part=0D7F73A8 key=5043B088
+2026-12-01 22:45:15.067 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04679380 part=0D7F73A8 key=5043B088
+2026-12-01 22:45:15.073 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04679D38 part=0D7F73A8 key=5043B088
+2026-12-01 22:45:15.467 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04679380 part=0D7F73A8 key=5043B088
+2026-12-01 22:45:15.476 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04679D38 part=0D7F73A8 key=5043B088
+2026-12-01 22:45:15.922 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04679380 part=0D7F73A8 key=5043B088
+2026-12-01 22:45:15.929 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04679D38 part=0D7F73A8 key=5043B088
+2026-12-01 22:45:16.158 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04679380 part=0D7F73A8 key=5043B088
+2026-12-01 22:45:16.163 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04679D38 part=0D7F73A8 key=5043B088
+2026-12-01 22:45:17.807 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04679380 part=0D7F73A8 key=5043B088
+2026-12-01 22:45:17.815 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04679D38 part=0D7F73A8 key=5043B088
+2026-12-01 22:49:37.005 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra missing-wheel repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-01 22:49:49.162 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=0
+2026-12-01 22:49:53.166 [AddonPresentationFix] INTRO_ACURA_RIDE ride=04679380 index=0 model=00163087 wheel=00000000 stockWheel=0D9E3D78
+2026-12-01 22:49:53.169 [AddonPresentationFix] INTRO_ACURA_RIDE_REPAIRED ride=04679380 index=14 wheel=0D9E3D78 model=C322F889
+2026-12-01 22:49:53.174 [AddonPresentationFix] INTRO_ACURA_RIDE ride=04679D38 index=0 model=00163087 wheel=00000000 stockWheel=0D9E3D78
+2026-12-01 22:49:53.178 [AddonPresentationFix] INTRO_ACURA_RIDE_REPAIRED ride=04679D38 index=14 wheel=0D9E3D78 model=C322F889
+2026-12-01 22:53:01.756 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra missing-wheel repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-01 22:53:08.870 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra missing-wheel repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-01 22:53:23.592 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=0
+2026-12-01 22:53:27.604 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=046A9380 part=0D7FF3A8 key=5043B088
+2026-12-01 22:53:27.615 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=046A9D38 part=0D7FF3A8 key=5043B088
+2026-12-01 22:53:38.177 [AddonPresentationFix] INTRO_ACURA_RIDE ride=046A9380 index=0 model=00163087 wheel=00000000 stockWheel=0D81FD78
+2026-12-01 22:53:38.181 [AddonPresentationFix] INTRO_ACURA_RIDE_REPAIRED ride=046A9380 index=14 wheel=0D81FD78 model=C322F889
+2026-12-01 22:53:38.185 [AddonPresentationFix] INTRO_ACURA_RIDE ride=046A9D38 index=0 model=00163087 wheel=00000000 stockWheel=0D81FD78
+2026-12-01 22:53:38.188 [AddonPresentationFix] INTRO_ACURA_RIDE_REPAIRED ride=046A9D38 index=14 wheel=0D81FD78 model=C322F889
+2026-12-01 23:09:27.773 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra missing-wheel repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-01 23:10:00.336 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=0
+2026-12-01 23:10:04.339 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04679380 part=0D8743A8 key=5043B088
+2026-12-01 23:10:04.356 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04679D38 part=0D8743A8 key=5043B088
+2026-12-01 23:11:16.020 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04679380 part=0D8743A8 key=5043B088
+2026-12-01 23:11:16.042 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04679D38 part=0D8743A8 key=5043B088
+2026-12-01 23:11:19.778 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=0
+2026-12-01 23:11:19.812 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04679380 part=0D8743A8 key=5043B088
+2026-12-01 23:11:19.826 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04679D38 part=0D8743A8 key=5043B088
+2026-12-01 23:11:23.722 [AddonPresentationFix] INTRO_ACURA_RIDE ride=04679380 index=0 model=00163087 wheel=00000000 stockWheel=0D894D78
+2026-12-01 23:11:23.729 [AddonPresentationFix] INTRO_ACURA_RIDE_REPAIRED ride=04679380 index=14 wheel=0D894D78 model=C322F889
+2026-12-01 23:11:23.737 [AddonPresentationFix] INTRO_ACURA_RIDE ride=04679D38 index=0 model=00163087 wheel=00000000 stockWheel=0D894D78
+2026-12-01 23:11:23.744 [AddonPresentationFix] INTRO_ACURA_RIDE_REPAIRED ride=04679D38 index=14 wheel=0D894D78 model=C322F889
+2026-12-01 23:12:59.254 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04679380 part=0D8743A8 key=5043B088
+2026-12-01 23:12:59.269 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04679D38 part=0D8743A8 key=5043B088
+2026-12-01 23:26:17.227 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra missing-wheel repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-01 23:28:00.200 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra missing-wheel repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-01 23:28:47.524 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra missing-wheel repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-01 23:30:00.276 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra missing-wheel repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-01 23:33:56.024 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra missing-wheel repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-01 23:34:51.812 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra missing-wheel repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-01 23:44:21.447 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra missing-wheel repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-01 23:44:41.659 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=1
+2026-12-01 23:45:21.573 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04689380 part=0D6C03A8 key=5043B088
+2026-12-01 23:45:21.589 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04689D38 part=0D6C03A8 key=5043B088
+2026-12-01 23:46:08.184 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra missing-wheel repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-01 23:47:53.061 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra missing-wheel repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-01 23:53:40.742 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra missing-wheel repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-02 09:24:00.546 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra missing-wheel repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-02 09:24:18.798 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=0
+2026-12-02 09:35:57.614 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra missing-wheel repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-02 09:36:13.676 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=0
+2026-12-02 09:36:56.814 [AddonPresentationFix] INTRO_ACURA_RIDE ride=04668A20 index=1 model=02CA04DF wheel=0D961A88 stockWheel=0D98CD78
+2026-12-02 09:36:56.825 [AddonPresentationFix] INTRO_ACURA_RIDE ride=046693D8 index=1 model=02CA04DF wheel=0D961A88 stockWheel=0D98CD78
+2026-12-02 09:37:00.557 [AddonPresentationFix] INTRO_ACURA_RIDE ride=04668A20 index=14 model=C322F889 wheel=0D981168 stockWheel=0D98CD78
+2026-12-02 09:37:00.568 [AddonPresentationFix] INTRO_ACURA_RIDE ride=046693D8 index=14 model=C322F889 wheel=0D981168 stockWheel=0D98CD78
+2026-12-02 09:47:44.797 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra missing-wheel repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-02 09:47:57.862 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=0
+2026-12-02 09:52:26.107 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra missing-wheel repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-02 09:52:45.575 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=0
+2026-12-02 10:12:55.752 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra missing-wheel repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-02 10:13:13.078 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=0
+2026-12-02 10:15:51.251 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra missing-wheel repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-02 10:16:04.253 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=0
+2026-12-02 10:19:30.096 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra missing-wheel repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-02 10:19:40.850 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=0
+2026-12-02 10:19:44.402 [AddonPresentationFix] COOPERS_BASE_ATTACHED ride=046B8A20 part=0C2962B8 key=6C72DA74
+2026-12-02 10:19:44.404 [AddonPresentationFix] COOPERS_REARBUMPER_ATTACHED ride=046B8A20 part=0C296318 key=BE8E4774
+2026-12-02 10:19:44.407 [AddonPresentationFix] COOPERS_BODY_ATTACHED ride=046B8A20 part=0C2963A8 key=4DE39CEE
+2026-12-02 10:19:44.410 [AddonPresentationFix] COOPERS_ROOF_ATTACHED ride=046B8A20 part=0C2963D8 key=4DEC6456
+2026-12-02 10:19:44.412 [AddonPresentationFix] COOPERS_HOOD_ATTACHED ride=046B8A20 part=0C2965B8 key=4DE6E88A
+2026-12-02 10:19:44.418 [AddonPresentationFix] COOPERS_HEADLIGHT_ATTACHED ride=046B8A20 part=0C296978 key=F1A6B10A
+2026-12-02 10:19:44.420 [AddonPresentationFix] COOPERS_BRAKELIGHT_ATTACHED ride=046B8A20 part=0C2969D8 key=034A123D
+2026-12-02 10:19:44.423 [AddonPresentationFix] COOPERS_WHEEL_ATTACHED ride=046B8A20 part=0C296A38 key=0BCF6895
+2026-12-02 10:19:44.428 [AddonPresentationFix] COOPERS_BASE_ATTACHED ride=046B93D8 part=0C2962B8 key=6C72DA74
+2026-12-02 10:19:44.430 [AddonPresentationFix] COOPERS_REARBUMPER_ATTACHED ride=046B93D8 part=0C296318 key=BE8E4774
+2026-12-02 10:19:44.434 [AddonPresentationFix] COOPERS_BODY_ATTACHED ride=046B93D8 part=0C2963A8 key=4DE39CEE
+2026-12-02 10:19:44.436 [AddonPresentationFix] COOPERS_ROOF_ATTACHED ride=046B93D8 part=0C2963D8 key=4DEC6456
+2026-12-02 10:19:44.439 [AddonPresentationFix] COOPERS_HOOD_ATTACHED ride=046B93D8 part=0C2965B8 key=4DE6E88A
+2026-12-02 10:19:44.443 [AddonPresentationFix] COOPERS_HEADLIGHT_ATTACHED ride=046B93D8 part=0C296978 key=F1A6B10A
+2026-12-02 10:19:44.446 [AddonPresentationFix] COOPERS_BRAKELIGHT_ATTACHED ride=046B93D8 part=0C2969D8 key=034A123D
+2026-12-02 10:19:44.449 [AddonPresentationFix] COOPERS_WHEEL_ATTACHED ride=046B93D8 part=0C296A38 key=0BCF6895
+2026-12-02 10:21:39.840 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra missing-wheel repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-02 10:21:49.619 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=0
+2026-12-02 10:21:56.587 [AddonPresentationFix] COOPERS_BASE_ATTACHED ride=04569380 part=0D9D62B8 key=6C72DA74
+2026-12-02 10:21:56.589 [AddonPresentationFix] COOPERS_REARBUMPER_ATTACHED ride=04569380 part=0D9D6318 key=BE8E4774
+2026-12-02 10:21:56.592 [AddonPresentationFix] COOPERS_BODY_ATTACHED ride=04569380 part=0D9D63A8 key=4DE39CEE
+2026-12-02 10:21:56.595 [AddonPresentationFix] COOPERS_ROOF_ATTACHED ride=04569380 part=0D9D63D8 key=4DEC6456
+2026-12-02 10:21:56.597 [AddonPresentationFix] COOPERS_HOOD_ATTACHED ride=04569380 part=0D9D65B8 key=4DE6E88A
+2026-12-02 10:21:56.603 [AddonPresentationFix] COOPERS_HEADLIGHT_ATTACHED ride=04569380 part=0D9D6978 key=F1A6B10A
+2026-12-02 10:21:56.605 [AddonPresentationFix] COOPERS_BRAKELIGHT_ATTACHED ride=04569380 part=0D9D69D8 key=034A123D
+2026-12-02 10:21:56.607 [AddonPresentationFix] COOPERS_WHEEL_ATTACHED ride=04569380 part=0D9D6A38 key=0BCF6895
+2026-12-02 10:21:56.619 [AddonPresentationFix] COOPERS_BASE_ATTACHED ride=04569D38 part=0D9D62B8 key=6C72DA74
+2026-12-02 10:21:56.621 [AddonPresentationFix] COOPERS_REARBUMPER_ATTACHED ride=04569D38 part=0D9D6318 key=BE8E4774
+2026-12-02 10:21:56.624 [AddonPresentationFix] COOPERS_BODY_ATTACHED ride=04569D38 part=0D9D63A8 key=4DE39CEE
+2026-12-02 10:21:56.626 [AddonPresentationFix] COOPERS_ROOF_ATTACHED ride=04569D38 part=0D9D63D8 key=4DEC6456
+2026-12-02 10:21:56.628 [AddonPresentationFix] COOPERS_HOOD_ATTACHED ride=04569D38 part=0D9D65B8 key=4DE6E88A
+2026-12-02 10:21:56.633 [AddonPresentationFix] COOPERS_HEADLIGHT_ATTACHED ride=04569D38 part=0D9D6978 key=F1A6B10A
+2026-12-02 10:21:56.636 [AddonPresentationFix] COOPERS_BRAKELIGHT_ATTACHED ride=04569D38 part=0D9D69D8 key=034A123D
+2026-12-02 10:21:56.639 [AddonPresentationFix] COOPERS_WHEEL_ATTACHED ride=04569D38 part=0D9D6A38 key=0BCF6895
+2026-12-02 10:32:14.506 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra missing-wheel repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-02 10:32:25.784 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=0
+2026-12-02 10:44:42.382 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra missing-wheel repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-02 11:10:13.009 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=0
+2026-12-02 11:20:01.271 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra missing-wheel repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-02 11:20:15.994 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=0
+2026-12-02 11:28:02.391 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra missing-wheel repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-02 11:28:15.721 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=0
+2026-12-02 11:28:24.576 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04549380 part=0D81B3A8 key=5043B088
+2026-12-02 11:28:24.624 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04549D38 part=0D81B3A8 key=5043B088
+2026-12-02 11:28:26.156 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04549380 part=0D81B3A8 key=5043B088
+2026-12-02 11:28:26.199 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04549D38 part=0D81B3A8 key=5043B088
+2026-12-02 11:28:29.880 [AddonPresentationFix] INTRO_ACURA_RIDE ride=04549380 index=0 model=00163087 wheel=00000000 stockWheel=0D83BD78
+2026-12-02 11:28:29.892 [AddonPresentationFix] INTRO_ACURA_RIDE_REPAIRED ride=04549380 index=14 wheel=0D83BD78 model=C322F889
+2026-12-02 11:28:29.904 [AddonPresentationFix] INTRO_ACURA_RIDE ride=04549D38 index=0 model=00163087 wheel=00000000 stockWheel=0D83BD78
+2026-12-02 11:28:29.911 [AddonPresentationFix] INTRO_ACURA_RIDE_REPAIRED ride=04549D38 index=14 wheel=0D83BD78 model=C322F889
+2026-12-02 11:36:49.416 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra stock-body repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-02 11:37:00.693 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=0
+2026-12-02 11:37:08.436 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04558A20 part=0D9563A8 key=5043B088
+2026-12-02 11:37:08.443 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=045593D8 part=0D9563A8 key=5043B088
+2026-12-02 11:37:12.914 [AddonPresentationFix] INTRO_ACURA_RIDE ride=04558A20 index=0 model=00163087 wheel=00000000 stockWheel=0D976D78
+2026-12-02 11:37:12.923 [AddonPresentationFix] INTRO_ACURA_RIDE_REPAIRED ride=04558A20 index=14 wheel=0D976D78 model=C322F889
+2026-12-02 11:37:12.923 [AddonPresentationFix] INTRO_ACURA_STOCK_BUILT ride=04558A20 base=0D975698 body=0D975D28 wheel=0D976D78
+2026-12-02 11:37:12.936 [AddonPresentationFix] INTRO_ACURA_RIDE ride=045593D8 index=0 model=00163087 wheel=00000000 stockWheel=0D976D78
+2026-12-02 11:37:12.947 [AddonPresentationFix] INTRO_ACURA_RIDE_REPAIRED ride=045593D8 index=14 wheel=0D976D78 model=C322F889
+2026-12-02 11:37:12.948 [AddonPresentationFix] INTRO_ACURA_STOCK_BUILT ride=045593D8 base=0D975698 body=0D975D28 wheel=0D976D78
+2026-12-02 11:39:09.523 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra stock-body repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-02 11:39:26.015 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=0
+2026-12-02 11:39:30.017 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04539380 part=0D9183A8 key=5043B088
+2026-12-02 11:39:30.030 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04539D38 part=0D9183A8 key=5043B088
+2026-12-02 11:39:35.115 [AddonPresentationFix] INTRO_ACURA_RIDE ride=04539380 index=0 model=00163087 wheel=00000000 stockWheel=0D938D78
+2026-12-02 11:39:35.118 [AddonPresentationFix] INTRO_ACURA_RIDE_REPAIRED ride=04539380 index=14 wheel=0D938D78 model=C322F889
+2026-12-02 11:39:35.119 [AddonPresentationFix] INTRO_ACURA_STOCK_BUILT ride=04539380 base=0D937698 body=0D937D28 wheel=0D938D78
+2026-12-02 11:39:35.123 [AddonPresentationFix] INTRO_ACURA_RIDE ride=04539D38 index=0 model=00163087 wheel=00000000 stockWheel=0D938D78
+2026-12-02 11:39:35.126 [AddonPresentationFix] INTRO_ACURA_RIDE_REPAIRED ride=04539D38 index=14 wheel=0D938D78 model=C322F889
+2026-12-02 11:39:35.128 [AddonPresentationFix] INTRO_ACURA_STOCK_BUILT ride=04539D38 base=0D937698 body=0D937D28 wheel=0D938D78
+2026-12-02 11:40:48.473 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra stock-body repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-02 11:41:03.318 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=1
+2026-12-02 11:41:19.131 [AddonPresentationFix] INTRO_ACURA_RIDE ride=04539380 index=0 model=00163087 wheel=00000000 stockWheel=0DA9BD78
+2026-12-02 11:41:19.135 [AddonPresentationFix] INTRO_ACURA_RIDE_REPAIRED ride=04539380 index=14 wheel=0DA9BD78 model=C322F889
+2026-12-02 11:41:19.135 [AddonPresentationFix] INTRO_ACURA_STOCK_BUILT ride=04539380 base=0DA9A698 body=0DA9AD28 wheel=0DA9BD78
+2026-12-02 11:41:19.145 [AddonPresentationFix] INTRO_ACURA_RIDE ride=04539D38 index=0 model=00163087 wheel=00000000 stockWheel=0DA9BD78
+2026-12-02 11:41:19.149 [AddonPresentationFix] INTRO_ACURA_RIDE_REPAIRED ride=04539D38 index=14 wheel=0DA9BD78 model=C322F889
+2026-12-02 11:41:19.149 [AddonPresentationFix] INTRO_ACURA_STOCK_BUILT ride=04539D38 base=0DA9A698 body=0DA9AD28 wheel=0DA9BD78
+2026-12-02 11:50:22.208 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra stock-body repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-02 11:50:22.869 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra stock-body repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-02 11:50:40.134 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=1
+2026-12-02 12:24:41.224 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra stock-body repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-02 12:24:59.531 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=1
+2026-12-02 12:25:39.769 [AddonPresentationFix] INTRO_ACURA_RIDE ride=045B8A20 index=0 model=00163087 wheel=00000000 stockWheel=0D8357A8
+2026-12-02 12:25:39.773 [AddonPresentationFix] INTRO_ACURA_RIDE_REPAIRED ride=045B8A20 index=14 wheel=0D8357A8 model=C322F889
+2026-12-02 12:25:39.773 [AddonPresentationFix] INTRO_ACURA_STOCK_BUILT ride=045B8A20 base=0D8340C8 body=0D834758 wheel=0D8357A8
+2026-12-02 12:25:39.778 [AddonPresentationFix] INTRO_ACURA_RIDE ride=045B93D8 index=0 model=00163087 wheel=00000000 stockWheel=0D8357A8
+2026-12-02 12:25:39.781 [AddonPresentationFix] INTRO_ACURA_RIDE_REPAIRED ride=045B93D8 index=14 wheel=0D8357A8 model=C322F889
+2026-12-02 12:25:39.781 [AddonPresentationFix] INTRO_ACURA_STOCK_BUILT ride=045B93D8 base=0D8340C8 body=0D834758 wheel=0D8357A8
+2026-12-02 12:53:29.019 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra stock-body repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-02 12:53:46.220 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=1
+2026-12-02 12:54:18.243 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04528A20 part=0D7E13A8 key=5043B088
+2026-12-02 12:54:18.255 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=045293D8 part=0D7E13A8 key=5043B088
+2026-12-02 12:54:35.864 [AddonPresentationFix] INTRO_ACURA_RIDE ride=04528A20 index=0 model=00163087 wheel=00000000 stockWheel=0D801D78
+2026-12-02 12:54:35.868 [AddonPresentationFix] INTRO_ACURA_RIDE_REPAIRED ride=04528A20 index=14 wheel=0D801D78 model=C322F889
+2026-12-02 12:54:35.868 [AddonPresentationFix] INTRO_ACURA_STOCK_BUILT ride=04528A20 base=0D800698 body=0D800D28 wheel=0D801D78
+2026-12-02 12:54:35.872 [AddonPresentationFix] INTRO_ACURA_RIDE ride=045293D8 index=0 model=00163087 wheel=00000000 stockWheel=0D801D78
+2026-12-02 12:54:35.875 [AddonPresentationFix] INTRO_ACURA_RIDE_REPAIRED ride=045293D8 index=14 wheel=0D801D78 model=C322F889
+2026-12-02 12:54:35.875 [AddonPresentationFix] INTRO_ACURA_STOCK_BUILT ride=045293D8 base=0D800698 body=0D800D28 wheel=0D801D78
+2026-12-02 14:13:06.611 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra stock-body repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-02 14:13:27.603 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=1
+2026-12-02 14:13:55.141 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04548A20 part=0D7393A8 key=5043B088
+2026-12-02 14:13:55.172 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=045493D8 part=0D7393A8 key=5043B088
+2026-12-02 14:13:59.116 [AddonPresentationFix] INTRO_ACURA_RIDE ride=04548A20 index=0 model=00163087 wheel=00000000 stockWheel=0D759D78
+2026-12-02 14:13:59.128 [AddonPresentationFix] INTRO_ACURA_RIDE_REPAIRED ride=04548A20 index=14 wheel=0D759D78 model=C322F889
+2026-12-02 14:13:59.129 [AddonPresentationFix] INTRO_ACURA_STOCK_BUILT ride=04548A20 base=0D758698 body=0D758D28 wheel=0D759D78
+2026-12-02 14:13:59.148 [AddonPresentationFix] INTRO_ACURA_RIDE ride=045493D8 index=0 model=00163087 wheel=00000000 stockWheel=0D759D78
+2026-12-02 14:13:59.163 [AddonPresentationFix] INTRO_ACURA_RIDE_REPAIRED ride=045493D8 index=14 wheel=0D759D78 model=C322F889
+2026-12-02 14:13:59.164 [AddonPresentationFix] INTRO_ACURA_STOCK_BUILT ride=045493D8 base=0D758698 body=0D758D28 wheel=0D759D78
+2026-12-02 14:50:48.442 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra stock-body repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-02 14:51:08.472 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=1
+2026-12-02 14:51:25.355 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=043E9380 part=0D69B3A8 key=5043B088
+2026-12-02 14:51:25.361 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=043E9D38 part=0D69B3A8 key=5043B088
+2026-12-02 15:06:05.110 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra stock-body repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-02 15:06:20.316 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=1
+2026-12-02 15:06:38.344 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04549380 part=0D82E3A8 key=5043B088
+2026-12-02 15:06:38.358 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04549D38 part=0D82E3A8 key=5043B088
+2026-12-02 17:03:23.158 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra stock-body repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-02 17:03:39.939 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=1
+2026-12-02 17:03:59.300 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04538A20 part=0D0113A8 key=5043B088
+2026-12-02 17:03:59.323 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=045393D8 part=0D0113A8 key=5043B088
+2026-12-02 18:08:54.033 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra stock-body repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-02 18:09:08.258 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=1
+2026-12-02 18:09:24.376 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04528A20 part=0D80C3A8 key=5043B088
+2026-12-02 18:09:24.397 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=045293D8 part=0D80C3A8 key=5043B088
+2026-12-02 19:07:18.182 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra stock-body repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-02 19:07:36.631 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=1
+2026-12-02 19:07:44.911 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04798A20 part=0DA233A8 key=5043B088
+2026-12-02 19:07:44.934 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=047993D8 part=0DA233A8 key=5043B088
+2026-12-02 19:10:06.752 [AddonPresentationFix] INTRO_ACURA_RIDE ride=04798A20 index=14 model=C322F889 wheel=0DA38168 stockWheel=0DA43D78
+2026-12-02 19:10:06.797 [AddonPresentationFix] INTRO_ACURA_RIDE ride=047993D8 index=14 model=C322F889 wheel=0DA38168 stockWheel=0DA43D78
+2026-12-02 19:37:40.754 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra stock-body repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-02 19:38:02.323 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=1
+2026-12-03 09:14:29.413 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra stock-body repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-03 09:14:41.589 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=1
+2026-12-03 09:29:54.713 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra stock-body repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-03 09:30:08.039 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=1
+2026-12-03 09:43:16.493 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra stock-body repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-03 09:43:28.979 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=1
+2026-12-03 10:06:58.384 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra stock-body repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-03 10:07:10.526 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=1
+2026-12-03 11:17:09.487 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra stock-body repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-03 11:17:23.533 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=1
+2026-12-03 13:04:18.529 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra stock-body repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-03 13:10:30.936 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra stock-body repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-03 13:10:43.924 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=1
+2026-12-03 13:34:10.733 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra stock-body repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-03 13:34:24.083 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=1
+2026-12-03 13:34:28.133 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04569380 part=0D8113A8 key=5043B088
+2026-12-03 13:34:28.157 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04569D38 part=0D8113A8 key=5043B088
+2026-12-03 13:34:37.374 [AddonPresentationFix] INTRO_ACURA_RIDE ride=04569380 index=14 model=C322F889 wheel=0D826168 stockWheel=0D831D78
+2026-12-03 13:34:37.400 [AddonPresentationFix] INTRO_ACURA_RIDE ride=04569D38 index=14 model=C322F889 wheel=0D826168 stockWheel=0D831D78
+2026-12-03 13:34:57.909 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04569380 part=0D8113A8 key=5043B088
+2026-12-03 13:34:57.934 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04569D38 part=0D8113A8 key=5043B088
+2026-12-03 14:07:05.688 [AddonPresentationFix] ACTIVE Mustang stock engine and Integra stock-body repair; XMOD_PRESET availability override; save/unlock flags unchanged
+2026-12-03 14:07:23.389 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=1
+2026-12-03 14:07:32.087 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04569380 part=0D8193A8 key=5043B088
+2026-12-03 14:07:32.121 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04569D38 part=0D8193A8 key=5043B088
+2026-12-03 14:25:46.161 [AddonPresentationFix] ACTIVE Mustang engine and 28 private texture prefetch keys; Integra stock-body repair; XMOD_PRESET availability override
+2026-12-03 14:25:58.821 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=1
+2026-12-03 14:26:03.953 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=0DF124C0 part=0D8603A8 key=5043B088
+2026-12-03 14:26:03.954 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0DF124C0 output=0DF12048 before=25 after=53 added=28
+2026-12-03 14:26:06.554 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04538A20 part=0D8603A8 key=5043B088
+2026-12-03 14:26:06.570 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=045393D8 part=0D8603A8 key=5043B088
+2026-12-03 14:27:54.471 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=0DF6FE40 part=0D8603A8 key=5043B088
+2026-12-03 14:27:54.471 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0DF6FE40 output=0DF6F9C8 before=25 after=53 added=28
+2026-12-03 14:27:55.400 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04538A20 part=0D8603A8 key=5043B088
+2026-12-03 14:27:55.412 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=045393D8 part=0D8603A8 key=5043B088
+2026-12-03 14:27:59.169 [AddonPresentationFix] INTRO_ACURA_RIDE ride=04538A20 index=14 model=C322F889 wheel=0D875168 stockWheel=0D880D78
+2026-12-03 14:27:59.187 [AddonPresentationFix] INTRO_ACURA_RIDE ride=045393D8 index=14 model=C322F889 wheel=0D875168 stockWheel=0D880D78
+2026-12-03 14:28:09.182 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=0DF38940 part=0D8603A8 key=5043B088
+2026-12-03 14:28:09.182 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0DF38940 output=0DF384C8 before=25 after=53 added=28
+2026-12-03 14:28:10.416 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04538A20 part=0D8603A8 key=5043B088
+2026-12-03 14:28:10.426 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=045393D8 part=0D8603A8 key=5043B088
+2026-12-03 14:28:11.998 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=0DF9F1C0 part=0D8603A8 key=5043B088
+2026-12-03 14:28:11.998 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0DF9F1C0 output=0DF9ED48 before=24 after=52 added=28
+2026-12-03 14:48:56.570 [AddonPresentationFix] ACTIVE Mustang engine and 28 private texture prefetch keys; Integra stock-body repair; XMOD_PRESET availability override
+2026-12-03 14:49:53.905 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=1
+2026-12-03 14:50:01.993 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=0DA317C0 part=0D69A3A8 key=5043B088
+2026-12-03 14:50:01.995 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0DA317C0 output=0DA31348 before=25 after=53 added=28
+2026-12-03 14:59:10.630 [AddonPresentationFix] ACTIVE Mustang engine and 28 private texture prefetch keys; Integra stock-body repair; XMOD_PRESET availability override
+2026-12-03 14:59:26.136 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=1
+2026-12-03 14:59:29.675 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=0DD802C0 part=0D82B3A8 key=5043B088
+2026-12-03 14:59:29.676 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0DD802C0 output=0DD7FE48 before=25 after=53 added=28
+2026-12-03 14:59:30.142 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04569380 part=0D82B3A8 key=5043B088
+2026-12-03 14:59:30.168 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04569D38 part=0D82B3A8 key=5043B088
+2026-12-03 15:00:18.365 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0DDBD340 output=0DDBCEC8 before=25 after=53 added=28
+2026-12-03 15:00:18.796 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0DDB0DC0 output=0DDB0948 before=25 after=53 added=28
+2026-12-03 15:00:20.045 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0DDAFE00 output=0DDAF988 before=25 after=53 added=28
+2026-12-03 15:00:20.211 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0E0305C0 output=0E030148 before=25 after=53 added=28
+2026-12-03 15:00:21.162 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0E02F600 output=0E02F188 before=25 after=53 added=28
+2026-12-03 15:00:21.946 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0E02E640 output=0E02E1C8 before=25 after=53 added=28
+2026-12-03 15:00:23.062 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0E02D680 output=0E02D208 before=25 after=53 added=28
+2026-12-03 15:00:23.261 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0E02C6C0 output=0E02C248 before=25 after=53 added=28
+2026-12-03 15:00:23.396 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0E02B700 output=0E02B288 before=25 after=53 added=28
+2026-12-03 15:00:24.378 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0E02A740 output=0E02A2C8 before=25 after=53 added=28
+2026-12-03 15:00:25.845 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0E029780 output=0E029308 before=25 after=53 added=28
+2026-12-03 15:00:26.579 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0E0287C0 output=0E028348 before=25 after=53 added=28
+2026-12-03 15:00:27.613 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0E027800 output=0E027388 before=25 after=53 added=28
+2026-12-03 15:00:28.862 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0E026840 output=0E0263C8 before=25 after=53 added=28
+2026-12-03 15:00:29.814 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0E025880 output=0E025408 before=25 after=53 added=28
+2026-12-03 15:00:30.728 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0E0248C0 output=0E024448 before=25 after=53 added=28
+2026-12-03 15:00:31.095 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0E023900 output=0E023488 before=25 after=53 added=28
+2026-12-03 15:00:31.294 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0E022940 output=0E0224C8 before=25 after=53 added=28
+2026-12-03 15:00:31.462 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0E021980 output=0E021508 before=25 after=53 added=28
+2026-12-03 15:00:32.211 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0E0209C0 output=0E020548 before=25 after=53 added=28
+2026-12-03 15:00:33.995 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0E01FA00 output=0E01F588 before=25 after=53 added=28
+2026-12-03 15:00:35.094 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0E01EA40 output=0E01E5C8 before=25 after=53 added=28
+2026-12-03 15:00:35.914 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0E01DA80 output=0E01D608 before=25 after=53 added=28
+2026-12-03 15:00:36.314 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0E01CAC0 output=0E01C648 before=25 after=53 added=28
+2026-12-03 15:00:36.564 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0E01BB00 output=0E01B688 before=25 after=53 added=28
+2026-12-03 15:00:36.743 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0E01AB40 output=0E01A6C8 before=25 after=53 added=28
+2026-12-03 15:00:37.396 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0E019B80 output=0E019708 before=25 after=53 added=28
+2026-12-03 15:00:38.195 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0E018BC0 output=0E018748 before=25 after=53 added=28
+2026-12-03 15:00:39.281 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0E017C00 output=0E017788 before=25 after=53 added=28
+2026-12-03 15:00:40.063 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0E016C40 output=0E0167C8 before=25 after=53 added=28
+2026-12-03 15:00:40.363 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0E015C80 output=0E015808 before=25 after=53 added=28
+2026-12-03 15:01:37.034 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=1
+2026-12-03 15:05:47.765 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=1
+2026-12-03 15:06:05.038 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=1
+2026-12-03 15:10:15.583 [AddonPresentationFix] ACTIVE Mustang engine and 28 private texture prefetch keys; Integra stock-body repair; XMOD_PRESET availability override
+2026-12-03 15:10:28.985 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=1
+2026-12-03 15:10:33.050 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=0DED5E40 part=0DBA83A8 key=5043B088
+2026-12-03 15:10:33.051 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0DED5E40 output=0DED59C8 before=25 after=53 added=28
+2026-12-03 15:10:34.582 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=0E02CE40 part=0DBA83A8 key=5043B088
+2026-12-03 15:10:34.582 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0E02CE40 output=0E02C9C8 before=25 after=53 added=28
+2026-12-03 15:10:37.751 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04859380 part=0DBA83A8 key=5043B088
+2026-12-03 15:10:37.765 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=04859D38 part=0DBA83A8 key=5043B088
+2026-12-03 15:11:28.120 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=0E230640 part=0DBA83A8 key=5043B088
+2026-12-03 15:11:28.120 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0E230640 output=0E2301C8 before=24 after=52 added=28
+2026-12-03 15:32:20.309 [AddonPresentationFix] ACTIVE Mustang engine and 28 private texture prefetch keys; Integra stock-body repair; XMOD_PRESET availability override
+2026-12-03 15:32:29.960 [AddonPresentationFix] ACTIVE Mustang engine and 28 private texture prefetch keys; Integra stock-body repair; XMOD_PRESET availability override
+2026-12-03 15:32:48.066 [AddonPresentationFix] ACTIVE Mustang engine and 28 private texture prefetch keys; Integra stock-body repair; XMOD_PRESET availability override
+2026-12-03 15:35:37.479 [AddonPresentationFix] ACTIVE Mustang engine and 28 private texture prefetch keys; Integra stock-body repair; XMOD_PRESET availability override
+2026-12-03 15:35:49.739 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=1
+2026-12-03 15:35:53.802 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=0DC40540 part=0D9593A8 key=5043B088
+2026-12-03 15:35:53.802 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0DC40540 output=0DC400C8 before=25 after=53 added=28
+2026-12-03 15:39:00.287 [AddonPresentationFix] ACTIVE Mustang engine and 28 private texture prefetch keys; Integra stock-body repair; XMOD_PRESET availability override
+2026-12-03 16:44:45.252 [AddonPresentationFix] ACTIVE Mustang engine and 28 private texture prefetch keys; Integra stock-body repair; XMOD_PRESET availability override
+2026-12-03 16:44:59.518 [AddonPresentationFix] INTRO_ACURA_ALLOWED site=004BC34F variant=69 selector=30C5850D preset=E3685AA9 originalUnlock=1
+2026-12-03 16:45:11.198 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=0DABE040 part=0BEFA3A8 key=5043B088
+2026-12-03 16:45:11.199 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0DABE040 output=0DABDBC8 before=25 after=53 added=28
+2026-12-03 16:45:11.524 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=043F8A20 part=0BEFA3A8 key=5043B088
+2026-12-03 16:45:11.549 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=043F93D8 part=0BEFA3A8 key=5043B088
+2026-12-03 16:45:25.614 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=0D85ACC0 part=0BEFA3A8 key=5043B088
+2026-12-03 16:45:25.614 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0D85ACC0 output=0D85A848 before=24 after=52 added=28
+2026-12-03 16:51:34.088 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=0DC062C0 part=0BEFA3A8 key=5043B088
+2026-12-03 16:51:34.089 [AddonPresentationFix] MUSTANG_TEXTURE_PREFETCH ride=0DC062C0 output=0DC05E48 before=25 after=53 added=28
+2026-12-03 16:51:34.156 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=0D4D42B0 part=0BEFA3A8 key=5043B088
+2026-12-03 16:51:34.191 [AddonPresentationFix] MUSTANG_ENGINE_ATTACHED ride=0D4D4C68 part=0BEFA3A8 key=5043B088
